@@ -37,7 +37,8 @@ def main():
         "--permission-mode", "dontAsk", "--max-budget-usd", "0.10",
         "--output-format", "json", "--json-schema", json.dumps(ANSWER)))
     answer = result.get("structured_output") or {
-        "what": "The first look ended without an answer", "cause": result["subtype"],
+        "what": "The first look ended without an answer",
+        "cause": result.get("result") or result["subtype"],
         "where": "our check", "not_sure": "everything"}
     answer["cents"] = round(100 * result["total_cost_usd"], 1)
     (HERE / "answer.json").write_text(json.dumps(answer, indent=1), encoding="utf-8")
