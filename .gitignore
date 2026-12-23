@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+.claude/worktrees/
+.claude/settings.local.json
+split/runs.jsonl
+fleet.jsonl
+arrivals.db
+responder/answer.json
+responder/proposal.diff
+responder/card.md

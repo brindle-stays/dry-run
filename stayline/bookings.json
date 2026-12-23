@@ -1,0 +1,258 @@
+{
+ "BR-8114": {
+  "home": "ALD2-01",
+  "guest": "Tess Moran",
+  "first": "2027-04-04",
+  "nights": 4,
+  "cents": 79200,
+  "fee_cents": 4500
+ },
+ "BR-8149": {
+  "home": "ALD7-01",
+  "guest": "Leo Hart",
+  "first": "2027-04-09",
+  "nights": 4,
+  "cents": 97200,
+  "fee_cents": 4500
+ },
+ "BR-8310": {
+  "home": "BIR30-01",
+  "guest": "Rosa Dean",
+  "first": "2027-04-12",
+  "nights": 2,
+  "cents": 90000,
+  "fee_cents": 4500
+ },
+ "BR-8156": {
+  "home": "BIR8-01",
+  "guest": "Nell Baker",
+  "first": "2027-04-10",
+  "nights": 5,
+  "cents": 126000,
+  "fee_cents": 4500
+ },
+ "BR-8233": {
+  "home": "BIR19-01",
+  "guest": "Paul Avery",
+  "first": "2027-04-21",
+  "nights": 6,
+  "cents": 210600,
+  "fee_cents": 4500
+ },
+ "BR-8163": {
+  "home": "COR9-01",
+  "guest": "Sam Ortega",
+  "first": "2027-04-11",
+  "nights": 6,
+  "cents": 156600,
+  "fee_cents": 4500
+ },
+ "BR-8317": {
+  "home": "COR31-01",
+  "guest": "Finn Marsh",
+  "first": "2027-04-13",
+  "nights": 3,
+  "cents": 137700,
+  "fee_cents": 4500
+ },
+ "BR-8135": {
+  "home": "EAS5-01",
+  "guest": "Hugo Lind",
+  "first": "2027-04-07",
+  "nights": 2,
+  "cents": 45000,
+  "fee_cents": 4500
+ },
+ "BR-8170": {
+  "home": "FAR10-01",
+  "guest": "Vera Quinn",
+  "first": "2027-04-12",
+  "nights": 2,
+  "cents": 54000,
+  "fee_cents": 4500
+ },
+ "BR-8240": {
+  "home": "FAR20-01",
+  "guest": "Mina Cole",
+  "first": "2027-04-02",
+  "nights": 2,
+  "cents": 72000,
+  "fee_cents": 4500
+ },
+ "BR-8247": {
+  "home": "FAR21-01",
+  "guest": "Hugo Lind",
+  "first": "2027-04-03",
+  "nights": 3,
+  "cents": 110700,
+  "fee_cents": 4500
+ },
+ "BR-8177": {
+  "home": "FAR11-01",
+  "guest": "Max Doyle",
+  "first": "2027-04-13",
+  "nights": 3,
+  "cents": 83700,
+  "fee_cents": 4500
+ },
+ "BR-8184": {
+  "home": "GAL12-01",
+  "guest": "Lena Fox",
+  "first": "2027-04-14",
+  "nights": 4,
+  "cents": 115200,
+  "fee_cents": 4500
+ },
+ "BR-8191": {
+  "home": "HAR13-01",
+  "guest": "Karl Webb",
+  "first": "2027-04-15",
+  "nights": 5,
+  "cents": 148500,
+  "fee_cents": 4500
+ },
+ "BR-8142": {
+  "home": "JAR6-01",
+  "guest": "Ada Frost",
+  "first": "2027-04-08",
+  "nights": 3,
+  "cents": 70200,
+  "fee_cents": 4500
+ },
+ "BR-8254": {
+  "home": "JAR22-01",
+  "guest": "Ada Frost",
+  "first": "2027-04-04",
+  "nights": 4,
+  "cents": 151200,
+  "fee_cents": 4500
+ },
+ "BR-8198": {
+  "home": "KEL14-01",
+  "guest": "Rosa Dean",
+  "first": "2027-04-16",
+  "nights": 6,
+  "cents": 183600,
+  "fee_cents": 4500
+ },
+ "BR-4471": {
+  "home": "LON-01",
+  "guest": "Nora Blake",
+  "first": "2027-02-12",
+  "nights": 3,
+  "cents": 56700,
+  "fee_cents": 4500
+ },
+ "BR-8205": {
+  "home": "OAK15-01",
+  "guest": "Finn Marsh",
+  "first": "2027-04-17",
+  "nights": 2,
+  "cents": 63000,
+  "fee_cents": 4500
+ },
+ "BR-8212": {
+  "home": "PEN16-01",
+  "guest": "Iris Holm",
+  "first": "2027-04-18",
+  "nights": 3,
+  "cents": 97200,
+  "fee_cents": 4500
+ },
+ "BR-8121": {
+  "home": "QUI3-01",
+  "guest": "Paul Avery",
+  "first": "2027-04-05",
+  "nights": 5,
+  "cents": 103500,
+  "fee_cents": 4500
+ },
+ "BR-8275": {
+  "home": "RUS25-01",
+  "guest": "Sam Ortega",
+  "first": "2027-04-07",
+  "nights": 2,
+  "cents": 81000,
+  "fee_cents": 4500
+ },
+ "BR-8261": {
+  "home": "RUS23-01",
+  "guest": "Leo Hart",
+  "first": "2027-04-05",
+  "nights": 5,
+  "cents": 193500,
+  "fee_cents": 4500
+ },
+ "BR-8268": {
+  "home": "RUS24-01",
+  "guest": "Nell Baker",
+  "first": "2027-04-06",
+  "nights": 6,
+  "cents": 237600,
+  "fee_cents": 4500
+ },
+ "BR-8219": {
+  "home": "RUS17-01",
+  "guest": "Owen Price",
+  "first": "2027-04-19",
+  "nights": 4,
+  "cents": 133200,
+  "fee_cents": 4500
+ },
+ "BR-8100": {
+  "home": "KEL-01",
+  "guest": "Iris Holm",
+  "first": "2027-04-02",
+  "nights": 2,
+  "cents": 36000,
+  "fee_cents": 4500
+ },
+ "BR-8128": {
+  "home": "THO4-01",
+  "guest": "Mina Cole",
+  "first": "2027-04-06",
+  "nights": 6,
+  "cents": 129600,
+  "fee_cents": 4500
+ },
+ "BR-8282": {
+  "home": "THO26-01",
+  "guest": "Vera Quinn",
+  "first": "2027-04-08",
+  "nights": 3,
+  "cents": 124200,
+  "fee_cents": 4500
+ },
+ "BR-8289": {
+  "home": "VAR27-01",
+  "guest": "Max Doyle",
+  "first": "2027-04-09",
+  "nights": 4,
+  "cents": 169200,
+  "fee_cents": 4500
+ },
+ "BR-8296": {
+  "home": "WES28-01",
+  "guest": "Lena Fox",
+  "first": "2027-04-10",
+  "nights": 5,
+  "cents": 216000,
+  "fee_cents": 4500
+ },
+ "BR-8226": {
+  "home": "WES18-01",
+  "guest": "Tess Moran",
+  "first": "2027-04-20",
+  "nights": 5,
+  "cents": 171000,
+  "fee_cents": 4500
+ },
+ "BR-8303": {
+  "home": "YAR29-01",
+  "guest": "Karl Webb",
+  "first": "2027-04-11",
+  "nights": 6,
+  "cents": 264600,
+  "fee_cents": 4500
+ }
+}

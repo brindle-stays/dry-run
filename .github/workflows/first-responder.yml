@@ -1,0 +1,50 @@
+name: first responder
+on:
+  workflow_call: { secrets: { ANTHROPIC_API_KEY: { required: true } } }
+env:
+  SHA: ${{ github.sha }}
+  BRANCH: ${{ github.ref_name }}
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  claim: # the first one creates the branch, and GitHub refuses the second one
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    outputs: { mine: "${{ steps.take.outputs.mine }}" }
+    steps:
+      - id: take
+        run: |
+          if gh api "repos/$GH_REPO/git/refs" -f "ref=refs/heads/first-response/$SHA" \
+              -f "sha=$SHA" > answer.txt 2>&1; then
+            echo "mine=yes" >> "$GITHUB_OUTPUT"
+          elif grep -q "already exists" answer.txt; then
+            echo "This build has its first responder already."
+          else
+            cat answer.txt; exit 1
+          fi
+
+  look: # has the key, and can only read
+    needs: claim
+    if: needs.claim.outputs.mine == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - run: curl -fsSL https://claude.ai/install.sh | bash
+      - run: PATH="$HOME/.local/bin:$PATH" python responder/look.py
+        env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
+      - uses: actions/upload-artifact@v7
+        with: { name: answer, path: "responder/*.json\nresponder/*.diff" }
+
+  propose: # can write, and has no key and no agent
+    needs: look
+    runs-on: ubuntu-latest
+    permissions: { contents: write, pull-requests: write, issues: write }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { name: answer, path: responder }
+      - run: bash responder/propose.sh

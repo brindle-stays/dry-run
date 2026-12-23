@@ -1,0 +1,17 @@
+name: check
+on: push
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@v7
+      - run: python check.py
+
+  first-responder: # only when the check above has failed
+    needs: check
+    if: failure()
+    uses: ./.github/workflows/first-responder.yml
+    permissions: { contents: write, pull-requests: write, issues: write }
+    secrets: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
