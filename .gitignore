@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+cases/*.json
+cases/batch.txt
+
+tests/results/*.json
+!tests/results/baseline.json
