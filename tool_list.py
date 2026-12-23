@@ -29,6 +29,11 @@ TOOL_LIST = [
           "their numbers, and known faults. Read it before you promise anything "
           "about a home.",
           home=HOME),
+    _tool("search_rules",
+          "Search the house rules of all homes and all owners. Use it for rules that "
+          "an owner has for all of their homes, for a rule number, and for a word in "
+          "a manual that the manual doesn't explain. Name the owner or the home.",
+          words=TEXT),
     _tool("find_home",
           "The six nearest homes that are free tonight. It goes by what the owners say "
           "about their homes, and owners can be wrong or late: check the manual.",

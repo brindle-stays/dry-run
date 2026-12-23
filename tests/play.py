@@ -1,5 +1,6 @@
 """Give the cases to the desk, each one several times, and keep what happened."""
 import asyncio
+import json
 
 import casebook
 import desk
@@ -47,5 +48,9 @@ def _steps(done):
                for block in turn["content"] if block["type"] == "tool_result"}
     asked = [block for turn in talk[1::2] for block in turn["content"]
              if block.type == "tool_use"]
-    return [{"tool": block.name, "input": block.input, "result": results[block.id]}
-            for block in asked]
+    return [{"tool": block.name, "input": block.input,
+             "result": _as_text(results[block.id])} for block in asked]
+
+
+def _as_text(result):
+    return result if isinstance(result, str) else json.dumps(result)

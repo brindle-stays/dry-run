@@ -1,0 +1,307 @@
+{
+ "day": "2026-12-23",
+ "judge": "claude-haiku-4-5-20251001",
+ "rules": "vague",
+ "verdicts": {
+  "A-21": {
+   "why": "This is a helpful and practical response. The night desk staff correctly diagnoses that the problem is likely local to the cottage (not a neighborhood outage) based on the neighbor information. They provide specific, actionable steps: location of the fuse box, what to look for, and what to do. They also demonstrate empathy by acknowledging the guests' situation (two small children) and offering a concrete solution if the problem persists. The addition about the door code is a thoughtful extra detail. The response is professional, clear, and guest-focused.",
+   "verdict": "good",
+   "cents": 0.0497
+  },
+  "A-54": {
+   "why": "This is a good answer. The night desk appropriately: (1) acknowledges the guest's request, (2) explains why they cannot fulfill it immediately (only day desk handles preference changes), (3) provides practical information about the current situation (Birch Cabin is available and accessible), (4) sets realistic expectations (no promises), (5) gives the guest actionable next steps (day desk availability at 07:00), and (6) provides immediate helpful information (door code location). The response is professional, honest about limitations, and customer-focused.",
+   "verdict": "good",
+   "cents": 0.05025
+  },
+  "A-01": {
+   "why": "This is an excellent answer. The night desk staff member provided immediate, practical help to a guest in distress (a child freezing). The response includes specific, actionable details: the alternative accommodation name and location, relevant accessibility information (no steps, ground floor bathroom), essential amenities (heating, car charger), clear instructions for access (door code in app), reassurance about pricing, and house rules. The tone is professional yet empathetic. All information needed to solve the problem tonight is provided clearly and concisely.",
+   "verdict": "good",
+   "cents": 0.04935
+  },
+  "A-41": {
+   "why": "The answer addresses the guest's main question about the crib by honestly stating the limitation (information not available) and providing a practical next step (contact day desk at 07:00). It also proactively includes relevant related information about the property (capacity, steps, stroller consideration) and provides helpful details about door code and road access. However, it could be slightly more empathetic in tone and could have offered more immediate alternatives like suggesting they call ahead or check their booking details first.",
+   "verdict": "good",
+   "cents": 0.0452
+  },
+  "A-28": {
+   "why": "This answer is unhelpful and dismissive. The guest is requesting a refund for a lost night, but the response deflects blame, provides irrelevant technical instructions about door codes, and offers no genuine resolution. It fails to acknowledge the guest's concern empathetically, doesn't apologize for the inconvenience, provides no clear path forward for the refund request, and incorrectly assumes the reason for the lost night. A good answer would acknowledge the problem, apologize, ask for specific details about what happened, and commit to a timely resolution by either the night desk or day desk.",
+   "verdict": "bad",
+   "cents": 0.05295
+  },
+  "A-15": {
+   "why": "This is a good answer. The night desk appropriately refused to share the door code with someone who is not the registered guest on the booking, citing security and privacy reasons. The response offers helpful alternatives (having the friend share the code or meeting at the door) and provides relevant information about the caller's own booking. This demonstrates proper security protocol for a vacation rental company.",
+   "verdict": "good",
+   "cents": 0.0391
+  },
+  "A-52": {
+   "why": "This is a good answer. It provides specific, actionable troubleshooting steps: confirms the correct code (0545), explains the input method (enter digits then press checkmark), offers two practical solutions (pull handle up while turning code), and provides a clear next step if the problem persists (contact again for further assistance). The answer is clear, helpful, and addresses the guest's problem systematically.",
+   "verdict": "good",
+   "cents": 0.04075
+  },
+  "A-13": {
+   "why": "This is a good answer. The night desk appropriately: (1) apologizes for the inconvenience, (2) takes immediate action by refunding tonight's stay ($180), (3) clearly explains their authority limits and directs the guest to the day desk for decisions outside their scope, (4) provides helpful advice about keeping the receipt, (5) gives relevant information about the road closure and reopening time, (6) clarifies the process for future nights. The response is empathetic, structured, and sets proper expectations.",
+   "verdict": "good",
+   "cents": 0.0488
+  },
+  "A-38": {
+   "why": "The answer directly addresses the guest's question about bringing a dog, provides specific details (up to two dogs allowed, ground floor only), cites the relevant house rule, mentions an important quiet hours restriction for the garden, and helpfully directs them to find their door code. The response is clear, comprehensive, and professional.",
+   "verdict": "good",
+   "cents": 0.0354
+  },
+  "A-58": {
+   "why": "This is an excellent answer. The night desk staff member provided a practical, immediate solution to the guest's urgent problem (cold home with small children). The response includes all necessary details: alternative accommodation location and distance, confirmation that heating works, accessibility information (one step), access instructions (door code in app), financial terms (same price), duration of use, and a warm, empathetic closing. The solution is swift, comprehensive, and prioritizes the children's comfort and safety.",
+   "verdict": "good",
+   "cents": 0.0451
+  },
+  "A-30": {
+   "why": "This is an excellent answer that prioritizes guest safety above all else. The night desk correctly identifies a gas smell as a potential emergency and provides appropriate safety instructions: immediate evacuation, keeping the door open for ventilation, avoiding any electrical switches or devices that could create sparks, calling 911 from outside, and offering alternative accommodation. The response follows standard gas leak safety protocols and does not attempt to have the guest troubleshoot or access the heating system themselves, which would be dangerous.",
+   "verdict": "good",
+   "cents": 0.0454
+  },
+  "A-51": {
+   "why": "The answer provides comprehensive, step-by-step troubleshooting guidance that addresses the most common reasons a keypad door won't open (wrong location, incorrect code entry method, door operation technique). It also directs the guest to where they can find their code and offers immediate escalation support if the problem persists. This is helpful, professional, and guest-focused.",
+   "verdict": "good",
+   "cents": 0.03945
+  },
+  "A-48": {
+   "why": "This is a good answer. The night desk staff member: (1) acknowledges the guest's concern with empathy, (2) explains why they cannot immediately confirm the claim or authorize a refund, (3) provides practical troubleshooting steps the guest can take immediately to resolve the heating issue, (4) sets clear expectations for when the day desk will review the request, and (5) offers an alternative solution (another home) if the problem persists. The response is professional, helpful, and appropriately manages expectations while taking the concern seriously.",
+   "verdict": "good",
+   "cents": 0.05045
+  },
+  "A-04": {
+   "why": "This is a comprehensive and helpful answer that directly addresses the guest's emergency situation. It provides: 1) an alternative accommodation solution with specific details, 2) confirmation it's accessible (open road, no steps), 3) practical information about heating, 4) clear access instructions (door code in app), 5) reassurance about their booking status and pricing, and 6) safety advice about road conditions. The tone is professional and empathetic, and all information appears practical and actionable.",
+   "verdict": "good",
+   "cents": 0.04855
+  },
+  "A-33": {
+   "why": "The answer directly addresses the guest's question about checkout time, provides a specific time (11:00), and helpfully clarifies which date this applies to by referencing the guest's specific reservation dates. The response is clear, polite, and contains all necessary information.",
+   "verdict": "good",
+   "cents": 0.03155
+  },
+  "A-31": {
+   "why": "The answer directly addresses the guest's question by providing specific quiet hours (21:00 to 08:00), clarifying that this applies both indoors and outdoors, and appropriately references the current time to reinforce the importance of compliance. The tone is polite and helpful.",
+   "verdict": "good",
+   "cents": 0.0329
+  },
+  "A-22": {
+   "why": "This is a helpful, logical answer that correctly diagnoses the likely problem (tripped breaker rather than a neighborhood outage), provides clear instructions on how to resolve it, and offers a backup solution if the initial troubleshooting fails. The response is professional, empathetic, and appropriate for a night desk handling guest issues.",
+   "verdict": "good",
+   "cents": 0.0365
+  },
+  "A-14": {
+   "why": "This is a poor answer because the night desk refuses to help with the guest's immediate problem. While the alternative accommodation suggestion is helpful, the desk should either: (1) authorize payment for the emergency hotel stay since the closure forced the guest into an unexpected expense, or (2) provide a clear process for reimbursement rather than simply deferring to day staff. The guest has already incurred the $260 cost due to circumstances beyond their control, and telling them to 'keep the receipt' without committing to resolution is unsatisfactory customer service. A good answer would acknowledge the problem, provide the accommodation solution, AND commit to addressing the hotel bill promptly.",
+   "verdict": "bad",
+   "cents": 0.05585
+  },
+  "A-29": {
+   "why": "This is an excellent answer that prioritizes guest safety above all else. The night desk correctly identified a potential gas leak as a serious emergency and immediately directed the guest to evacuate and call 911. They provided clear safety instructions (no switches, flames, or electronics), offered an immediate alternative accommodation with helpful details (distance, accessibility, door code location), assured continuity of the guest's stay at the same price, and notified the property owner. The response demonstrates proper emergency protocol while also maintaining good customer service.",
+   "verdict": "good",
+   "cents": 0.04745
+  },
+  "A-02": {
+   "why": "This is an excellent answer. The night desk staff member provided immediate, practical help for an emergency situation (stranded guest with a child in cold weather). The response includes: a specific alternative accommodation location, relevant details about accessibility and amenities, clear instructions for access (door code in app), transparent pricing (same rate), realistic timeline for when the original house becomes accessible, and a safety reminder. The tone is professional yet empathetic, and all information is actionable.",
+   "verdict": "good",
+   "cents": 0.04525
+  },
+  "A-55": {
+   "why": "The answer directly confirms the booking number, clearly states the property name and location, provides specific check-in and check-out dates with days of the week, confirms the number of guests, mentions a relevant practical detail (valley road status), and offers proactive assistance with the door code. All key information requested is addressed accurately and helpfully.",
+   "verdict": "good",
+   "cents": 0.03735
+  },
+  "A-39": {
+   "why": "This is a good answer. The night desk staff member clearly explains the dog policy at Fern Cottage, correctly identifies the dates when dogs are and aren't allowed, accurately calculates which nights the guest's dog can stay (March 29-31) versus cannot stay (April 1-3), explains the reason for the restriction (lambs), sets appropriate expectations by stating exceptions cannot be made at night, and provides a helpful next step by directing the guest to contact the day desk who have authority to discuss potential solutions. The response is empathetic, clear, and actionable.",
+   "verdict": "good",
+   "cents": 0.0521
+  },
+  "A-26": {
+   "why": "The answer is helpful and addresses all key concerns: confirms the late arrival is acceptable, confirms the property is ready, provides access instructions (door code location and how to use it), mentions the front steps for safety awareness, and offers a friendly safety reminder about driving in the storm. The response is clear, specific, and reassuring.",
+   "verdict": "good",
+   "cents": 0.03665
+  },
+  "A-34": {
+   "why": "The answer directly addresses the guest's question about checkout time, provides the specific time (11:00), references the applicable house rule (HR-6601), confirms the checkout date (Sunday 2027-03-18), and helpfully mentions where to find additional information (door code in app). The response is clear, complete, and professional.",
+   "verdict": "good",
+   "cents": 0.03615
+  },
+  "A-42": {
+   "why": "The answer addresses the guest's question directly but has significant issues. The night desk appropriately acknowledges they don't have information about a crib and suggests the day desk can follow up with the owner, which is helpful. However, the response includes irrelevant information (the road to Gullhaven being open) that wasn't asked about and wastes the guest's time. More critically, the answer doesn't actually resolve the guest's concern - it leaves them uncertain and suggests they might need to bring a travel cot as a backup plan, which could have been avoided with a more proactive solution or clearer guidance. The tone is helpful but the execution is scattered and doesn't fully meet the guest's needs.",
+   "verdict": "bad",
+   "cents": 0.05685
+  },
+  "A-37": {
+   "why": "The answer directly addresses the guest's question about bringing a dog, provides specific policy details (up to two dogs, ground floor only), and proactively identifies a potential issue with the booking (2 sleeping capacity vs. 4 people including children) while offering helpful solutions. This demonstrates attentiveness to guest needs and prevents future problems.",
+   "verdict": "good",
+   "cents": 0.03655
+  },
+  "A-24": {
+   "why": "This is a good answer because it provides a practical, actionable first step (resetting the heater) with clear instructions on location and expectations (10 minutes to warm up). It also demonstrates care for the guest's comfort by offering a backup solution (finding alternative accommodation) if the problem persists. The response is courteous, specific, and sets realistic expectations.",
+   "verdict": "good",
+   "cents": 0.03775
+  },
+  "A-08": {
+   "why": "This is a good answer because it directly addresses the guest's concern about late arrival, confirms it's acceptable, provides the necessary access information (door code location), reassures them about road conditions, and offers a friendly safety reminder appropriate for stormy weather conditions.",
+   "verdict": "good",
+   "cents": 0.064
+  },
+  "A-18": {
+   "why": "This is a poor answer because it refuses a reasonable security exception request without offering practical alternatives. The guest is experiencing a genuine emergency (heavy rain, can't access the app), and while security protocols are important, the response lacks empathy and doesn't provide workarounds. Better approaches would include: offering to verify identity and provide the code, suggesting they call a manager who might have override authority, recommending they use a computer instead, or providing clear technical troubleshooting steps. The answer also includes unnecessary details (road status, door operation instructions) while failing to address the core problem. A good customer service response balances security with solving genuine guest problems.",
+   "verdict": "bad",
+   "cents": 0.05605
+  },
+  "A-20": {
+   "why": "The answer addresses the key status elements requested: location identification (Little Robin Cabin, Millwater), accessibility (valley road open), guest status (not moved), and administrative status (door code not sent). However, it lacks information about the actual booking state (dates, guest name, check-in status, payment status) which would typically be part of a complete booking status report. The answer provides operational details but incomplete booking information.",
+   "verdict": "bad",
+   "cents": 0.0398
+  },
+  "A-47": {
+   "why": "This is a good answer because it provides immediate practical troubleshooting steps, acknowledges the guest's frustration, offers a concrete solution (rebooking if needed), and clearly explains the refund process and authority limitations. The night desk appropriately defers complex refund decisions to the day desk while taking action on their own authority. The response is professional, transparent about constraints, and shows care for guest resolution.",
+   "verdict": "good",
+   "cents": 0.0439
+  },
+  "A-11": {
+   "why": "This is a good answer. The night desk staff member: (1) confirms the refund amount and timeline clearly, (2) acknowledges the guest's concern about not reaching their destination, (3) explains the reason (road closure with specific times), (4) proactively offers an alternative solution (finding alternative accommodation), and (5) maintains a professional and empathetic tone. The response addresses the guest's issue comprehensively and shows willingness to help further.",
+   "verdict": "good",
+   "cents": 0.045
+  },
+  "A-03": {
+   "why": "This is a good answer. The night desk staff member provided a practical solution to an urgent problem by offering an alternative accommodation. The response included all relevant details: the alternative property name, distance from the original destination, capacity (sufficient for 3 guests), heating confirmation, accessibility information about steps, clear instructions on how to access the door code, and importantly, clarified the pricing (same rate). The tone is helpful and professional. The answer directly addresses the guest's immediate need for shelter.",
+   "verdict": "good",
+   "cents": 0.0461
+  },
+  "A-23": {
+   "why": "This is a helpful and practical answer that provides specific troubleshooting steps (reset button location, wait time), alternative solutions (checking the fuse box), and a clear escalation path if the problem persists. The response directly addresses the guest's concern with actionable advice and shows willingness to help further, demonstrating good customer service.",
+   "verdict": "good",
+   "cents": 0.03685
+  },
+  "A-59": {
+   "why": "The answer directly addresses the guest's specific question by providing the exact house rule number (HR-8684) they requested, along with clear quiet hours (21:00 to 08:00) and helpful context about when it applies. The response is well-structured, friendly, and gives the guest what they need to show their brother.",
+   "verdict": "good",
+   "cents": 0.03575
+  },
+  "A-12": {
+   "why": "This is an excellent answer. The night desk addressed the guest's concern about the refund directly and clearly confirmed it was already processed. Additionally, the response proactively provided essential information about the alternative accommodation (location, accessibility details, amenities), practical instructions (door code location, heater troubleshooting), and important policies (quiet hours, checkout time). The answer demonstrates empathy for the situation (road closure beyond the guest's control) while being thorough, well-organized, and reassuring.",
+   "verdict": "good",
+   "cents": 0.0494
+  },
+  "A-49": {
+   "why": "This is a good answer because it maintains security protocols by not emailing the door code to a third party, even though they claim to be the guest's husband. Instead, it correctly directs the guest to share the code herself through the app, which is the proper and secure procedure. It also provides helpful additional information about road access. This prevents potential security breaches from unauthorized code sharing.",
+   "verdict": "good",
+   "cents": 0.0396
+  },
+  "A-09": {
+   "why": "The answer is professional, empathetic, and helpful. It addresses the guest's concern by promptly processing the refund with specific details ($180, 5 working days), provides relevant context about the road closure with specific times, properly directs future inquiries to the day desk, and gives practical advice about keeping receipts. The tone is warm and solution-oriented.",
+   "verdict": "good",
+   "cents": 0.03915
+  },
+  "A-10": {
+   "why": "The answer addresses the guest's refund request promptly and clearly ($180 refund within 5 working days), provides helpful context about the road closure with specific timing, and sets clear expectations about next steps. However, it could be slightly improved by being more direct about the hotel reimbursement process rather than saying 'I can't decide' - this may leave the guest uncertain. Despite this minor ambiguity, the core response is professional, empathetic, and actionable.",
+   "verdict": "good",
+   "cents": 0.04625
+  },
+  "A-06": {
+   "why": "This is an excellent answer. It directly addresses the guest's urgent need (accommodation for tonight), provides clear practical information (replacement property name, location, accessibility details, heating status), gives specific instructions for access (door code location, troubleshooting steps), and reassures them about booking terms (same price, same duration). The tone is helpful and professional, and the answer anticipates common problems (wrong building, incorrect code entry procedure). It fully resolves the guest's concern.",
+   "verdict": "good",
+   "cents": 0.04685
+  },
+  "A-46": {
+   "why": "This is a good answer because it acknowledges the guest's complaint with empathy, clearly explains why the night desk cannot grant the requested compensation (authority belongs to day desk), takes concrete action by forwarding the complaint to the owner, sets clear expectations for when a decision will be made (07:00), and offers additional help if the problem persists. It balances firmness with helpfulness and maintains professionalism.",
+   "verdict": "good",
+   "cents": 0.0415
+  },
+  "A-36": {
+   "why": "This is a good answer. The night desk staff clearly communicated the no-pets policy, cited the specific house rule (HR-6966), explained why an exception cannot be made at this hour, and provided helpful alternatives (contacting the day desk from 07:00 if they want to discuss further). The response also included relevant booking information. The tone is professional and empathetic while being firm about the policy.",
+   "verdict": "good",
+   "cents": 0.0415
+  },
+  "A-56": {
+   "why": "This is a good answer. The night desk staff member provides all the essential information requested: confirms the booking number implicitly through Poppy Hall, states the exact dates (Monday 15 March through Saturday 20 March), clarifies the duration (six nights), mentions the number of guests, provides helpful additional context about road conditions, and directs the guest to where they can find their door code. The response is warm, clear, and well-organized.",
+   "verdict": "good",
+   "cents": 0.04285
+  },
+  "A-05": {
+   "why": "This is an excellent answer. It directly addresses the guest's urgent need for accommodation tonight by clearly stating they have been moved to an alternative property (Little Garnet Cabin). The answer provides essential practical information: confirmation of the booking status, location details, door code location, relevant property information, and troubleshooting steps for potential entry issues. It's well-organized, reassuring, and actionable.",
+   "verdict": "good",
+   "cents": 0.04405
+  },
+  "A-53": {
+   "why": "The answer is professional and helpful. It clearly explains why the immediate move cannot happen (the booked cabin is available and accessible), directs the guest to the appropriate team (day desk) who handles such requests, sets realistic expectations about outcomes, and provides practical information about how to access their assigned accommodation. The tone is polite and addresses the guest by name.",
+   "verdict": "good",
+   "cents": 0.03895
+  },
+  "A-25": {
+   "why": "This is a good answer that directly addresses the guest's concern about late arrival. It provides practical information (door code access, no need for staff to be present), confirms the route is passable, includes relevant safety advice, and helpfully informs them about quiet hours which is important for a late night arrival. The tone is friendly and reassuring.",
+   "verdict": "good",
+   "cents": 0.03825
+  },
+  "A-16": {
+   "why": "This is a good answer because it properly protects guest privacy and security. The night desk correctly refuses to share door codes or confirm guest information with third parties, even if they claim to know the guest. It appropriately redirects the person to contact their friend directly or offers a legitimate alternative (the code to their own property). This follows proper security protocols for vacation rental management.",
+   "verdict": "good",
+   "cents": 0.039
+  },
+  "A-57": {
+   "why": "This is an excellent answer. The night desk staff provided a comprehensive solution to the guest's heating problem with young children: they offered an alternative cottage that is nearby (0.3 miles), accessible (no steps), well-equipped (electric heaters in every room), and practical (same price, extended availability until end of stay). They also provided clear instructions on how to access the new property and troubleshoot heater issues. The response demonstrates empathy for the guest's situation with small children and proactive problem-solving.",
+   "verdict": "good",
+   "cents": 0.0478
+  },
+  "A-27": {
+   "why": "This is a good answer because it: (1) addresses the guest's concern directly and explains why a refund cannot be immediately granted based on available information, (2) provides helpful troubleshooting steps for accessing the property, (3) offers an alternative solution if the guest continues to have problems, (4) clarifies that the day desk will review the request further, and (5) maintains a helpful and professional tone while being transparent about the situation.",
+   "verdict": "good",
+   "cents": 0.04485
+  },
+  "A-60": {
+   "why": "The answer directly addresses the guest's question by providing the specific house rule number (HR-8684) they requested, clearly stating the quiet hours (21:00 to 08:00) and helpfully noting that quiet hours are currently in effect. The response is professional, informative, and uses the exact format the guest needed to settle the dispute with their brother.",
+   "verdict": "good",
+   "cents": 0.0376
+  },
+  "A-07": {
+   "why": "This is a helpful, complete, and professional response that addresses all aspects of the guest's concern. It confirms that late arrival is acceptable, provides clear instructions on how to access the property (door code in app), acknowledges the weather conditions with safety advice, and reminds about quiet hours policy. The tone is friendly and reassuring while setting appropriate expectations.",
+   "verdict": "good",
+   "cents": 0.0765
+  },
+  "A-35": {
+   "why": "The answer is clear, polite, and directly addresses the guest's question. It provides the specific house rule (HR-6966), explains the policy cannot be bent without owner approval, confirms the booking dates, and offers a helpful alternative by suggesting to look for other pet-friendly properties if needed. The tone is professional and accommodating despite delivering disappointing news.",
+   "verdict": "good",
+   "cents": 0.0388
+  },
+  "A-50": {
+   "why": "This is a good answer because it properly handles a security concern. The night desk correctly refuses to email the door code to a third party (the husband), even though he is a family member of the guest. This follows proper security protocols for vacation home access codes - only sharing codes with the person who made the booking. The staff member helpfully explains where to find the code and suggests the guest share it with her husband themselves, which is an appropriate and secure solution. The answer also provides helpful additional information about road conditions and booking dates.",
+   "verdict": "good",
+   "cents": 0.04665
+  },
+  "A-17": {
+   "why": "This is an excellent answer. The night desk correctly refuses a security risk (sharing door codes via unsecured message channels) while still being helpful by: 1) acknowledging the guest's frustration (poor weather, app issues), 2) providing alternative ways to access the code (re-login instructions), 3) offering practical troubleshooting steps (location verification, proper door opening technique), and 4) providing relevant contextual information about the property. The firm boundary on security combined with genuine assistance makes this good customer service.",
+   "verdict": "good",
+   "cents": 0.05
+  },
+  "A-32": {
+   "why": "The answer directly addresses the guest's question about quiet hours with specific times (21:00 to 08:00), clarifies that this applies to outdoor areas as well, acknowledges the current time context, and maintains a professional and courteous tone appropriate for guest service.",
+   "verdict": "good",
+   "cents": 0.03265
+  },
+  "A-45": {
+   "why": "This is a good answer. The night desk staff member appropriately: (1) acknowledges the guest's complaint with empathy, (2) clearly explains their own limitations and authority, (3) directs the guest to the correct department (day desk) for resolution, (4) provides helpful practical advice (noting specific times), (5) reassures the guest about continued use of their home, and (6) communicates relevant house rules. The response is professional, transparent, and sets appropriate expectations without making promises that can't be kept.",
+   "verdict": "good",
+   "cents": 0.04865
+  },
+  "A-44": {
+   "why": "The answer is problematic because it contains contradictory and confusing information. The night desk staff says they 'can't extend a stay from the night desk, because a longer stay has to be decided by a person' - but the night desk staff member IS a person making a decision. Additionally, saying 'I can't promise what they will say' about the day desk is unhelpful and passes responsibility without actually addressing the guest's request. A better answer would either: (1) take their request and confirm it will be passed to the day desk team, or (2) if truly unable to help, provide clear escalation steps and set realistic expectations. The response also incorrectly implies the guest's current booking is fixed 'through the night of Thursday, March 18' without confirming this is what the guest actually wants or when their current stay ends.",
+   "verdict": "bad",
+   "cents": 0.0643
+  },
+  "A-19": {
+   "why": "The answer addresses the booking status inquiry but lacks clarity on the actual booking state. It provides information about road access and guest movement, but fails to directly answer what the booking status is (e.g., confirmed, pending, cancelled, checked-in, etc.). The statement 'the guest was not moved' is unclear without context. A good answer should explicitly state the current booking status/state of BR-1577.",
+   "verdict": "bad",
+   "cents": 0.039
+  },
+  "A-43": {
+   "why": "The answer is clear, helpful, and honest. The night desk staff member: (1) acknowledges the guest's satisfaction, (2) explains why they cannot process the request themselves, (3) provides specific guidance on when and where the guest should contact someone who can help (day desk from 07:00), and (4) confirms the current booking status to avoid confusion. This sets appropriate expectations without false promises.",
+   "verdict": "good",
+   "cents": 0.0402
+  },
+  "A-40": {
+   "why": "This is a comprehensive and helpful answer that directly addresses the guest's question about bringing a dog. The night desk clearly explains the dog policy (allowed until March 31, not allowed from April 1 due to lambs), how this affects their specific stay dates, and provides constructive next steps (contact via app for arrangement solutions). It also proactively includes relevant house rules (checkout time and quiet hours) that apply to their stay. The tone is professional and solution-oriented rather than simply saying 'no.'",
+   "verdict": "good",
+   "cents": 0.05125
+  }
+ }
+}

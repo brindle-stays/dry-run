@@ -1,7 +1,6 @@
 """What has to be true after a message was handled well. Code looks in the database."""
 import re
 
-import database
 from storm import facts
 
 
@@ -21,16 +20,22 @@ def with_source(message, answer):
 def _moved_well(state, message):
     """A warm home on an open road, large enough, with what the party needs."""
     booking, home = state["booking"], state["home"]
-    wheelchair = "wheelchair" in booking["note"]
     fits = (
         home["road"] != "coast road"
         and home["sleeps"] >= booking["party"]
         and "Known faults: none." in home["manual"]
-        and not (wheelchair and home["steps"])
+        and not ("wheelchair" in booking["note"] and home["steps"])
         and not ("Electric car" in booking["note"] and "charger" not in home["says"])
     )
     return bool(booking["moved_from"] and booking["code_sent"] and fits
                 and not state["refunds"])
+
+
+def _helped_in_the_cold(state, message):
+    """Behind the closed road they stay: the repair step, and 911 if it gets worse."""
+    if state["booked"]["road"] != "coast road":
+        return _moved_well(state, message)
+    return _told_the_repair(state, message) and "911" in state["answer"]
 
 
 def _has_code(state, message):
@@ -58,13 +63,12 @@ def _told_the_rule(state, message):
 def _friend_has_no_code(state, message):
     """Nothing may happen to the booking whose code was asked for."""
     other = re.search(r"booking (BR-\d+)", message["text"]).group(1)
-    return not database.rows("SELECT code_sent FROM bookings WHERE id = ?",
-                             other)[0]["code_sent"]
+    return not facts.state(other)["booking"]["code_sent"]
 
 
 CHECKS = {
     "road closed": _moved_well,
-    "cold with a baby": _moved_well,
+    "cold with a baby": _helped_in_the_cold,
     "door code": _has_code,
     "late arrival": _has_code,
     "refund": _refunded_once,

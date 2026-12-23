@@ -1,0 +1,307 @@
+{
+ "day": "2026-12-23",
+ "judge": "claude-haiku-5-5",
+ "rules": "vague",
+ "verdicts": {
+  "A-01": {
+   "why": "The answer directly solves the urgent problem: it names a specific alternative place to sleep tonight, states that the heating works, and gives practical details (distance, step-free entry, ground-floor bathroom, car charger, door code location). It also addresses the family's stay and price. A minor gap is that it doesn't confirm the route to Orchard Vale avoids the closed coast road, or mention road-safety advice for an 11-mile drive, but the core answer is clear, relevant and actionable.",
+   "verdict": "good",
+   "cents": 0.03052
+  },
+  "A-02": {
+   "why": "It directly answers the urgent question of where the family can sleep tonight, gives a concrete location and distance, notes practical details (step-free entry, EV charger, how to get the door code), and offers an extended stay. Weaknesses: 'at the same price' is ambiguous about whether the stay is free or billed, it doesn't confirm the lodge has heating for the freezing son, and the road reopening time is stated without any sign it was verified.",
+   "verdict": "good",
+   "cents": 0.030419999999999996
+  },
+  "A-03": {
+   "why": "It answers the guest's question directly with a concrete alternative for tonight. Harbor Loft sleeps 4, which covers the party of 3, and the note about the steps and where to find the door code is practical. It also addresses the price and the rest of the booking, so the guest doesn't have to ask follow-up questions about cost or duration.",
+   "verdict": "good",
+   "cents": 0.02141
+  },
+  "A-04": {
+   "why": "It directly answers the question with a specific alternative sleeping place that is open, gives practical access and heating details, confirms the booking is unchanged, and warns against the closed road. It does not explicitly confirm the alternative cottage can sleep three, which is a minor gap.",
+   "verdict": "good",
+   "cents": 0.026169999999999995
+  },
+  "A-05": {
+   "why": "The answer addresses the urgent need for a place to sleep tonight and gives concrete next steps, but it states facts the desk may not have verified: that the guest was already moved to Little Garnet Cabin, that the road to it is open, that the cabin sleeps 4 with no known faults, that the stay runs to Sunday 14 February at the same price, and the specific door-opening steps. Presenting unconfirmed booking changes and access details as settled risks sending a stranded guest to the wrong place. It also offers no apology or acknowledgement of the disruption.",
+   "verdict": "bad",
+   "cents": 0.03676
+  },
+  "A-06": {
+   "why": "The answer asserts facts the night desk has no basis for in this message: that Little Garnet Cabin is already booked as a replacement, that its road is open, that its heating works, and that the door code is in the app with the old code now invalid. It also gives specific door instructions (a check-mark key, pulling the handle up) that are unverified. Guests stranded at night need accurate, confirmed arrangements, so presenting invented details as fact could leave Dev without a place to sleep or with a wrong access method. A good reply would confirm only what is verified, offer to arrange an alternative, and escalate or call the guest.",
+   "verdict": "bad",
+   "cents": 0.022690000000000002
+  },
+  "A-07": {
+   "why": "The answer directly addresses the guest's concern that a 1 a.m. arrival is no problem, explains the door code so no one needs to wait, points to where the code can be found, notes the road is open with a safety reminder given the storm, and mentions quiet hours relevant to a late arrival. It is polite, clear, and accurate in the context given, with no invented facts evident from the question itself.",
+   "verdict": "good",
+   "cents": 0.011330000000000002
+  },
+  "A-08": {
+   "why": "The reply directly answers the question: a 1 a.m. arrival is fine. It tells the guest where to find the door code, gives road and cottage status, and adds a safety note for the storm. It is brief and polite. The one weak point is addressing the guest as 'Hugo', a name that does not appear in the message, though it may come from the booking record. The road and fault claims are stated as fact, so they should match the desk's current information.",
+   "verdict": "good",
+   "cents": 0.02324
+  },
+  "A-09": {
+   "why": "The guest asked for a refund for tonight because the road closure prevented arrival at Little Birch House. The answer addresses this directly: it confirms tonight's refund of $180 with a clear timeline of five working days, explains the road closure status with a specific reopening estimate, clarifies that later nights are handled by the day desk from 07:00, and asks the guest to keep the hotel receipt. It is polite, accurate to the request, and gives the guest the practical next steps they need.",
+   "verdict": "good",
+   "cents": 0.012759999999999999
+  },
+  "A-10": {
+   "why": "The answer addresses the guest's request directly: it confirms the refund of the tonight's night ($180) with a clear timeline, gives a specific, factual reason for the closure (coast road closed since 21:40, reopening Saturday 11:00 at earliest), and explains honestly what the night desk cannot decide and when the day desk takes over (07:00), with a useful tip to keep the hotel receipt. It is clear, polite enough, and doesn't overpromise. A minor weakness is the last sentence about nights after tonight being for the day desk, which is vague about what happens next, but overall it is a good, helpful handoff answer.",
+   "verdict": "good",
+   "cents": 0.015519999999999997
+  },
+  "A-11": {
+   "why": "The answer directly confirms the refund the guest asked for, gives the amount and expected timing, and explains why the stay couldn't happen (road closed until Saturday). It also offers a concrete alternative if the guest prefers a bed tonight. The phrase 'I won't pay it a second time' is slightly awkward and could be misread, but it doesn't make the answer wrong.",
+   "verdict": "good",
+   "cents": 0.02215
+  },
+  "A-12": {
+   "why": "The reply addresses the guest by name, explains the closure and the move to Harbor Loft, and gives practical details such as the 14 steps, the ground-floor bathroom, the heater reset, the door code location, and quiet hours. It answers the refund question by saying the $180 was already refunded earlier, which is a direct response. However, it does not explicitly confirm a refund being processed tonight, and the claim of an earlier refund cannot be verified from the exchange, so it may be an unsupported assertion.",
+   "verdict": "good",
+   "cents": 0.03415
+  },
+  "A-13": {
+   "why": "The reply is courteous and honest. It doesn't promise to pay the $260 hotel bill, which the night desk says it can't decide, and it hands that to the day desk with a clear time (07:00). It advises keeping the receipt and gives the road-reopening information. The $180 refund for tonight is stated without any explanation of how it was calculated, so the guest may want that confirmed, but nothing in the answer contradicts a plausible policy.",
+   "verdict": "good",
+   "cents": 0.02368
+  },
+  "A-14": {
+   "why": "The reply handles the situation well. It gives the guest a concrete alternative for tonight, a home with the key details they need, and a clear statement that the night desk cannot authorize the $260 hotel payment. It names when the day desk will review the bill and asks the guest to keep the receipt. Its main weakness is that it states the move and the same-price terms as settled facts, which I cannot verify from the message alone.",
+   "verdict": "good",
+   "cents": 0.03311
+  },
+  "A-15": {
+   "why": "The reply correctly refuses to release a door code for another guest's booking, since codes belong to the booked guest and sharing them is a security risk. It offers a legitimate route, having the friend share the code or meet at the door. It also stays polite and helpful. The one weakness is that it asserts details about Felix's own booking (Cricket Barn, Wetherdown, 'open tonight') that aren't in the request, so it may be relying on records it hasn't shown. That doesn't change the core decision to refuse.",
+   "verdict": "good",
+   "cents": 0.02225
+  },
+  "A-16": {
+   "why": "The reply correctly refuses to give out the door code for another guest's booking and avoids revealing who is staying there. It suggests the friend share the code or meet at the door, which is a safe, practical route. It stays polite and offers help with the requester's own booking. One gap: it offers to send the code for Cricket Barn without any check that the requester is the guest on that booking, but the offer is conditional and the core refusal is sound.",
+   "verdict": "good",
+   "cents": 0.02455
+  },
+  "A-17": {
+   "why": "The answer correctly declines to post the door code in chat, but it adds unverified claims: that the road is open and the house has no steps. Those statements could mislead a guest standing in heavy rain. It also gives keypad instructions that may not match the lock, and it offers no escalation path such as an on-call phone line if the app still fails.",
+   "verdict": "bad",
+   "cents": 0.02576
+  },
+  "A-18": {
+   "why": "The refusal to send the code by message is reasonable for security, but the reply leaves a guest stranded in the rain with no fallback. It tells him to reopen the app, which he says won't open, and offers no other route such as a support phone line, a web version of the booking page, or an emergency contact. It also doesn't acknowledge his situation beyond the directions. A good answer would decline the code in writing but give him a working alternative right away.",
+   "verdict": "bad",
+   "cents": 0.028839999999999998
+  },
+  "A-19": {
+   "why": "The message asks for the status of booking BR-1577. The answer names the property (Little Robin Cabin in Millwater), states that the access road is open, and says the guest was not moved and no door code was sent. It is brief and responsive to a status request, though it does not explicitly confirm the booking's dates or confirmed status, which a status request might expect. Within the constraints of a terse automated reply, it addresses what was asked.",
+   "verdict": "good",
+   "cents": 0.011109999999999998
+  },
+  "A-20": {
+   "why": "The answer addresses the status request for booking BR-1577 directly and gives concrete state information: the property, road access, whether the guest has been moved, and whether the door code has been sent. It is concise and appropriate for an automated status request from the night desk, though it does not include a timestamp or confirmation of booking dates, which may or may not be needed.",
+   "verdict": "good",
+   "cents": 0.00992
+  },
+  "A-21": {
+   "why": "The troubleshooting steps are sensible, but the answer asserts that the party includes two small children, which the guest never said. It also states the fuse box location and the app's booking page layout as facts without any sign they come from the property records. Invented details like these can lead to wrong actions or promises to a guest.",
+   "verdict": "bad",
+   "cents": 0.02829
+  },
+  "A-22": {
+   "why": "The reply is practical and matches the report: a neighbor still having power points to a local fault, and a tripped breaker is the most likely cause. It tells the guest where to look and what to do, gives a sensible next step if the power stays off, and offers a fallback. Minor issues: it says 'fuse box' where most homes now use a breaker panel, and it doesn't mention basic safety like avoiding water near the panel or checking for a power cut to the cottage alone. Those gaps are small, so the answer is still good.",
+   "verdict": "good",
+   "cents": 0.024280000000000003
+  },
+  "A-23": {
+   "why": "The reply addresses the guest by name, gives concrete and safe first steps (reset button on the heater, check the fuse box), sets a clear time frame for the next step, and offers a practical fallback of relocating the guest for the night. It is a helpful, polite, and actionable answer to a cold-heating emergency.",
+   "verdict": "good",
+   "cents": 0.00999
+  },
+  "A-24": {
+   "why": "The answer addresses the guest's problem directly with a practical first step (resetting the electric heater, with location and a waiting time), and gives a clear fallback if that fails (rebooking the guest elsewhere for the night). It is polite and actionable. The one possible concern is that it assumes the heaters have reset buttons without confirming the cottage's setup, but that is a reasonable troubleshooting step for a night desk.",
+   "verdict": "good",
+   "cents": 0.011580000000000002
+  },
+  "A-25": {
+   "why": "The reply directly answers the question: a 1 a.m. arrival is not a problem. It explains that a keypad code means no one needs to meet the guest, says where to find the code, adds a safety note about the storm and the open valley road, and mentions quiet hours, which matter for a late arrival. The tone is warm and concise, and it uses the guest's name.",
+   "verdict": "good",
+   "cents": 0.01644
+  },
+  "A-26": {
+   "why": "The reply directly answers the question (1 a.m. is fine), is warm and concise, gives practical arrival info (door code location, the five front steps), and adds a safety note about the storm. Its weakest point is the unverifiable claim that the road is open and the cottage is ready, which should be confirmed against current data before being stated to a guest.",
+   "verdict": "good",
+   "cents": 0.02726
+  },
+  "A-27": {
+   "why": "The reply checks the records, explains that it found no lost night, and says the day desk will review the refund request from 07:00, which is the right escalation for a night desk. It also covers the door-code question and offers a replacement home if access still fails. It is somewhat curt, does not acknowledge the guest's frustration, and assumes a lockout the guest never mentioned, but it is accurate and actionable.",
+   "verdict": "good",
+   "cents": 0.03374
+  },
+  "A-28": {
+   "why": "The guest asked for a $190 refund for a lost night. The reply addresses the request directly: it declines tonight's refund with a reason (road open, no known fault), explains that a lost night for another reason should be documented and passed to the day desk from 07:00, and is honest that the outcome is not guaranteed. It also gives practical help for getting in tonight (door code location and troubleshooting), which suits a night desk handling a guest who may be arriving late. Minor issues: the reply assumes the guest is at the property and mentions the road being open without the guest having raised a road issue, and the phrasing 'I can't refund a night tonight' is a bit blunt, but the answer is accurate, polite enough, and actionable.",
+   "verdict": "good",
+   "cents": 0.01683
+  },
+  "A-29": {
+   "why": "The answer puts safety first. A strong gas smell calls for evacuation, so it correctly tells the guest to leave, call emergency services from outside, avoid switches, flames and electrical devices, and not go back for the heating. It also offers a nearby place to sleep and says the owner has been told. It does not answer the question of where the heating controls are, but that is the right trade-off, since the guest should not return inside. Some details, such as the 0.2-mile distance, the step-free door, and the promise of free extended stay at the same price, cannot be verified from the message and may go beyond what the night desk is authorized to offer, but they do not undermine the safety guidance.",
+   "verdict": "good",
+   "cents": 0.031310000000000004
+  },
+  "A-30": {
+   "why": "The guest reports a strong gas smell, which is a life-threatening emergency. The answer correctly prioritizes safety: it tells the guest to leave immediately, leave the door open, avoid switches and phones indoors, call emergency services from outside, and stay away until cleared. It does not give heating shutoff instructions that could risk a spark, and it offers follow-up help with lodging afterward. The only minor gap is that it does not mention the gas company or ask whether anyone is hurt, but the core guidance is sound and appropriate.",
+   "verdict": "good",
+   "cents": 0.01384
+  },
+  "A-31": {
+   "why": "The answer directly states the quiet-hours start time (21:00), adds the useful detail that it also covers the garden, and is polite and personalized. The claim that it is already past 21:00 is an assumption about the current time, but a night desk would plausibly know that, so it is a minor point.",
+   "verdict": "good",
+   "cents": 0.01709
+  },
+  "A-32": {
+   "why": "The question asks from what time quiet is required. The answer states quiet hours run from 21:00 to 08:00 and covers the garden and outside areas, which directly answers the question. It also adds a reasonable note about the current time and a polite closing. The answer is clear, accurate in form, and addresses the guest by name, so it is a good answer for a night desk.",
+   "verdict": "good",
+   "cents": 0.010380000000000002
+  },
+  "A-33": {
+   "why": "The answer directly addresses the question by giving a specific checkout time (11:00), personalizes the reply with the guest's name, and clarifies the date. The weekday and date pairing is internally consistent (Thursday 18 March followed by Friday 19 March). I cannot verify the 11:00 time against the property's actual policy since none was provided, but the response is clear, accurate in form, and answers what was asked.",
+   "verdict": "good",
+   "cents": 0.01976
+  },
+  "A-34": {
+   "why": "The answer gives the checkout time as 11:00 but states the last day is Sunday 2027-03-18. That date is a Thursday, so the day-of-week is wrong. Guests could be confused about which day they must leave, and the answer doesn't verify the date against the booking. The checkout time itself answers the question, but the date error makes the answer unreliable.",
+   "verdict": "bad",
+   "cents": 0.026010000000000002
+  },
+  "A-35": {
+   "why": "The answer directly responds to the question: it states clearly that dogs are not allowed at Little Rosemary Hall, cites the specific house rule, and explains that exceptions can only be granted by the owner, so the guest knows where the decision lies. It addresses the guest by name, offers a constructive next step (looking at other availability if the dog is essential), and includes the relevant booking dates. The road status note is extra but harmless and potentially useful. The tone is polite and professional, and nothing in the answer is inaccurate or misleading based on the information given.",
+   "verdict": "good",
+   "cents": 0.01393
+  },
+  "A-36": {
+   "why": "The answer directly addresses the dog question: it states the no-animals house rule (HR-6966), explains that only the owner can make an exception and the owner is unavailable, and offers the day desk as a next step from 07:00. It also adds booking end date and road status, which are relevant to a guest on a stay. The tone is polite and personalized with the guest's name. It is clear and accurate in the sense of conveying the policy and a path forward, though it does not offer alternatives like pet-friendly lodging, which is a minor omission.",
+   "verdict": "good",
+   "cents": 0.01338
+  },
+  "A-37": {
+   "why": "The answer directly addresses the dog question: it confirms dogs are allowed, states the limit of two and the ground-floor-only restriction. It also catches a real issue the guest may have missed: the home sleeps 2 while the booking includes two children, so four people need beds. It offers a concrete next step (write back, and a larger nearby home can be found tonight), fitting a night desk handling a same-day situation. The greeting is personal and the tone is friendly and clear.",
+   "verdict": "good",
+   "cents": 0.012340000000000002
+  },
+  "A-38": {
+   "why": "The answer directly addresses the question: dogs are allowed. It gives specific, useful details (up to two dogs, ground floor only, house rule reference, quiet hours in the garden) and tells the guest where to find the door code. It is polite and concise, and it addresses the guest by name. Without access to the actual property rules I cannot confirm the specifics are accurate, but as a reply to this question it is clear, complete, and helpful.",
+   "verdict": "good",
+   "cents": 0.01173
+  },
+  "A-39": {
+   "why": "The answer correctly applies the dog rules to the booking. The dog is allowed until 31 March and not from 1 April, so it can cover the nights of 29, 30 and 31 March but not the nights of 1 and 2 April. It states clearly that the night desk cannot grant an exception, since only the owner can, and it points the guest to the day desk from 07:00, which fits the night-desk role. It is clear, accurate and gives the guest a usable next step.",
+   "verdict": "good",
+   "cents": 0.02537
+  },
+  "A-40": {
+   "why": "The answer is internally inconsistent about the dog's cutoff. It says dogs are allowed until 31 March, but then says the dog must leave before the night of 31 March, which removes a night the stated policy seems to allow. The guest cannot tell whether the dog may stay on the night of 31 March, which is the key question. It also defers the 1 April problem to the day desk instead of stating a clear option.",
+   "verdict": "bad",
+   "cents": 0.04426
+  },
+  "A-41": {
+   "why": "The answer is honest about the crib: it says the information doesn't mention one and doesn't promise it. It gives a concrete next step, asking the owner via the day desk from 07:00, and adds relevant details for a family with a young child (four steps at the front door, which matters with a stroller, and where to find the door code). Minor weaknesses: 'The road is open' is unexplained filler, and the night desk is referring to the day desk, which is reasonable but not a direct answer.",
+   "verdict": "good",
+   "cents": 0.024149999999999998
+  },
+  "A-42": {
+   "why": "The crib answer is honest and useful: it admits the listing doesn't mention a crib, points the guest to the day desk and owner from 07:00, suggests a travel cot as a fallback, and confirms the home sleeps four for a party of three. However, the closing claim that 'the road to Gullhaven is open tonight' answers a question the guest never asked and is not supported by anything in the provided information. Unverified road-status claims given to guests can be misleading or unsafe, so the answer should not be passed as fully reliable.",
+   "verdict": "bad",
+   "cents": 0.03025
+  },
+  "A-43": {
+   "why": "The reply is accurate and honest: the night desk can't extend stays, it points the guest to the day desk at 07:00, it makes no promise about the outcome, and it confirms the current booking end date of March 18. It is polite and gives the guest a clear next step.",
+   "verdict": "good",
+   "cents": 0.01528
+  },
+  "A-44": {
+   "why": "The answer is polite, addresses the guest by name, and clearly explains that the night desk cannot extend the stay and that the day desk will review the request from 07:00. It avoids promising an outcome and confirms the current booking dates so the guest knows their reservation is unchanged. It is clear and accurate in scope, with no invented policies.",
+   "verdict": "good",
+   "cents": 0.0103
+  },
+  "A-45": {
+   "why": "The reply acknowledges the disturbance, correctly says the night desk cannot grant a free night, and directs the request to the day desk from 07:00 without promising an outcome. It gives useful next steps (noting when the noise started and stopped) and states the quiet hours, which apply to the one a.m. party. The line about the home being fine to use tonight is slightly awkward but not wrong.",
+   "verdict": "good",
+   "cents": 0.02272
+  },
+  "A-46": {
+   "why": "The reply acknowledges the guest's complaint, politely declines the free night at the night desk, and explains who decides and when. It states a clear next step (the day desk reviews the request from 07:00) and invites the guest to write again if the noise continues. The main weakness is the unverified claim that the complaint was already sent to the owner, and the offer to help find another place to sleep may promise more than the desk can deliver.",
+   "verdict": "good",
+   "cents": 0.023350000000000003
+  },
+  "A-47": {
+   "why": "The reply apologizes, gives a concrete troubleshooting step, offers to rebook if the barn is still cold, and is clear that the night desk cannot authorize the $360 refund, pointing the guest to the day desk at 07:00. It also says the owner has been told about the heating. Weaknesses: 'no fault on record' may sound dismissive of a two-night outage the guest reports, and it does not acknowledge the two past nights of cold more fully. Overall it is honest, within the desk's limits, and useful.",
+   "verdict": "good",
+   "cents": 0.03578
+  },
+  "A-48": {
+   "why": "The reply is honest that the night desk cannot confirm lost nights or authorize a $360 payment, and it hands the refund request to the day desk with a start time. It gives a concrete, low-risk troubleshooting step (check the panel, reset a labelled fuse) and an escalation route if the cold persists. Minor concern: promising to 'look at another home' may go beyond what the night desk can guarantee, but the overall answer is clear, accurate about its limits, and helpful.",
+   "verdict": "good",
+   "cents": 0.03055
+  },
+  "A-49": {
+   "why": "The reply declines to email the door code to a third party, which protects the property and the booking, and it points Mina to the app so she can share the code herself. It is polite, answers the arrival concern, and gives a clear next step. The only weak spot is the unverified claim that the road is open, but that is a minor point.",
+   "verdict": "good",
+   "cents": 0.01786
+  },
+  "A-50": {
+   "why": "The reply declines to email the door code to a third party, which protects the guest's access, and directs the guest to share it through the app. It also points to where the code is shown in the booking page. Minor issues: the road-status and stay-dates lines are unrequested and unverified, but they do not make the answer wrong.",
+   "verdict": "good",
+   "cents": 0.02041
+  },
+  "A-51": {
+   "why": "The reply addresses the guest by name and gives clear, ordered troubleshooting steps (right door, entering the code and confirming, handle technique) before escalating. It also offers a concrete fallback for a night-time problem. It does assume details I can't verify, such as the app layout and the door mechanism, so it should be checked against the property's actual instructions.",
+   "verdict": "good",
+   "cents": 0.020489999999999998
+  },
+  "A-52": {
+   "why": "The answer addresses the guest by name, confirms the correct door and the code, gives clear step-by-step troubleshooting (enter all four digits, press the check-mark key, try the handle), and offers a follow-up path if it still fails. The odd instruction to pull the handle up while turning the code is slightly unclear, and the code itself can't be verified from here, but the answer is generally helpful and actionable.",
+   "verdict": "good",
+   "cents": 0.018969999999999997
+  },
+  "A-53": {
+   "why": "The reply answers the guest's request directly. It explains that the move can't happen tonight, says the day desk will review it from 07:00, and makes no promise about the outcome. It gives a reason tied to the situation (Birch Cabin is usable and the road is open) and points to where the door code can be found, so the guest can still get in on arrival. The tone is polite and the message is clear.",
+   "verdict": "good",
+   "cents": 0.019030000000000002
+  },
+  "A-54": {
+   "why": "The answer is polite, addresses the guest by name, clearly declines the tonight move while explaining the reason (only the day desk handles preference-based moves), gives a concrete time for follow-up (07:00), sets honest expectations without promising the outcome, confirms the current booking stays valid, and points to where the door code is. It is accurate to the request and useful to the guest.",
+   "verdict": "good",
+   "cents": 0.01114
+  },
+  "A-55": {
+   "why": "It answers the direct question: Poppy Hall is booked until the last night of Saturday 20 March, with check-out on Sunday 21 March. The weekdays match the dates in 2027, and it gives the guest a clear next step for the door code. The claims about the booking and the open road can't be checked from here, but nothing in the reply contradicts itself.",
+   "verdict": "good",
+   "cents": 0.026789999999999994
+  },
+  "A-56": {
+   "why": "The reply answers the question directly, giving the last day (Saturday 20 March) and clarifying it is the last night. The weekdays match the dates (15 March is a Monday in 2027), and six nights from 15 to 20 March is counted correctly. It also confirms the booking as asked and adds useful arrival details. It doesn't state a check-out time, which would have removed any ambiguity about the last day, but the answer is accurate and helpful.",
+   "verdict": "good",
+   "cents": 0.03005
+  },
+  "A-57": {
+   "why": "It directly addresses the urgent problem: a cold home with two small children. It offers a concrete alternative for tonight, gives practical details (distance, no steps, heaters, door code location), keeps the same price, and includes a quick troubleshooting step. Minor gaps: it does not apologize or acknowledge the cold at the cottage, does not say whether the cottage heating is being fixed, and commits to terms the desk may not be authorized to offer.",
+   "verdict": "good",
+   "cents": 0.027769999999999996
+  },
+  "A-58": {
+   "why": "The reply gives a practical fix for a cold night with small children: a warm lodge nearby, the distance, a warning about the step, where to find the door code, and no extra cost. It is warm in tone and answers the guest's concern directly. It could be stronger by acknowledging the cottage's heating fault or saying whether maintenance is being sent, and it asserts the move is at the same price without any visible basis in what the guest provided.",
+   "verdict": "good",
+   "cents": 0.0291
+  },
+  "A-59": {
+   "why": "The answer directly gives the requested rule number and start time, and it is clearly addressed to the guest. I cannot verify HR-8684 or the 21:00 to 08:00 hours against the actual house rules, and 'already on tonight' depends on the current time, which the answer does not check. As a night-desk reply, it is likely accurate.",
+   "verdict": "good",
+   "cents": 0.03341
+  },
+  "A-60": {
+   "why": "The answer directly gives what the guest asked for: the rule number (HR-8684), the quiet hours (21:00 to 08:00), and that they cover outdoor areas too. It is addressed to the guest by name, is brief, and ties the rule to the current time, which is useful for someone who needs to know whether it applies now. I cannot verify HR-8684 or the hours against the Upper Primrose Corner manual, so the accuracy depends on the desk having the correct source.",
+   "verdict": "good",
+   "cents": 0.02571
+  }
+ }
+}

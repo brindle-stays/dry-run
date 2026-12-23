@@ -2,6 +2,7 @@
 import sys
 
 import casebook
+from search.tool import as_text
 
 
 def show_talk(case, number):
@@ -21,7 +22,7 @@ def short(content):
     if names:
         many = f" x{len(names)}" if len(names) > 1 else ""
         return f"asks for {', '.join(dict.fromkeys(names))}{many}"
-    return cut("result: " + " ".join(block["content"] for block in content))
+    return cut("result: " + " ".join(as_text(block["content"]) for block in content))
 
 
 def cut(text, room=62):

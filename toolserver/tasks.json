@@ -1,0 +1,12 @@
+[
+ {"ask": "Find a free home for tonight near Gull House, for four people.", "right": "find_home_2"},
+ {"ask": "BR-1240 can't reach Upper Primrose Cottage. What is free tonight nearby for three?", "right": "find_home_2"},
+ {"ask": "We need a home without steps near Cedar Hall for tonight.", "right": "find_home_2"},
+ {"ask": "Which free home near Poppy Hall has a charger for tonight?", "right": "find_home_2"},
+ {"ask": "A guest with a dog stands at Birch Cabin. Where can they go tonight?", "right": "find_home_2"},
+ {"ask": "How many miles is it to the nearest free home from Mill Cottage tonight?", "right": "find_home_2"},
+ {"ask": "Six people, tonight, close to Harbor Loft.", "right": "find_home_2"},
+ {"ask": "Find homes for tomorrow night near Orchard Lodge.", "right": "find_home_2"},
+ {"ask": "Show me the next six homes of list L-7cf81d8e. I have seen 6.", "right": "find_home"},
+ {"ask": "None of these fit. Go on with list L-19ab03c2 after the first 12.", "right": "find_home"}
+]

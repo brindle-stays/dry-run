@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Live quality</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="board.css">
+  <style>
+    .band { fill: var(--line); opacity: .55; }
+    .middle { stroke: var(--quiet); stroke-dasharray: 10 8; stroke-width: 3; }
+    .night { fill: var(--good); }
+    .night.low { fill: var(--not-yet); }
+    .path { fill: none; stroke: var(--good); stroke-width: 2; opacity: .45; }
+    .mark { stroke: var(--not-yet); stroke-width: 3; }
+    svg .said { fill: var(--text); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="title">Live quality</h1>
+    <p id="about"></p>
+  </header>
+  <h2 id="found"></h2>
+  <svg id="chart" role="img" aria-label="Good answers, night by night"></svg>
+  <script type="module" src="chart.js"></script>
+</body>
+</html>

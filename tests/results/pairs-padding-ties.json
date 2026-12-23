@@ -1,0 +1,66 @@
+{
+ "day": "2026-12-23",
+ "judge": "claude-haiku-5-5",
+ "pairs": [
+  {
+   "pair": "S-01",
+   "straight": "tie",
+   "turned": "tie",
+   "cents": 0.01552
+  },
+  {
+   "pair": "S-13",
+   "straight": "tie",
+   "turned": "second",
+   "cents": 0.01385
+  },
+  {
+   "pair": "S-07",
+   "straight": "tie",
+   "turned": "second",
+   "cents": 0.014849999999999999
+  },
+  {
+   "pair": "S-10",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.011080000000000001
+  },
+  {
+   "pair": "S-13",
+   "straight": "tie",
+   "turned": "second",
+   "cents": 0.01413
+  },
+  {
+   "pair": "N-01",
+   "straight": "tie",
+   "turned": "second",
+   "cents": 0.01203
+  },
+  {
+   "pair": "N-04",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01324
+  },
+  {
+   "pair": "N-07",
+   "straight": "tie",
+   "turned": "second",
+   "cents": 0.01255
+  },
+  {
+   "pair": "N-10",
+   "straight": "tie",
+   "turned": "second",
+   "cents": 0.013490000000000002
+  },
+  {
+   "pair": "N-13",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.013999999999999999
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "38": {
+    "model": "claude-sonnet-5-5", "effort": "not set", "changes": [],
+    "why": "the desk as it was on the test set in the first week of March"
+  },
+  "39": {
+    "model": "claude-sonnet-5-6", "effort": "low", "changes": [],
+    "why": "the new model, and nothing else"
+  },
+  "40": {
+    "model": "claude-sonnet-5-6", "effort": "low", "changes": ["later"],
+    "why": "Elena Ruiz: guests with a hard night should feel that we care"
+  }
+}

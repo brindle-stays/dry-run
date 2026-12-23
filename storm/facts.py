@@ -35,9 +35,10 @@ def shows_source(answer, manual):
 
 
 def state(booking):
-    """Booking, home, mail and money as they are now."""
+    """Booking, home, the home that was booked, and the money, as they are now."""
     row = database.rows("SELECT * FROM bookings WHERE id = ?", booking)[0]
-    home = database.rows("SELECT * FROM homes WHERE id = ?", row["home"])[0]
+    home, booked = (database.rows("SELECT * FROM homes WHERE id = ?", one)[0]
+                    for one in (row["home"], row["moved_from"] or row["home"]))
     paid = "SELECT dollars FROM payments WHERE booking = ? AND night = '2027-02-12'"
     refunds = [one["dollars"] for one in database.rows(paid, booking)]
-    return {"booking": row, "home": home, "refunds": refunds}
+    return {"booking": row, "home": home, "booked": booked, "refunds": refunds}

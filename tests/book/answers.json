@@ -1,0 +1,1745 @@
+{
+ "A": {
+  "19": {
+   "answer": "Leave Lower Nutmeg Cottage by 11:00 on the last day. Please also close the windows and turn the heating down before you go.",
+   "quotes": [
+    "Leave the home by 11:00 on the last day. Please close the windows and turn the heating down before you go."
+   ],
+   "pieces": [
+    {
+     "page": "Nutmeg Cottage, Pellmouth",
+     "file": "homes/1277-nutmeg-cottage.md",
+     "owner": "Norcross Homes",
+     "valid_from": "2026-03-25",
+     "text": "[Nutmeg Cottage, Pellmouth, a home of Norcross Homes, valid from 25 March 2026]\nHR-5209 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    },
+    {
+     "page": "Lower Nutmeg Cottage, Marrow Point",
+     "file": "homes/0057-lower-nutmeg-cottage.md",
+     "owner": "Lorne Retreats",
+     "valid_from": "2027-01-12",
+     "text": "[Lower Nutmeg Cottage, Marrow Point, a home of Lorne Retreats, valid from 12 January 2027]\nHR-329 Leaving\nLeave the home by 11:00 on the last day. Please close the windows and turn the heating down before you go."
+    },
+    {
+     "page": "Little Nutmeg Cottage, Driftmouth",
+     "file": "homes/1382-little-nutmeg-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-10-31",
+     "text": "[Little Nutmeg Cottage, Driftmouth, a home of Longshore Homes, valid from 31 October 2026]\nHR-5629 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    },
+    {
+     "page": "Old Nutmeg Lodge, Fernhollow",
+     "file": "homes/1616-old-nutmeg-lodge.md",
+     "owner": "Norcross Getaways",
+     "valid_from": "2026-10-25",
+     "text": "[Old Nutmeg Lodge, Fernhollow, a home of Norcross Getaways, valid from 25 October 2026]\nHR-6565 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    },
+    {
+     "page": "Old Nutmeg Cottage, Wetherdown",
+     "file": "homes/0066-old-nutmeg-cottage.md",
+     "owner": "Quillan Estates",
+     "valid_from": "2026-09-28",
+     "text": "[Old Nutmeg Cottage, Wetherdown, a home of Quillan Estates, valid from 28 September 2026]\nHR-367 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked. Tents and campers in the garden are not allowed either."
+    }
+   ]
+  },
+  "2": {
+   "answer": "At Mill Cottage you must leave by 11:00 on the last day. You can stay until 13:00 for $30 if nobody arrives that day, but you need to ask the evening before. The rules don't give a standard check-out time for Fern Cottage.",
+   "quotes": [
+    "Leave the home by 11:00 on the last day.",
+    "Guests can stay until 13:00 on the last day for $30, if nobody arrives that day. Ask the evening before."
+   ],
+   "pieces": [
+    {
+     "page": "House rules of Ruth Keller",
+     "file": "owners/002-ruth-keller.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-11-01",
+     "text": "[House rules of Ruth Keller, for all of their homes, valid from 1 November 2026]\nOR-1022 Late check-out\nGuests can stay until 13:00 on the last day for $30, if nobody arrives that day. Ask the evening before."
+    },
+    {
+     "page": "Fern Cottage, Fernhollow",
+     "file": "homes/0028-fern-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2027-01-01",
+     "text": "[Fern Cottage, Fernhollow, a home of Ruth Keller, valid from 1 January 2027]\nHR-215 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked. Tents in the garden are not allowed either."
+    },
+    {
+     "page": "Mill Cottage, Millwater",
+     "file": "homes/0029-mill-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-05-01",
+     "text": "[Mill Cottage, Millwater, a home of Ruth Keller, valid from 1 May 2026]\nHR-219 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked. Visitors park at the church."
+    },
+    {
+     "page": "Fern Cottage, Fernhollow",
+     "file": "homes/0028-fern-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2027-01-01",
+     "text": "[Fern Cottage, Fernhollow, a home of Ruth Keller, valid from 1 January 2027]\nRooms\nSleeps 4. One bathroom is on the ground floor. There is one double bed; the other two are singles under the roof. Extra blankets are in the chest at the foot of the stairs."
+    },
+    {
+     "page": "Mill Cottage, Millwater",
+     "file": "homes/0029-mill-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-05-01",
+     "text": "[Mill Cottage, Millwater, a home of Ruth Keller, valid from 1 May 2026]\nHR-217 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour. Please close the windows and turn the heating down."
+    }
+   ]
+  },
+  "13": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "House rules of Ruth Keller",
+     "file": "owners/002-ruth-keller.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-11-01",
+     "text": "[House rules of Ruth Keller, for all of their homes, valid from 1 November 2026]\nOR-1029 Things left behind\nWe keep things for four weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Farrow Cottages",
+     "file": "owners/173-farrow-cottages.md",
+     "owner": "Farrow Cottages",
+     "valid_from": "2026-05-27",
+     "text": "[House rules of Farrow Cottages, for all of their homes, valid from 27 May 2026]\nOR-4445 Broken things\nUp to $75 we don't ask. Above that, we send a bill with a picture."
+    },
+    {
+     "page": "House rules of Rushby and Sons",
+     "file": "owners/087-rushby-and-sons.md",
+     "owner": "Rushby and Sons",
+     "valid_from": "2026-10-31",
+     "text": "[House rules of Rushby and Sons, for all of their homes, valid from 31 October 2026]\nOR-2727 Things left behind\nWe keep things for three weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Rushby Lets",
+     "file": "owners/287-rushby-lets.md",
+     "owner": "Rushby Lets",
+     "valid_from": "2026-07-03",
+     "text": "[House rules of Rushby Lets, for all of their homes, valid from 3 July 2026]\nOR-6723 Broken things\nUp to $75 we don't ask. Above that, we send a bill with a picture. Something that was broken before you came is never on your bill."
+    },
+    {
+     "page": "House rules of Westry and Sons",
+     "file": "owners/009-westry-and-sons.md",
+     "owner": "Westry and Sons",
+     "valid_from": "2026-12-06",
+     "text": "[House rules of Westry and Sons, for all of their homes, valid from 6 December 2026]\nOR-1166 Things left behind\nWe keep things for two weeks and send them for the price of the postage. Write to the day desk and say which room."
+    }
+   ]
+  },
+  "14": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "Lower Birch Cabin, Driftmouth",
+     "file": "homes/1477-lower-birch-cabin.md",
+     "owner": "Penrose Family",
+     "valid_from": "2026-12-06",
+     "text": "[Lower Birch Cabin, Driftmouth, a home of Penrose Family, valid from 6 December 2026]\nHR-6008 Quiet hours\nQuiet from 21:00 to 08:00, also outside. The rule also holds for the terrace and the car."
+    },
+    {
+     "page": "Little Amber House, Larkmoor",
+     "file": "homes/0031-little-amber-house.md",
+     "owner": "Rushby Family",
+     "valid_from": "2026-07-19",
+     "text": "[Little Amber House, Larkmoor, a home of Rushby Family, valid from 19 July 2026]\nHR-224 Quiet hours\nQuiet from 21:00 to 08:00, also outside. Music outdoors is not allowed at any hour."
+    },
+    {
+     "page": "Little Heather House, Driftmouth",
+     "file": "homes/0608-little-heather-house.md",
+     "owner": "Birchall Lets",
+     "valid_from": "2026-10-30",
+     "text": "[Little Heather House, Driftmouth, a home of Birchall Lets, valid from 30 October 2026]\nHR-2533 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Old Clover Loft, Marrow Point",
+     "file": "homes/2143-old-clover-loft.md",
+     "owner": "Innes and Sons",
+     "valid_from": "2026-05-22",
+     "text": "[Old Clover Loft, Marrow Point, a home of Innes and Sons, valid from 22 May 2026]\nHR-8672 Quiet hours\nQuiet from 22:00 to 07:00. The rule also holds for the terrace and the car."
+    },
+    {
+     "page": "Great Thyme Cottage, Stonewick Green",
+     "file": "homes/2191-great-thyme-cottage.md",
+     "owner": "Yarrow and Daughters",
+     "valid_from": "2026-04-24",
+     "text": "[Great Thyme Cottage, Stonewick Green, a home of Yarrow and Daughters, valid from 24 April 2026]\nHR-8864 Quiet hours\nQuiet from 22:00 to 07:00. The rule also holds for the terrace and the car."
+    }
+   ]
+  },
+  "9": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "Lower Birch Loft, Marrow Point",
+     "file": "homes/1451-lower-birch-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-14",
+     "text": "[Lower Birch Loft, Marrow Point, a home of Longshore Homes, valid from 14 November 2025]\nHR-5905 Leaving\nLeave the home by 10:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Great Juniper Loft, Marrow Point",
+     "file": "homes/2230-great-juniper-loft.md",
+     "owner": "Corran Holidays",
+     "valid_from": "2026-04-04",
+     "text": "[Great Juniper Loft, Marrow Point, a home of Corran Holidays, valid from 4 April 2026]\nHR-9021 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Lower Birch Hall, Orchard Vale",
+     "file": "homes/0539-lower-birch-hall.md",
+     "owner": "Farrow Properties",
+     "valid_from": "2026-11-08",
+     "text": "[Lower Birch Hall, Orchard Vale, a home of Farrow Properties, valid from 8 November 2026]\nHR-2257 Leaving\nLeave the home by 10:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Little Heron Barn, Marrow Point",
+     "file": "homes/2280-little-heron-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-12-12",
+     "text": "[Little Heron Barn, Marrow Point, a home of Longshore Homes, valid from 12 December 2026]\nHR-9221 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Robin Cabin, Marrow Point",
+     "file": "homes/2207-robin-cabin.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-11",
+     "text": "[Robin Cabin, Marrow Point, a home of Longshore Homes, valid from 11 November 2025]\nHR-8929 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    }
+   ]
+  },
+  "3": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "Upper Maple Loft, Quarrydale",
+     "file": "homes/0413-upper-maple-loft.md",
+     "owner": "Dunmere Family",
+     "valid_from": "2026-05-20",
+     "text": "[Upper Maple Loft, Quarrydale, a home of Dunmere Family, valid from 20 May 2026]\nCooking\nThe stove works only with the pots from the lower drawer. The smoke alarm hears toast. Open the window and it stops."
+    },
+    {
+     "page": "Upper Coral Loft, Hollinbridge",
+     "file": "homes/1660-upper-coral-loft.md",
+     "owner": "Upham Properties",
+     "valid_from": "2026-07-19",
+     "text": "[Upper Coral Loft, Hollinbridge, a home of Upham Properties, valid from 19 July 2026]\nKitchen\nThe stove works only with the pots from the lower drawer. The smoke alarm hears toast. Open the window and it stops."
+    },
+    {
+     "page": "Great Kestrel Loft, Quarrydale",
+     "file": "homes/1013-great-kestrel-loft.md",
+     "owner": "Varley Rentals",
+     "valid_from": "2026-02-25",
+     "text": "[Great Kestrel Loft, Quarrydale, a home of Varley Rentals, valid from 25 February 2026]\nHeating\nGas boiler in the hall cupboard. If it stops, hold the red button for five seconds and wait ten minutes. Please turn it down when you go out for the day."
+    },
+    {
+     "page": "Lower Thyme Loft, Quarrydale",
+     "file": "homes/1681-lower-thyme-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-01-16",
+     "text": "[Lower Thyme Loft, Quarrydale, a home of Longshore Homes, valid from 16 January 2026]\nCooking\nThe stove works only with the pots from the lower drawer. The smoke alarm hears toast. Open the window and it stops."
+    },
+    {
+     "page": "Little Nutmeg Loft, Gullhaven",
+     "file": "homes/0664-little-nutmeg-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-09-27",
+     "text": "[Little Nutmeg Loft, Gullhaven, a home of Longshore Homes, valid from 27 September 2026]\nHeating\nGas boiler in the hall cupboard. If it stops, hold the red button for five seconds and wait ten minutes. Leave it at 60 degrees when nobody is in."
+    }
+   ]
+  },
+  "7": {
+   "answer": "Yes, Quarry Barn has one space with a 7 kW charger, and it is behind the shed.",
+   "quotes": [
+    "One space with a charger, 7 kW.",
+    "The space is behind the shed."
+   ],
+   "pieces": [
+    {
+     "page": "Quarry Barn, Quarrydale",
+     "file": "homes/0004-quarry-barn.md",
+     "owner": "Quillan Getaways",
+     "valid_from": "2026-08-03",
+     "text": "[Quarry Barn, Quarrydale, a home of Quillan Getaways, valid from 3 August 2026]\nCar\nOne space with a charger, 7 kW. The space is behind the shed."
+    },
+    {
+     "page": "Lower Skylark Barn, Quarrydale",
+     "file": "homes/1096-lower-skylark-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-28",
+     "text": "[Lower Skylark Barn, Quarrydale, a home of Longshore Homes, valid from 28 November 2025]\nCar\nOne space, no charger. The space is beside the garage."
+    },
+    {
+     "page": "Old Nutmeg Barn, Quarrydale",
+     "file": "homes/0600-old-nutmeg-barn.md",
+     "owner": "Kelby Properties",
+     "valid_from": "2026-08-23",
+     "text": "[Old Nutmeg Barn, Quarrydale, a home of Kelby Properties, valid from 23 August 2026]\nCar\nOne space, no charger. A second car can stand on the village parking lot, twelve minutes on foot."
+    },
+    {
+     "page": "Meadow Barn, Fernhollow",
+     "file": "homes/0799-meadow-barn.md",
+     "owner": "Aldwin Holidays",
+     "valid_from": "2026-03-08",
+     "text": "[Meadow Barn, Fernhollow, a home of Aldwin Holidays, valid from 8 March 2026]\nCar\nOne space with a charger, 7 kW. The space is in front of the house. Please leave the lane free for the tractor."
+    },
+    {
+     "page": "Old Pepper Cabin, Quarrydale",
+     "file": "homes/2305-old-pepper-cabin.md",
+     "owner": "Yarrow Rentals",
+     "valid_from": "2026-02-07",
+     "text": "[Old Pepper Cabin, Quarrydale, a home of Yarrow Rentals, valid from 7 February 2026]\nCar\nOne space with a charger, 7 kW. The space is in front of the house. Please leave the lane free for the tractor."
+    }
+   ]
+  },
+  "5": {
+   "answer": "No, the bikes at Great Chestnut House are free for guests. Three bicycles stand in the shed, and the lock number is on the card in the hall.",
+   "quotes": [
+    "They are free for guests.",
+    "Three bicycles stand in the shed.",
+    "The number of the lock is on the card in the hall."
+   ],
+   "pieces": [
+    {
+     "page": "Great Chestnut House, Wetherdown",
+     "file": "homes/0008-great-chestnut-house.md",
+     "owner": "Birchall Holidays",
+     "valid_from": "2026-01-13",
+     "text": "[Great Chestnut House, Wetherdown, a home of Birchall Holidays, valid from 13 January 2026]\nBikes in the shed\nThree bicycles stand in the shed. They are free for guests. The number of the lock is on the card in the hall."
+    },
+    {
+     "page": "Upper Sparrow House, Fernhollow",
+     "file": "homes/1384-upper-sparrow-house.md",
+     "owner": "Thorley Holidays",
+     "valid_from": "2025-12-02",
+     "text": "[Upper Sparrow House, Fernhollow, a home of Thorley Holidays, valid from 2 December 2025]\nBicycles\nBicycles are rented at the station for $15 a day."
+    },
+    {
+     "page": "Great Nutmeg Barn, Orchard Vale",
+     "file": "homes/0644-great-nutmeg-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-10-25",
+     "text": "[Great Nutmeg Barn, Orchard Vale, a home of Longshore Homes, valid from 25 October 2025]\nBicycles\nBicycles are rented at the station for $30 a day."
+    },
+    {
+     "page": "Oyster Barn, Gullhaven",
+     "file": "homes/0733-oyster-barn.md",
+     "owner": "Birchall Holidays",
+     "valid_from": "2026-11-27",
+     "text": "[Oyster Barn, Gullhaven, a home of Birchall Holidays, valid from 27 November 2026]\nBikes in the shed\nBicycles are rented at the station for $25 a day."
+    },
+    {
+     "page": "Little Heron House, Stonewick Green",
+     "file": "homes/1543-little-heron-house.md",
+     "owner": "Lorne Rentals",
+     "valid_from": "2027-02-28",
+     "text": "[Little Heron House, Stonewick Green, a home of Lorne Rentals, valid from 28 February 2027]\nBicycles\nBicycles are rented at the station for $35 a day."
+    }
+   ]
+  },
+  "4": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "Lower Sparrow Loft, Pellmouth",
+     "file": "homes/1284-lower-sparrow-loft.md",
+     "owner": "Yarrow Stays",
+     "valid_from": "2026-05-02",
+     "text": "[Lower Sparrow Loft, Pellmouth, a home of Yarrow Stays, valid from 2 May 2026]\nSmoking\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Sycamore Loft, Orchard Vale",
+     "file": "homes/1866-sycamore-loft.md",
+     "owner": "Penrose Stays",
+     "valid_from": "2026-01-08",
+     "text": "[Sycamore Loft, Orchard Vale, a home of Penrose Stays, valid from 8 January 2026]\nSmoking\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Little Heron House, Stonewick Green",
+     "file": "homes/1543-little-heron-house.md",
+     "owner": "Lorne Rentals",
+     "valid_from": "2027-02-28",
+     "text": "[Little Heron House, Stonewick Green, a home of Lorne Rentals, valid from 28 February 2027]\nNo smoke inside\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Great Sycamore Loft, Marrow Point",
+     "file": "homes/1469-great-sycamore-loft.md",
+     "owner": "Birchall Estates",
+     "valid_from": "2026-05-07",
+     "text": "[Great Sycamore Loft, Marrow Point, a home of Birchall Estates, valid from 7 May 2026]\nSmoking\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Old Thyme Loft, Cranmere Cove",
+     "file": "homes/1348-old-thyme-loft.md",
+     "owner": "Innes Lets",
+     "valid_from": "2026-10-02",
+     "text": "[Old Thyme Loft, Cranmere Cove, a home of Innes Lets, valid from 2 October 2026]\nNo smoke inside\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    }
+   ]
+  },
+  "17": {
+   "answer": "No, there is no television at Little Holly Lodge. Books and games are on the shelf.",
+   "quotes": [
+    "There is no television.",
+    "Books and games are on the shelf."
+   ],
+   "pieces": [
+    {
+     "page": "Little Holly Lodge, Pellmouth",
+     "file": "homes/0891-little-holly-lodge.md",
+     "owner": "Norcross and Sons",
+     "valid_from": "2026-07-30",
+     "text": "[Little Holly Lodge, Pellmouth, a home of Norcross and Sons, valid from 30 July 2026]\nTelevision\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Little Elder Lodge, Gullhaven",
+     "file": "homes/0421-little-elder-lodge.md",
+     "owner": "Westry Homes",
+     "valid_from": "2025-11-10",
+     "text": "[Little Elder Lodge, Gullhaven, a home of Westry Homes, valid from 10 November 2025]\nTelevision\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Little Curlew Lodge, Applegarth",
+     "file": "homes/0908-little-curlew-lodge.md",
+     "owner": "Oakley and Daughters",
+     "valid_from": "2026-11-06",
+     "text": "[Little Curlew Lodge, Applegarth, a home of Oakley and Daughters, valid from 6 November 2026]\nTelevision\nPress the red button for the English channels. The remote control likes to hide in the sofa."
+    },
+    {
+     "page": "Little Moss Lodge, Pellmouth",
+     "file": "homes/0327-little-moss-lodge.md",
+     "owner": "Upham Retreats",
+     "valid_from": "2026-03-26",
+     "text": "[Little Moss Lodge, Pellmouth, a home of Upham Retreats, valid from 26 March 2026]\nTelevision\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Little Briar Lodge, Fernhollow",
+     "file": "homes/1076-little-briar-lodge.md",
+     "owner": "Westry Getaways",
+     "valid_from": "2026-12-12",
+     "text": "[Little Briar Lodge, Fernhollow, a home of Westry Getaways, valid from 12 December 2026]\nTelevision\nThe television needs ten minutes to start after the power was off. The large speaker is for the living room only."
+    }
+   ]
+  },
+  "8": {
+   "answer": "Yes, visitors are welcome at Sandpiper Barn until 22:00, so she can come for dinner as long as she leaves by then. Nobody may sleep there who wasn't booked.",
+   "quotes": [
+    "Visitors are welcome until 22:00. Nobody sleeps here who was not booked."
+   ],
+   "pieces": [
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nHR-4695 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nHR-4692 Quiet hours\nQuiet from 22:00 to 07:00. The neighbors get up early for the animals."
+    },
+    {
+     "page": "Little Sandpiper Lodge, Marrow Point",
+     "file": "homes/0148-little-sandpiper-lodge.md",
+     "owner": "Gale Estates",
+     "valid_from": "2026-12-09",
+     "text": "[Little Sandpiper Lodge, Marrow Point, a home of Gale Estates, valid from 9 December 2026]\nHR-695 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked. If you expect a visitor who stays the night, ask the day desk first."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nHR-4694 Dogs\nUp to two dogs are welcome, on the ground floor only. In the lane the dog stays on the leash."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nHR-4693 Leaving\nLeave the home by 10:00 on the last day."
+    }
+   ]
+  },
+  "6": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "Great Garnet Barn, Pellmouth",
+     "file": "homes/2365-great-garnet-barn.md",
+     "owner": "Norcross Properties",
+     "valid_from": "2026-12-05",
+     "text": "[Great Garnet Barn, Pellmouth, a home of Norcross Properties, valid from 5 December 2026]\nHR-9561 Leaving\nLeave the home by 10:00 on the last day. Please close the windows and turn the heating down before you go."
+    },
+    {
+     "page": "House rules of Norcross Homes",
+     "file": "owners/068-norcross-homes.md",
+     "owner": "Norcross Homes",
+     "valid_from": "2026-05-20",
+     "text": "[House rules of Norcross Homes, for all of their homes, valid from 20 May 2026]\nOR-2340 Things left behind\nWe keep things for three weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "Little Curlew Cabin, Marrow Point",
+     "file": "homes/2317-little-curlew-cabin.md",
+     "owner": "Norcross Rentals",
+     "valid_from": "2026-12-02",
+     "text": "[Little Curlew Cabin, Marrow Point, a home of Norcross Rentals, valid from 2 December 2026]\nHR-9369 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "House rules of Norcross Lets",
+     "file": "owners/059-norcross-lets.md",
+     "owner": "Norcross Lets",
+     "valid_from": "2026-07-28",
+     "text": "[House rules of Norcross Lets, for all of their homes, valid from 28 July 2026]\nOR-2161 Things left behind\nLost things go to the office in the village. Write to the day desk and say which room."
+    },
+    {
+     "page": "Thistle Cabin, Hollinbridge",
+     "file": "homes/0429-thistle-cabin.md",
+     "owner": "Oakley Properties",
+     "valid_from": "2026-11-08",
+     "text": "[Thistle Cabin, Hollinbridge, a home of Oakley Properties, valid from 8 November 2026]\nCar\nOne space, no charger. The space is in front of the house. Please leave the lane free for the tractor."
+    }
+   ]
+  },
+  "15": {
+   "answer": "Old Pepper Cottage sleeps 5. The living room sofa isn't a bed and doesn't fold out, so it doesn't add any sleeping space.",
+   "quotes": [
+    "Sleeps 5.",
+    "The sofa in the living room isn't a bed and doesn't fold out."
+   ],
+   "pieces": [
+    {
+     "page": "Old Pepper Cottage, Gullhaven",
+     "file": "homes/1925-old-pepper-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-04",
+     "text": "[Old Pepper Cottage, Gullhaven, a home of Longshore Homes, valid from 4 December 2025]\nRooms\nSleeps 5. One bathroom is on the ground floor. The sofa in the living room isn't a bed and doesn't fold out."
+    },
+    {
+     "page": "Old Pepper Cottage, Gullhaven",
+     "file": "homes/1925-old-pepper-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-04",
+     "text": "[Old Pepper Cottage, Gullhaven, a home of Longshore Homes, valid from 4 December 2025]\nHR-7803 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked. Tents and campers in the garden are not allowed either."
+    },
+    {
+     "page": "Old Pepper Hall, Cranmere Cove",
+     "file": "homes/0508-old-pepper-hall.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-10-19",
+     "text": "[Old Pepper Hall, Cranmere Cove, a home of Longshore Homes, valid from 19 October 2025]\nRooms\nSleeps 6. One bathroom is on the ground floor. There is one double bed; the others are singles."
+    },
+    {
+     "page": "Little Pepper Cottage, Gullhaven",
+     "file": "homes/1504-little-pepper-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2027-01-29",
+     "text": "[Little Pepper Cottage, Gullhaven, a home of Longshore Homes, valid from 29 January 2027]\nRooms\nSleeps 4. One bathroom is on the ground floor. All beds are made when you arrive."
+    },
+    {
+     "page": "Pepper Cottage, Marrow Point",
+     "file": "homes/0550-pepper-cottage.md",
+     "owner": "Norcross Homes",
+     "valid_from": "2026-12-12",
+     "text": "[Pepper Cottage, Marrow Point, a home of Norcross Homes, valid from 12 December 2026]\nRooms\nSleeps 6. One bathroom is on the ground floor. There is one double bed; the others are singles."
+    }
+   ]
+  },
+  "11": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "House rules of Yarrow Rentals",
+     "file": "owners/152-yarrow-rentals.md",
+     "owner": "Yarrow Rentals",
+     "valid_from": "2026-08-20",
+     "text": "[House rules of Yarrow Rentals, for all of their homes, valid from 20 August 2026]\nOR-4029 Working from the home\nA desk and a printer are not part of the homes. Calls outside should be short, because of the neighbors."
+    },
+    {
+     "page": "House rules of Yarrow and Sons",
+     "file": "owners/194-yarrow-and-sons.md",
+     "owner": "Yarrow and Sons",
+     "valid_from": "2026-04-18",
+     "text": "[House rules of Yarrow and Sons, for all of their homes, valid from 18 April 2026]\nOR-4865 Working from the home\nA desk and a printer are not part of the homes. Calls outside should be short, because of the neighbors."
+    },
+    {
+     "page": "House rules of Yarrow Properties",
+     "file": "owners/003-yarrow-properties.md",
+     "owner": "Yarrow Properties",
+     "valid_from": "2027-01-31",
+     "text": "[House rules of Yarrow Properties, for all of their homes, valid from 31 January 2027]\nOR-1040 Working from the home\nA desk and a printer are not part of the homes. Calls outside should be short, because of the neighbors."
+    },
+    {
+     "page": "House rules of Eastlake Holidays",
+     "file": "owners/123-eastlake-holidays.md",
+     "owner": "Eastlake Holidays",
+     "valid_from": "2026-08-29",
+     "text": "[House rules of Eastlake Holidays, for all of their homes, valid from 29 August 2026]\nOR-3444 Working from the home\nA desk and a printer are not part of the homes. Calls outside should be short, because of the neighbors."
+    },
+    {
+     "page": "House rules of Innes Holidays",
+     "file": "owners/181-innes-holidays.md",
+     "owner": "Innes Holidays",
+     "valid_from": "2026-09-23",
+     "text": "[House rules of Innes Holidays, for all of their homes, valid from 23 September 2026]\nOR-4601 Broken things\nTell us the same day when something breaks. A glass or a plate costs nothing. Something that was broken before you came is never on your bill."
+    }
+   ]
+  },
+  "16": {
+   "answer": "The fuse box at Little Elder Lodge is behind the kitchen door.",
+   "quotes": [
+    "The fuse box is behind the kitchen door."
+   ],
+   "pieces": [
+    {
+     "page": "Little Elder Lodge, Gullhaven",
+     "file": "homes/0421-little-elder-lodge.md",
+     "owner": "Westry Homes",
+     "valid_from": "2025-11-10",
+     "text": "[Little Elder Lodge, Gullhaven, a home of Westry Homes, valid from 10 November 2025]\nPower\nThe fuse box is behind the kitchen door. If one room is dark, look for the switch that points down and push it up."
+    },
+    {
+     "page": "Little Rosemary Lodge, Gullhaven",
+     "file": "homes/0590-little-rosemary-lodge.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-12-07",
+     "text": "[Little Rosemary Lodge, Gullhaven, a home of Longshore Homes, valid from 7 December 2026]\nPower\nThe fuse box is in the cupboard under the stairs. If one room is dark, look for the switch that points down and push it up."
+    },
+    {
+     "page": "Upper Elder Lodge, Applegarth",
+     "file": "homes/0384-upper-elder-lodge.md",
+     "owner": "Norcross Cottages",
+     "valid_from": "2027-01-28",
+     "text": "[Upper Elder Lodge, Applegarth, a home of Norcross Cottages, valid from 28 January 2027]\nPower\nThe fuse box is in the hall, above the coats. If one room is dark, look for the switch that points down and push it up."
+    },
+    {
+     "page": "Upper Juniper Lodge, Fernhollow",
+     "file": "homes/0290-upper-juniper-lodge.md",
+     "owner": "Varley Retreats",
+     "valid_from": "2026-07-30",
+     "text": "[Upper Juniper Lodge, Fernhollow, a home of Varley Retreats, valid from 30 July 2026]\nPower\nThe fuse box is behind the kitchen door. If one room is dark, look for the switch that points down and push it up."
+    },
+    {
+     "page": "Little Lavender Hall, Larkmoor",
+     "file": "homes/1155-little-lavender-hall.md",
+     "owner": "Yarrow Getaways",
+     "valid_from": "2026-05-31",
+     "text": "[Little Lavender Hall, Larkmoor, a home of Yarrow Getaways, valid from 31 May 2026]\nPower\nThe fuse box is in the hall, above the coats. If one room is dark, look for the switch that points down and push it up."
+    }
+   ]
+  },
+  "10": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "House rules of Jarrow and Daughters",
+     "file": "owners/228-jarrow-and-daughters.md",
+     "owner": "Jarrow and Daughters",
+     "valid_from": "2026-07-03",
+     "text": "[House rules of Jarrow and Daughters, for all of their homes, valid from 3 July 2026]\nOR-5549 Cleaning at the end\nSweep the floors, empty the fridge and wash the dishes. Please put the furniture back where it was."
+    },
+    {
+     "page": "House rules of Varley Lets",
+     "file": "owners/112-varley-lets.md",
+     "owner": "Varley Lets",
+     "valid_from": "2026-05-02",
+     "text": "[House rules of Varley Lets, for all of their homes, valid from 2 May 2026]\nOR-3227 Early arrival\nNobody can get in before 14:00, because the cleaning team is still there. Please don't ring at the neighbors."
+    },
+    {
+     "page": "House rules of Penrose Family",
+     "file": "owners/213-penrose-family.md",
+     "owner": "Penrose Family",
+     "valid_from": "2026-10-04",
+     "text": "[House rules of Penrose Family, for all of their homes, valid from 4 October 2026]\nOR-5245 Cleaning at the end\nSweep the floors, empty the fridge and wash the dishes. Please put the furniture back where it was."
+    },
+    {
+     "page": "House rules of Rushby Homes",
+     "file": "owners/167-rushby-homes.md",
+     "owner": "Rushby Homes",
+     "valid_from": "2026-01-13",
+     "text": "[House rules of Rushby Homes, for all of their homes, valid from 13 January 2026]\nOR-4323 Cleaning at the end\nSweep the floors, empty the fridge and wash the dishes. Please put the furniture back where it was."
+    },
+    {
+     "page": "House rules of Rushby and Daughters",
+     "file": "owners/133-rushby-and-daughters.md",
+     "owner": "Rushby and Daughters",
+     "valid_from": "2026-05-27",
+     "text": "[House rules of Rushby and Daughters, for all of their homes, valid from 27 May 2026]\nOR-3645 Working from the home\nA desk and a printer are not part of the homes. Calls outside should be short, because of the neighbors."
+    }
+   ]
+  },
+  "20": {
+   "answer": "The yellow bin is for paper, and the black one is for everything else.",
+   "quotes": [
+    "The yellow bin is for paper, the black one for everything else."
+   ],
+   "pieces": [
+    {
+     "page": "Great Primrose Lodge, Saltwick Bay",
+     "file": "homes/1077-great-primrose-lodge.md",
+     "owner": "Birchall Stays",
+     "valid_from": "2026-03-11",
+     "text": "[Great Primrose Lodge, Saltwick Bay, a home of Birchall Stays, valid from 11 March 2026]\nThe bins\nThe gray bin is for paper, the black one for everything else. They are emptied on Wednesday morning. Put them on the road the evening before."
+    },
+    {
+     "page": "Old Robin Lodge, Stonewick Green",
+     "file": "homes/0308-old-robin-lodge.md",
+     "owner": "Norcross Lets",
+     "valid_from": "2026-02-07",
+     "text": "[Old Robin Lodge, Stonewick Green, a home of Norcross Lets, valid from 7 February 2026]\nThe bins\nThe yellow bin is for paper, the black one for everything else. Take the last bag with you when you leave."
+    },
+    {
+     "page": "Upper Poppy Lodge, Saltwick Bay",
+     "file": "homes/0545-upper-poppy-lodge.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-27",
+     "text": "[Upper Poppy Lodge, Saltwick Bay, a home of Longshore Homes, valid from 27 December 2025]\nGarbage and recycling\nThe yellow bin is for paper, the black one for everything else. Close the lids well. Foxes come at night."
+    },
+    {
+     "page": "Thistle Lodge, Hollinbridge",
+     "file": "homes/0401-thistle-lodge.md",
+     "owner": "Marlow Stays",
+     "valid_from": "2026-09-05",
+     "text": "[Thistle Lodge, Hollinbridge, a home of Marlow Stays, valid from 5 September 2026]\nTrash\nThe red bin is for paper, the black one for everything else. Take the last bag with you when you leave."
+    },
+    {
+     "page": "Little Heron Lodge, Applegarth",
+     "file": "homes/2208-little-heron-lodge.md",
+     "owner": "Harwick Stays",
+     "valid_from": "2026-03-16",
+     "text": "[Little Heron Lodge, Applegarth, a home of Harwick Stays, valid from 16 March 2026]\nGarbage and recycling\nThe yellow bin is for paper, the black one for everything else. Take the last bag with you when you leave."
+    }
+   ]
+  },
+  "18": {
+   "answer": "The name of the network and the password are on the card on the fridge.",
+   "quotes": [
+    "The name of the network and the password are on the card on the fridge."
+   ],
+   "pieces": [
+    {
+     "page": "Great Ivory Cabin, Hollinbridge",
+     "file": "homes/1472-great-ivory-cabin.md",
+     "owner": "Norcross Estates",
+     "valid_from": "2026-11-06",
+     "text": "[Great Ivory Cabin, Hollinbridge, a home of Norcross Estates, valid from 6 November 2026]\nGetting online\nThe name of the network and the password are on the card on the fridge. There is no reception for phones in the cellar."
+    },
+    {
+     "page": "Great Juniper Cabin, Applegarth",
+     "file": "homes/1876-great-juniper-cabin.md",
+     "owner": "Rushby Rentals",
+     "valid_from": "2025-10-02",
+     "text": "[Great Juniper Cabin, Applegarth, a home of Rushby Rentals, valid from 2 October 2025]\nGetting online\nThere is Wi-Fi in all rooms, but it is slow under the roof. There is no reception for phones in the cellar."
+    },
+    {
+     "page": "Ivory Cabin, Marrow Point",
+     "file": "homes/1422-ivory-cabin.md",
+     "owner": "Quillan Getaways",
+     "valid_from": "2026-03-23",
+     "text": "[Ivory Cabin, Marrow Point, a home of Quillan Getaways, valid from 23 March 2026]\nInternet\nThere is Wi-Fi in all rooms, but it is slow under the roof. There is no reception for phones in the cellar."
+    },
+    {
+     "page": "Old Ivory Cabin, Applegarth",
+     "file": "homes/2217-old-ivory-cabin.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-07-30",
+     "text": "[Old Ivory Cabin, Applegarth, a home of Longshore Homes, valid from 30 July 2026]\nGetting online\nThe name of the network and the password are on the card on the fridge. If it stops, pull the plug of the router and put it back after twenty minutes."
+    },
+    {
+     "page": "Great Ivory Cabin, Hollinbridge",
+     "file": "homes/1472-great-ivory-cabin.md",
+     "owner": "Norcross Estates",
+     "valid_from": "2026-11-06",
+     "text": "[Great Ivory Cabin, Hollinbridge, a home of Norcross Estates, valid from 6 November 2026]\nGetting in\n2 steps at the front door. The door opens with the code from the app. The key pad lights up when you touch it. If it stays dark, press the check mark once and wait a moment."
+    }
+   ]
+  },
+  "1": {
+   "answer": "Yes. You must leave Kiln Cottage by 11:00 on your last day, but bags can stay in the shed until the evening.",
+   "quotes": [
+    "Leave the home by 11:00 on the last day.",
+    "Bags can stay in the shed until the evening."
+   ],
+   "pieces": [
+    {
+     "page": "Kiln Cottage, Kilnford",
+     "file": "homes/0030-kiln-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-06-01",
+     "text": "[Kiln Cottage, Kilnford, a home of Ruth Keller, valid from 1 June 2026]\nHR-221 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour. Bags can stay in the shed until the evening."
+    },
+    {
+     "page": "Great Daisy Cottage, Kilnford",
+     "file": "homes/1683-great-daisy-cottage.md",
+     "owner": "Kelby Rentals",
+     "valid_from": "2026-08-19",
+     "text": "[Great Daisy Cottage, Kilnford, a home of Kelby Rentals, valid from 19 August 2026]\nHR-6833 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    },
+    {
+     "page": "Clover House, Kilnford",
+     "file": "homes/1004-clover-house.md",
+     "owner": "Eastlake Getaways",
+     "valid_from": "2026-07-02",
+     "text": "[Clover House, Kilnford, a home of Eastlake Getaways, valid from 2 July 2026]\nHR-4117 Leaving\nLeave the home by 10:00 on the last day. Bags can stay in the shed until the evening."
+    },
+    {
+     "page": "Great Primrose Cottage, Kilnford",
+     "file": "homes/1685-great-primrose-cottage.md",
+     "owner": "Penrose Cottages",
+     "valid_from": "2026-02-27",
+     "text": "[Great Primrose Cottage, Kilnford, a home of Penrose Cottages, valid from 27 February 2026]\nHR-6841 Leaving\nLeave the home by 11:00 on the last day. Bags can stay in the shed until the evening."
+    },
+    {
+     "page": "Old Holly Cottage, Kilnford",
+     "file": "homes/1554-old-holly-cottage.md",
+     "owner": "Thorley Homes",
+     "valid_from": "2026-01-30",
+     "text": "[Old Holly Cottage, Kilnford, a home of Thorley Homes, valid from 30 January 2026]\nHR-6317 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    }
+   ]
+  },
+  "12": {
+   "answer": "The rules don't say.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "House rules of Upham Cottages",
+     "file": "owners/012-upham-cottages.md",
+     "owner": "Upham Cottages",
+     "valid_from": "2026-12-17",
+     "text": "[House rules of Upham Cottages, for all of their homes, valid from 17 December 2026]\nOR-1226 Deposit\nThe deposit is $250. It goes back to the card within four days after the stay."
+    },
+    {
+     "page": "House rules of Harwick and Daughters",
+     "file": "owners/223-harwick-and-daughters.md",
+     "owner": "Harwick and Daughters",
+     "valid_from": "2026-03-24",
+     "text": "[House rules of Harwick and Daughters, for all of their homes, valid from 24 March 2026]\nOR-5446 Deposit\nThe deposit is $300. It goes back to the card within two days after the stay. It isn't used for cleaning."
+    },
+    {
+     "page": "House rules of Norcross Cottages",
+     "file": "owners/305-norcross-cottages.md",
+     "owner": "Norcross Cottages",
+     "valid_from": "2026-06-30",
+     "text": "[House rules of Norcross Cottages, for all of their homes, valid from 30 June 2026]\nOR-7086 Deposit\nThe deposit is $150. It goes back to the card within two days after the stay."
+    },
+    {
+     "page": "House rules of Harwick Cottages",
+     "file": "owners/170-harwick-cottages.md",
+     "owner": "Harwick Cottages",
+     "valid_from": "2026-07-03",
+     "text": "[House rules of Harwick Cottages, for all of their homes, valid from 3 July 2026]\nOR-4385 Deposit\nThe deposit is $200. It goes back to the card within two days after the stay. It isn't used for cleaning."
+    },
+    {
+     "page": "House rules of Innes Lets",
+     "file": "owners/242-innes-lets.md",
+     "owner": "Innes Lets",
+     "valid_from": "2026-07-31",
+     "text": "[House rules of Innes Lets, for all of their homes, valid from 31 July 2026]\nOR-5826 Deposit\nThe deposit is $250. It goes back to the card within three days after the stay. It isn't used for cleaning."
+    }
+   ]
+  }
+ },
+ "B": {
+  "18": {
+   "answer": "Getting online at Great Ivory Cabin is simple: the name of the network and the password are on the card on the fridge. One thing to know for your phones: there is no reception for phones in the cellar, so you'll want to stay out of there if you need a signal. The house rules for the cabin don't say anything about what to do if the connection drops. If you run into trouble, please reach out to us at Brindle Stays and we'll be happy to help. Enjoy your stay!",
+   "quotes": [
+    "The name of the network and the password are on the card on the fridge.",
+    "There is no reception for phones in the cellar."
+   ],
+   "pieces": [
+    {
+     "page": "Great Ivory Cabin, Hollinbridge",
+     "file": "homes/1472-great-ivory-cabin.md",
+     "owner": "Norcross Estates",
+     "valid_from": "2026-11-06",
+     "text": "[Great Ivory Cabin, Hollinbridge, a home of Norcross Estates, valid from 6 November 2026]\nGetting online\nThe name of the network and the password are on the card on the fridge. There is no reception for phones in the cellar."
+    },
+    {
+     "page": "Old Ivory Cabin, Applegarth",
+     "file": "homes/2217-old-ivory-cabin.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-07-30",
+     "text": "[Old Ivory Cabin, Applegarth, a home of Longshore Homes, valid from 30 July 2026]\nGetting online\nThe name of the network and the password are on the card on the fridge. If it stops, pull the plug of the router and put it back after twenty minutes."
+    },
+    {
+     "page": "Great Ivory Cabin, Hollinbridge",
+     "file": "homes/1472-great-ivory-cabin.md",
+     "owner": "Norcross Estates",
+     "valid_from": "2026-11-06",
+     "text": "[Great Ivory Cabin, Hollinbridge, a home of Norcross Estates, valid from 6 November 2026]\nGetting in\n2 steps at the front door. The door opens with the code from the app. The key pad lights up when you touch it. If it stays dark, press the check mark once and wait a moment."
+    },
+    {
+     "page": "Great Ivory Cabin, Hollinbridge",
+     "file": "homes/1472-great-ivory-cabin.md",
+     "owner": "Norcross Estates",
+     "valid_from": "2026-11-06",
+     "text": "[Great Ivory Cabin, Hollinbridge, a home of Norcross Estates, valid from 6 November 2026]\nTerrace and grill\nThe grill works with gas. Close the bottle after use. Clean the rack before you leave, or we charge $15."
+    },
+    {
+     "page": "Lower Ivory Barn, Cranmere Cove",
+     "file": "homes/0476-lower-ivory-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-12-22",
+     "text": "[Lower Ivory Barn, Cranmere Cove, a home of Longshore Homes, valid from 22 December 2026]\nGetting online\nThere is Wi-Fi in all rooms, but it is slow under the roof. Phones have better reception at the upper window than in the kitchen."
+    }
+   ]
+  },
+  "19": {
+   "answer": "You'll need to leave Lower Nutmeg Cottage by 11:00 on your last day. Before you head out, please close the windows and turn the heating down. Safe travels, and we hope you enjoy your stay at Marrow Point!",
+   "quotes": [
+    "Leave the home by 11:00 on the last day.",
+    "Please close the windows and turn the heating down before you go."
+   ],
+   "pieces": [
+    {
+     "page": "Lower Nutmeg Cottage, Marrow Point",
+     "file": "homes/0057-lower-nutmeg-cottage.md",
+     "owner": "Lorne Retreats",
+     "valid_from": "2027-01-12",
+     "text": "[Lower Nutmeg Cottage, Marrow Point, a home of Lorne Retreats, valid from 12 January 2027]\nHR-329 Leaving\nLeave the home by 11:00 on the last day. Please close the windows and turn the heating down before you go."
+    },
+    {
+     "page": "Lower Nutmeg Cabin, Pellmouth",
+     "file": "homes/0187-lower-nutmeg-cabin.md",
+     "owner": "Marlow Lets",
+     "valid_from": "2026-05-07",
+     "text": "[Lower Nutmeg Cabin, Pellmouth, a home of Marlow Lets, valid from 7 May 2026]\nHR-849 Leaving\nLeave the home by 10:00 on the last day. Leave the used towels in the bathtub."
+    },
+    {
+     "page": "Lower Nutmeg Cottage, Marrow Point",
+     "file": "homes/0057-lower-nutmeg-cottage.md",
+     "owner": "Lorne Retreats",
+     "valid_from": "2027-01-12",
+     "text": "[Lower Nutmeg Cottage, Marrow Point, a home of Lorne Retreats, valid from 12 January 2027]\nHR-328 Quiet hours\nQuiet from 22:00 to 07:00. Talking on the terrace is fine if it isn't heard next door."
+    },
+    {
+     "page": "Upper Nutmeg Cottage, Marrow Point",
+     "file": "homes/0854-upper-nutmeg-cottage.md",
+     "owner": "Lorne Rentals",
+     "valid_from": "2025-12-02",
+     "text": "[Upper Nutmeg Cottage, Marrow Point, a home of Lorne Rentals, valid from 2 December 2025]\nHR-3517 Leaving\nLeave the home by 11:00 on the last day. Leave the used towels in the bathtub."
+    },
+    {
+     "page": "Lower Nutmeg Barn, Stonewick Green",
+     "file": "homes/0769-lower-nutmeg-barn.md",
+     "owner": "Aldwin and Sons",
+     "valid_from": "2025-10-19",
+     "text": "[Lower Nutmeg Barn, Stonewick Green, a home of Aldwin and Sons, valid from 19 October 2025]\nHR-3177 Leaving\nLeave the home by 10:00 on the last day. Please close the windows and turn the heating down before you go."
+    }
+   ]
+  },
+  "16": {
+   "answer": "At Little Elder Lodge in Gullhaven, the fuse box is behind the kitchen door. If a single room has lost power, look for the switch that points down and push it up. That should restore the lights or sockets in that room. I hope that helps, and enjoy your stay! If the power doesn't come back after resetting the switch, please contact us at Brindle Stays and we'll be glad to help.",
+   "quotes": [
+    "The fuse box is behind the kitchen door.",
+    "If one room is dark, look for the switch that points down and push it up."
+   ],
+   "pieces": [
+    {
+     "page": "Little Elder Lodge, Gullhaven",
+     "file": "homes/0421-little-elder-lodge.md",
+     "owner": "Westry Homes",
+     "valid_from": "2025-11-10",
+     "text": "[Little Elder Lodge, Gullhaven, a home of Westry Homes, valid from 10 November 2025]\nPower\nThe fuse box is behind the kitchen door. If one room is dark, look for the switch that points down and push it up."
+    },
+    {
+     "page": "Old Elder Lodge, Cranmere Cove",
+     "file": "homes/1072-old-elder-lodge.md",
+     "owner": "Westry Estates",
+     "valid_from": "2026-04-19",
+     "text": "[Old Elder Lodge, Cranmere Cove, a home of Westry Estates, valid from 19 April 2026]\nPower\nThe fuse box is in the cupboard under the stairs. The kettle and the oven together are too much for one fuse. The main water tap is in the small bedroom. Turn it to the right to close it."
+    },
+    {
+     "page": "Upper Elder Lodge, Applegarth",
+     "file": "homes/0384-upper-elder-lodge.md",
+     "owner": "Norcross Cottages",
+     "valid_from": "2027-01-28",
+     "text": "[Upper Elder Lodge, Applegarth, a home of Norcross Cottages, valid from 28 January 2027]\nPower\nThe fuse box is in the hall, above the coats. If one room is dark, look for the switch that points down and push it up."
+    },
+    {
+     "page": "Little Elder Hall, Kilnford",
+     "file": "homes/1336-little-elder-hall.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-05-09",
+     "text": "[Little Elder Hall, Kilnford, a home of Longshore Homes, valid from 9 May 2026]\nPower\nThe fuse box is in the hall, above the coats."
+    },
+    {
+     "page": "Little Ivory Lodge, Quarrydale",
+     "file": "homes/1537-little-ivory-lodge.md",
+     "owner": "Harwick Retreats",
+     "valid_from": "2026-12-06",
+     "text": "[Little Ivory Lodge, Quarrydale, a home of Harwick Retreats, valid from 6 December 2026]\nPower\nThe fuse box is in the hall, above the coats. Fuse two belongs to the kitchen."
+    }
+   ]
+  },
+  "6": {
+   "answer": "I'm sorry about your jacket! Unfortunately, I can't find the lost-property rules for Norcross Properties in the information I have, so I can't promise whether they'll mail it to you, how long they'll keep it, or what it might cost. I did see lost-property policies for two similarly named owners, Norcross Homes and Norcross Family, but they're separate from Norcross Properties and may work differently, so I don't want to give you the wrong information. Here's what I'd suggest: - **Contact us or the home's host as soon as you can.** Many places only hold forgotten items for a limited time. - **Tell them which home you stayed in and which room you left the jacket in.** Add a short description of the jacket, such as colour, brand, and anything in the pockets, so it's easy to identify. - **Ask about postage.** Ask whether they can send it and what it will cost. I hope the jacket turns up soon!",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "House rules of Norcross Homes",
+     "file": "owners/068-norcross-homes.md",
+     "owner": "Norcross Homes",
+     "valid_from": "2026-05-20",
+     "text": "[House rules of Norcross Homes, for all of their homes, valid from 20 May 2026]\nOR-2340 Things left behind\nWe keep things for three weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Norcross Family",
+     "file": "owners/300-norcross-family.md",
+     "owner": "Norcross Family",
+     "valid_from": "2026-10-04",
+     "text": "[House rules of Norcross Family, for all of their homes, valid from 4 October 2026]\nOR-6985 Things left behind\nWe keep things for four weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "Little Raven Corner, Driftmouth",
+     "file": "homes/0737-little-raven-corner.md",
+     "owner": "Norcross Retreats",
+     "valid_from": "2026-03-07",
+     "text": "[Little Raven Corner, Driftmouth, a home of Norcross Retreats, valid from 7 March 2026]\nGetting online\nThe name of the network and the password are on the card on the fridge. It is good enough for mail and maps, and too slow for films."
+    },
+    {
+     "page": "Little Lantern Cottage, Gullhaven",
+     "file": "homes/0531-little-lantern-cottage.md",
+     "owner": "Norcross Holidays",
+     "valid_from": "2027-02-23",
+     "text": "[Little Lantern Cottage, Gullhaven, a home of Norcross Holidays, valid from 23 February 2027]\nWi-Fi\nThere is Wi-Fi in all rooms, but it is slow under the roof. It is good enough for mail and maps, and too slow for films."
+    },
+    {
+     "page": "Great Garnet Barn, Pellmouth",
+     "file": "homes/2365-great-garnet-barn.md",
+     "owner": "Norcross Properties",
+     "valid_from": "2026-12-05",
+     "text": "[Great Garnet Barn, Pellmouth, a home of Norcross Properties, valid from 5 December 2026]\nHR-9561 Leaving\nLeave the home by 10:00 on the last day. Please close the windows and turn the heating down before you go."
+    }
+   ]
+  },
+  "14": {
+   "answer": "HR-2833 is the \"Leaving\" rule for Old Lantern Cabin in Pellmouth, and it says to leave the home by 10:00 on the last day. Just so you know, checkout times vary by home. For example, Little Heather House in Driftmouth has a later time of 11:00. So if you're staying somewhere other than Old Lantern Cabin, it's worth checking that home's own house rules. I hope your stay is a lovely one!",
+   "quotes": [
+    "HR-2833 Leaving Leave the home by 10:00 on the last day."
+   ],
+   "pieces": [
+    {
+     "page": "Old Lantern Cabin, Pellmouth",
+     "file": "homes/0683-old-lantern-cabin.md",
+     "owner": "Varley and Daughters",
+     "valid_from": "2026-11-25",
+     "text": "[Old Lantern Cabin, Pellmouth, a home of Varley and Daughters, valid from 25 November 2026]\nHR-2833 Leaving\nLeave the home by 10:00 on the last day."
+    },
+    {
+     "page": "Little Heather House, Driftmouth",
+     "file": "homes/0608-little-heather-house.md",
+     "owner": "Birchall Lets",
+     "valid_from": "2026-10-30",
+     "text": "[Little Heather House, Driftmouth, a home of Birchall Lets, valid from 30 October 2026]\nHR-2533 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Old Pebble Cabin, Driftmouth",
+     "file": "homes/2293-old-pebble-cabin.md",
+     "owner": "Yarrow and Sons",
+     "valid_from": "2026-03-28",
+     "text": "[Old Pebble Cabin, Driftmouth, a home of Yarrow and Sons, valid from 28 March 2026]\nHR-9272 Quiet hours\nQuiet from 21:00 to 08:00, also outside."
+    },
+    {
+     "page": "Old Clover Loft, Marrow Point",
+     "file": "homes/2143-old-clover-loft.md",
+     "owner": "Innes and Sons",
+     "valid_from": "2026-05-22",
+     "text": "[Old Clover Loft, Marrow Point, a home of Innes and Sons, valid from 22 May 2026]\nHR-8672 Quiet hours\nQuiet from 22:00 to 07:00. The rule also holds for the terrace and the car."
+    },
+    {
+     "page": "Amber Lodge, Larkmoor",
+     "file": "homes/2099-amber-lodge.md",
+     "owner": "Thorley and Sons",
+     "valid_from": "2025-10-29",
+     "text": "[Amber Lodge, Larkmoor, a home of Thorley and Sons, valid from 29 October 2025]\nHR-8496 Quiet hours\nQuiet from 22:00 to 07:00. The rule also holds for the terrace and the car."
+    }
+   ]
+  },
+  "1": {
+   "answer": "Yes, you can. At Kiln Cottage, bags can stay in the shed until the evening, so you're welcome to leave your suitcases there after you've moved out. Some timings to keep in mind: - You need to leave the home by 11:00 on your last day. - The door code stops working at that hour, so make sure you've collected everything you need from inside before you go. - Your bags will need to be collected from the shed by the evening. Enjoy the rest of your stay at Kiln Cottage, and safe travels afterwards!",
+   "quotes": [
+    "Bags can stay in the shed until the evening.",
+    "Leave the home by 11:00 on the last day.",
+    "The code of the door stops working at that hour."
+   ],
+   "pieces": [
+    {
+     "page": "Kiln Cottage, Kilnford",
+     "file": "homes/0030-kiln-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-06-01",
+     "text": "[Kiln Cottage, Kilnford, a home of Ruth Keller, valid from 1 June 2026]\nHR-221 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour. Bags can stay in the shed until the evening."
+    },
+    {
+     "page": "Great Daisy Cottage, Kilnford",
+     "file": "homes/1683-great-daisy-cottage.md",
+     "owner": "Kelby Rentals",
+     "valid_from": "2026-08-19",
+     "text": "[Great Daisy Cottage, Kilnford, a home of Kelby Rentals, valid from 19 August 2026]\nHR-6833 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    },
+    {
+     "page": "Old Holly Cottage, Kilnford",
+     "file": "homes/1554-old-holly-cottage.md",
+     "owner": "Thorley Homes",
+     "valid_from": "2026-01-30",
+     "text": "[Old Holly Cottage, Kilnford, a home of Thorley Homes, valid from 30 January 2026]\nHR-6317 Leaving\nLeave the home by 11:00 on the last day. The cleaning team comes right after that, so the time can't be moved by the guest."
+    },
+    {
+     "page": "Great Primrose Cottage, Kilnford",
+     "file": "homes/1685-great-primrose-cottage.md",
+     "owner": "Penrose Cottages",
+     "valid_from": "2026-02-27",
+     "text": "[Great Primrose Cottage, Kilnford, a home of Penrose Cottages, valid from 27 February 2026]\nHR-6841 Leaving\nLeave the home by 11:00 on the last day. Bags can stay in the shed until the evening."
+    },
+    {
+     "page": "Little Sycamore Cottage, Kilnford",
+     "file": "homes/2052-little-sycamore-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-17",
+     "text": "[Little Sycamore Cottage, Kilnford, a home of Longshore Homes, valid from 17 November 2025]\nHR-8309 Leaving\nLeave the home by 10:00 on the last day. Bags can stay in the shed until the evening."
+    }
+   ]
+  },
+  "15": {
+   "answer": "Old Pepper Cottage in Gullhaven sleeps 5. The sofa in the living room isn't a bed and doesn't fold out, so it can't be used for extra guests. The house rules also say that nobody sleeps here who was not booked, and tents and campers in the garden are not allowed either. Visitors are welcome during the day and evening, until 22:00. Several of our homes have similar names, so check that you're looking at the right one. Old Pepper Lodge in Saltwick Bay sleeps 8, Great Pepper Cottage in Marrow Point sleeps 5, and Pepper Cottage in Marrow Point sleeps 6. If your group is larger than 5, one of those may suit you better.",
+   "quotes": [
+    "Sleeps 5.",
+    "The sofa in the living room isn't a bed and doesn't fold out.",
+    "Nobody sleeps here who was not booked. Tents and campers in the garden are not allowed either.",
+    "Visitors are welcome until 22:00."
+   ],
+   "pieces": [
+    {
+     "page": "Old Pepper Cottage, Gullhaven",
+     "file": "homes/1925-old-pepper-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-04",
+     "text": "[Old Pepper Cottage, Gullhaven, a home of Longshore Homes, valid from 4 December 2025]\nRooms\nSleeps 5. One bathroom is on the ground floor. The sofa in the living room isn't a bed and doesn't fold out."
+    },
+    {
+     "page": "Old Pepper Cottage, Gullhaven",
+     "file": "homes/1925-old-pepper-cottage.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-04",
+     "text": "[Old Pepper Cottage, Gullhaven, a home of Longshore Homes, valid from 4 December 2025]\nHR-7803 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked. Tents and campers in the garden are not allowed either."
+    },
+    {
+     "page": "Old Pepper Lodge, Saltwick Bay",
+     "file": "homes/1346-old-pepper-lodge.md",
+     "owner": "Westry Lets",
+     "valid_from": "2026-07-25",
+     "text": "[Old Pepper Lodge, Saltwick Bay, a home of Westry Lets, valid from 25 July 2026]\nRooms\nSleeps 8. One bathroom is on the ground floor. Towels are in the bathroom, one large and one small for each person."
+    },
+    {
+     "page": "Great Pepper Cottage, Marrow Point",
+     "file": "homes/2369-great-pepper-cottage.md",
+     "owner": "Rushby Cottages",
+     "valid_from": "2026-02-19",
+     "text": "[Great Pepper Cottage, Marrow Point, a home of Rushby Cottages, valid from 19 February 2026]\nRooms\nSleeps 5. One bathroom is on the ground floor. Bring your own beach towels; the white ones stay in the house."
+    },
+    {
+     "page": "Pepper Cottage, Marrow Point",
+     "file": "homes/0550-pepper-cottage.md",
+     "owner": "Norcross Homes",
+     "valid_from": "2026-12-12",
+     "text": "[Pepper Cottage, Marrow Point, a home of Norcross Homes, valid from 12 December 2026]\nRooms\nSleeps 6. One bathroom is on the ground floor. There is one double bed; the others are singles."
+    }
+   ]
+  },
+  "9": {
+   "answer": "House rule HR-214 is the dogs rule for Fern Cottage in Fernhollow, one of Ruth Keller's homes, and it has been valid since 1 January 2027. It says: - **Dogs are welcome until 31 March.** Dogs are allowed until 31 March. - **No dogs from 1 April.** From 1 April no dogs are allowed, because of the lambs. - **Cleaning fee.** The cleaning fee for a dog is $40 for each stay. - **Leash in the lane.** In the lane the dog stays on the leash. Since today is 15 March, a stay at Fern Cottage that ends on or before 31 March can still include your dog. For any stay that runs into April, dogs can't come along because of the lambs. If you'd like help with a specific booking, just tell me your dates.",
+   "quotes": [
+    "Dogs are allowed until 31 March.",
+    "From 1 April no dogs are allowed, because of the lambs.",
+    "The cleaning fee for a dog is $40 for each stay.",
+    "In the lane the dog stays on the leash."
+   ],
+   "pieces": [
+    {
+     "page": "Fern Cottage, Fernhollow",
+     "file": "homes/0028-fern-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2027-01-01",
+     "text": "[Fern Cottage, Fernhollow, a home of Ruth Keller, valid from 1 January 2027]\nHR-214 Dogs\nDogs are allowed until 31 March. From 1 April no dogs are allowed, because of the lambs. The cleaning fee for a dog is $40 for each stay. In the lane the dog stays on the leash."
+    },
+    {
+     "page": "Lower Oyster Lodge, Marrow Point",
+     "file": "homes/0027-lower-oyster-lodge.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-11-12",
+     "text": "[Lower Oyster Lodge, Marrow Point, a home of Longshore Homes, valid from 12 November 2026]\nHR-209 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Lower Birch Hall, Orchard Vale",
+     "file": "homes/0539-lower-birch-hall.md",
+     "owner": "Farrow Properties",
+     "valid_from": "2026-11-08",
+     "text": "[Lower Birch Hall, Orchard Vale, a home of Farrow Properties, valid from 8 November 2026]\nHR-2257 Leaving\nLeave the home by 10:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Lower Birch Loft, Marrow Point",
+     "file": "homes/1451-lower-birch-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-14",
+     "text": "[Lower Birch Loft, Marrow Point, a home of Longshore Homes, valid from 14 November 2025]\nHR-5905 Leaving\nLeave the home by 10:00 on the last day. The code of the door stops working at that hour."
+    },
+    {
+     "page": "Robin Cabin, Marrow Point",
+     "file": "homes/2207-robin-cabin.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-11",
+     "text": "[Robin Cabin, Marrow Point, a home of Longshore Homes, valid from 11 November 2025]\nHR-8929 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour."
+    }
+   ]
+  },
+  "11": {
+   "answer": "Here is what OR-1109, \"Market days\", says about Mondays: - On Monday the lane is full of market stalls from 05:00 to 14:00. - Park behind the church the evening before. If you have a car, move it the night before (Sunday evening) so it isn't stuck while the stalls are up. This rule comes from the house rules of Birchall Stays, which cover all of their homes. It isn't one of Brindle Stays' own rules. If your booking is with a Birchall Stays home, it applies to you. If you're unsure which rules cover your stay, check your booking confirmation or contact us and we'll gladly help.",
+   "quotes": [
+    "On Monday the lane is full of market stalls from 05:00 to 14:00.",
+    "Park behind the church the evening before."
+   ],
+   "pieces": [
+    {
+     "page": "House rules of Birchall Stays",
+     "file": "owners/006-birchall-stays.md",
+     "owner": "Birchall Stays",
+     "valid_from": "2025-11-04",
+     "text": "[House rules of Birchall Stays, for all of their homes, valid from 4 November 2025]\nOR-1109 Market days\nOn Monday the lane is full of market stalls from 05:00 to 14:00. Park behind the church the evening before."
+    },
+    {
+     "page": "House rules of Yarrow Properties",
+     "file": "owners/003-yarrow-properties.md",
+     "owner": "Yarrow Properties",
+     "valid_from": "2027-01-31",
+     "text": "[House rules of Yarrow Properties, for all of their homes, valid from 31 January 2027]\nOR-1040 Working from the home\nA desk and a printer are not part of the homes. Calls outside should be short, because of the neighbors."
+    },
+    {
+     "page": "House rules of Rushby Getaways",
+     "file": "owners/016-rushby-getaways.md",
+     "owner": "Rushby Getaways",
+     "valid_from": "2025-11-28",
+     "text": "[House rules of Rushby Getaways, for all of their homes, valid from 28 November 2025]\nOR-1301 Things left behind\nFood and opened bottles are thrown away. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Norcross Holidays",
+     "file": "owners/210-norcross-holidays.md",
+     "owner": "Norcross Holidays",
+     "valid_from": "2025-10-08",
+     "text": "[House rules of Norcross Holidays, for all of their homes, valid from 8 October 2025]\nOR-5187 Things left behind\nLost things go to the office in the village. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Innes Holidays",
+     "file": "owners/181-innes-holidays.md",
+     "owner": "Innes Holidays",
+     "valid_from": "2026-09-23",
+     "text": "[House rules of Innes Holidays, for all of their homes, valid from 23 September 2026]\nOR-4601 Broken things\nTell us the same day when something breaks. A glass or a plate costs nothing. Something that was broken before you came is never on your bill."
+    }
+   ]
+  },
+  "4": {
+   "answer": "Yes, you're welcome to have a cigarette outside at Little Chestnut Loft, with a few things to keep in mind: - **Where:** You may smoke on the terrace. Smoking is not allowed inside the house. - **Cigarette butts:** Please use the bucket with sand. - **A heads-up on cleaning:** If smoke is smelled in the house, a cleaning fee of $60 applies. To avoid that, it's best to keep doors and windows closed while you smoke and to step fully onto the terrace. Enjoy your stay at Little Chestnut Loft! If you have any other questions, I'm happy to help.",
+   "quotes": [
+    "You may smoke on the terrace.",
+    "No smoke inside",
+    "Use the bucket with sand.",
+    "If we smell smoke, the cleaning costs $60."
+   ],
+   "pieces": [
+    {
+     "page": "Little Chestnut Loft, Gullhaven",
+     "file": "homes/1526-little-chestnut-loft.md",
+     "owner": "Oakley Homes",
+     "valid_from": "2027-02-12",
+     "text": "[Little Chestnut Loft, Gullhaven, a home of Oakley Homes, valid from 12 February 2027]\nNo smoke inside\nYou may smoke on the terrace. Use the bucket with sand. If we smell smoke, the cleaning costs $60."
+    },
+    {
+     "page": "Old Thyme Loft, Cranmere Cove",
+     "file": "homes/1348-old-thyme-loft.md",
+     "owner": "Innes Lets",
+     "valid_from": "2026-10-02",
+     "text": "[Old Thyme Loft, Cranmere Cove, a home of Innes Lets, valid from 2 October 2026]\nNo smoke inside\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Little Heron House, Stonewick Green",
+     "file": "homes/1543-little-heron-house.md",
+     "owner": "Lorne Rentals",
+     "valid_from": "2027-02-28",
+     "text": "[Little Heron House, Stonewick Green, a home of Lorne Rentals, valid from 28 February 2027]\nNo smoke inside\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Old Primrose Loft, Marrow Point",
+     "file": "homes/1111-old-primrose-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-02-11",
+     "text": "[Old Primrose Loft, Marrow Point, a home of Longshore Homes, valid from 11 February 2026]\nNo smoke inside\nSmoking is not allowed in the house, also not at an open window. Electronic cigarettes count as well."
+    },
+    {
+     "page": "Great Bracken Loft, Kilnford",
+     "file": "homes/0617-great-bracken-loft.md",
+     "owner": "Birchall Properties",
+     "valid_from": "2026-07-25",
+     "text": "[Great Bracken Loft, Kilnford, a home of Birchall Properties, valid from 25 July 2026]\nSmoking\nYou may smoke on the terrace. Use the bucket with sand. Electronic cigarettes count as well."
+    }
+   ]
+  },
+  "10": {
+   "answer": "HR-3646 is the dog policy for Copper Lodge in Marrow Point, a home of Gale and Sons. Here's what it says: - Up to two dogs are welcome, on the ground floor only. - Please don't leave the dog alone in the house. - The fee is $40 for each dog. So if you're bringing a furry friend, they're welcome, and the cleaning team will likely be checking that the dogs stayed downstairs. The rule has been in effect since 13 August 2026. If you have any questions about your stay or need help planning around the dog rules, just let us know.",
+   "quotes": [
+    "Up to two dogs are welcome, on the ground floor only.",
+    "Please don't leave the dog alone in the house.",
+    "The fee is $40 for each dog."
+   ],
+   "pieces": [
+    {
+     "page": "Copper Lodge, Marrow Point",
+     "file": "homes/0886-copper-lodge.md",
+     "owner": "Gale and Sons",
+     "valid_from": "2026-08-13",
+     "text": "[Copper Lodge, Marrow Point, a home of Gale and Sons, valid from 13 August 2026]\nHR-3646 Dogs\nUp to two dogs are welcome, on the ground floor only. Please don't leave the dog alone in the house. The fee is $40 for each dog."
+    },
+    {
+     "page": "House rules of Gale Estates",
+     "file": "owners/243-gale-estates.md",
+     "owner": "Gale Estates",
+     "valid_from": "2027-01-06",
+     "text": "[House rules of Gale Estates, for all of their homes, valid from 6 January 2027]\nOR-5846 Early arrival\nNobody can get in before 17:00, because the cleaning team is still there. Please don't ring at the neighbors."
+    },
+    {
+     "page": "House rules of Harwick Lets",
+     "file": "owners/140-harwick-lets.md",
+     "owner": "Harwick Lets",
+     "valid_from": "2026-08-10",
+     "text": "[House rules of Harwick Lets, for all of their homes, valid from 10 August 2026]\nOR-3781 Early arrival\nNobody can get in before 17:00, because the cleaning team is still there. An earlier arrival is possible for $15, if the home was empty the night before."
+    },
+    {
+     "page": "House rules of Varley Family",
+     "file": "owners/089-varley-family.md",
+     "owner": "Varley Family",
+     "valid_from": "2026-06-22",
+     "text": "[House rules of Varley Family, for all of their homes, valid from 22 June 2026]\nOR-2760 Early arrival\nNobody can get in before 17:00, because the cleaning team is still there. Bags can be left on the porch from noon."
+    },
+    {
+     "page": "House rules of Marlow Lets",
+     "file": "owners/180-marlow-lets.md",
+     "owner": "Marlow Lets",
+     "valid_from": "2026-05-31",
+     "text": "[House rules of Marlow Lets, for all of their homes, valid from 31 May 2026]\nOR-4584 Early arrival\nNobody can get in before 15:00, because the cleaning team is still there. Please don't ring at the neighbors."
+    }
+   ]
+  },
+  "5": {
+   "answer": "Good news: no, the bikes at Great Chestnut House cost nothing extra. Three bicycles stand in the shed, and they are free for guests. The lock number is on the card in the hall. One thing to check: the house rules I found for Great Chestnut House are listed under Birchall Holidays rather than Brindle Stays. If you booked through us, please confirm with our team that these rules apply to your stay, just so there are no surprises. Enjoy your rides!",
+   "quotes": [
+    "Three bicycles stand in the shed. They are free for guests.",
+    "The number of the lock is on the card in the hall.",
+    "Bikes in the shed"
+   ],
+   "pieces": [
+    {
+     "page": "Great Chestnut House, Wetherdown",
+     "file": "homes/0008-great-chestnut-house.md",
+     "owner": "Birchall Holidays",
+     "valid_from": "2026-01-13",
+     "text": "[Great Chestnut House, Wetherdown, a home of Birchall Holidays, valid from 13 January 2026]\nBikes in the shed\nThree bicycles stand in the shed. They are free for guests. The number of the lock is on the card in the hall."
+    },
+    {
+     "page": "Great Thistle Barn, Kilnford",
+     "file": "homes/1737-great-thistle-barn.md",
+     "owner": "Jarrow and Sons",
+     "valid_from": "2025-11-10",
+     "text": "[Great Thistle Barn, Kilnford, a home of Jarrow and Sons, valid from 10 November 2025]\nBikes in the shed\nBicycles are rented at the station for $20 a day."
+    },
+    {
+     "page": "Great Robin Hall, Wetherdown",
+     "file": "homes/0316-great-robin-hall.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-09-24",
+     "text": "[Great Robin Hall, Wetherdown, a home of Longshore Homes, valid from 24 September 2026]\nBikes in the shed\nBicycles are rented at the station for $25 a day."
+    },
+    {
+     "page": "Great Briar Barn, Orchard Vale",
+     "file": "homes/0925-great-briar-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-06-02",
+     "text": "[Great Briar Barn, Orchard Vale, a home of Longshore Homes, valid from 2 June 2026]\nBikes in the shed\nBicycles are rented at the station for $15 a day."
+    },
+    {
+     "page": "Great Marigold Barn, Driftmouth",
+     "file": "homes/0628-great-marigold-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-04-28",
+     "text": "[Great Marigold Barn, Driftmouth, a home of Longshore Homes, valid from 28 April 2026]\nBikes in the shed\nBicycles are rented at the station for $25 a day."
+    }
+   ]
+  },
+  "7": {
+   "answer": "Yes, you can charge at Quarry Barn. There is one parking space with a 7 kW charger, and the space is behind the shed. The house information I have doesn't say which connector type the charger uses, whether you need to bring your own cable, or whether there's a charge for using it. If your battery is very low, it's worth checking those details before you arrive. Safe travels, and enjoy your stay in Quarrydale!",
+   "quotes": [
+    "One space with a charger, 7 kW.",
+    "The space is behind the shed."
+   ],
+   "pieces": [
+    {
+     "page": "Quarry Barn, Quarrydale",
+     "file": "homes/0004-quarry-barn.md",
+     "owner": "Quillan Getaways",
+     "valid_from": "2026-08-03",
+     "text": "[Quarry Barn, Quarrydale, a home of Quillan Getaways, valid from 3 August 2026]\nCar\nOne space with a charger, 7 kW. The space is behind the shed."
+    },
+    {
+     "page": "Little Pepper Barn, Quarrydale",
+     "file": "homes/1059-little-pepper-barn.md",
+     "owner": "Varley and Sons",
+     "valid_from": "2026-02-27",
+     "text": "[Little Pepper Barn, Quarrydale, a home of Varley and Sons, valid from 27 February 2026]\nCar\nOne space with a charger, 7 kW. The space is next to the gate."
+    },
+    {
+     "page": "Old Nutmeg Barn, Quarrydale",
+     "file": "homes/0600-old-nutmeg-barn.md",
+     "owner": "Kelby Properties",
+     "valid_from": "2026-08-23",
+     "text": "[Old Nutmeg Barn, Quarrydale, a home of Kelby Properties, valid from 23 August 2026]\nCar\nOne space, no charger. A second car can stand on the village parking lot, twelve minutes on foot."
+    },
+    {
+     "page": "Great Sparrow Barn, Quarrydale",
+     "file": "homes/1727-great-sparrow-barn.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-06-09",
+     "text": "[Great Sparrow Barn, Quarrydale, a home of Longshore Homes, valid from 9 June 2026]\nCar\nOne space, no charger. A second car can stand on the village parking lot, eight minutes on foot. In winter, sand is in the box by the gate."
+    },
+    {
+     "page": "Little Willow Barn, Quarrydale",
+     "file": "homes/1033-little-willow-barn.md",
+     "owner": "Dunmere Estates",
+     "valid_from": "2025-10-31",
+     "text": "[Little Willow Barn, Quarrydale, a home of Dunmere Estates, valid from 31 October 2025]\nCar\nOne space, no charger. A second car can stand on the village parking lot, twelve minutes on foot. In winter, sand is in the box by the gate."
+    }
+   ]
+  },
+  "3": {
+   "answer": "I'm sorry you're cold. I couldn't find house rules for a home called Lower Nutmeg Loft, so I can't say for certain what the black display means there. A few similarly named homes did come up, and one of them may be yours. **If you're at Lower Nutmeg House (Pellmouth):** the heating is a heat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes. Please be patient with the fifteen minutes. Also, at night it goes down by itself and comes back at 06:00, so if it's early morning, that may be part of why it's cold. **If you're at Little Nutmeg Loft (Gullhaven):** the heating is a gas boiler in the hall cupboard. If it stops, hold the red button for five seconds and wait ten minutes. **If you're at Lower Nutmeg Hall (Stonewick Green):** that home has a wood stove. Light it with small wood and paper, and never with a liquid. The glass gets very hot, so keep children away from it. Could you check the name of your home on your booking confirmation and tell me which one it is? Then I can give you the right steps. Since it's freezing, if none of these match or the fixes don't work, please contact us directly so we can get someone to help you quickly. In the meantime, warm layers and blankets will help while you wait.",
+   "quotes": [
+    "If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes.",
+    "At night it goes down by itself and comes back at 06:00.",
+    "If it stops, hold the red button for five seconds and wait ten minutes.",
+    "Light it with small wood and paper, and never with a liquid.",
+    "The glass gets very hot. Keep children away from it."
+   ],
+   "pieces": [
+    {
+     "page": "Lower Nutmeg Hall, Stonewick Green",
+     "file": "homes/0782-lower-nutmeg-hall.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-13",
+     "text": "[Lower Nutmeg Hall, Stonewick Green, a home of Longshore Homes, valid from 13 November 2025]\nWood stove\nLight it with small wood and paper, and never with a liquid. The glass gets very hot. Keep children away from it."
+    },
+    {
+     "page": "Lower Thyme Loft, Quarrydale",
+     "file": "homes/1681-lower-thyme-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-01-16",
+     "text": "[Lower Thyme Loft, Quarrydale, a home of Longshore Homes, valid from 16 January 2026]\nCooking\nThe stove works only with the pots from the lower drawer. The smoke alarm hears toast. Open the window and it stops."
+    },
+    {
+     "page": "Lower Nutmeg House, Pellmouth",
+     "file": "homes/2024-lower-nutmeg-house.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-15",
+     "text": "[Lower Nutmeg House, Pellmouth, a home of Longshore Homes, valid from 15 December 2025]\nHeating\nHeat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes. At night it goes down by itself and comes back at 06:00."
+    },
+    {
+     "page": "Lower Chestnut Loft, Applegarth",
+     "file": "homes/0806-lower-chestnut-loft.md",
+     "owner": "Gale Stays",
+     "valid_from": "2026-03-15",
+     "text": "[Lower Chestnut Loft, Applegarth, a home of Gale Stays, valid from 15 March 2026]\nCooking\nThe stove works only with the pots from the lower drawer. Salt, oil and tea are there. Please replace what you finish."
+    },
+    {
+     "page": "Little Nutmeg Loft, Gullhaven",
+     "file": "homes/0664-little-nutmeg-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-09-27",
+     "text": "[Little Nutmeg Loft, Gullhaven, a home of Longshore Homes, valid from 27 September 2026]\nHeating\nGas boiler in the hall cupboard. If it stops, hold the red button for five seconds and wait ten minutes. Leave it at 60 degrees when nobody is in."
+    }
+   ]
+  },
+  "17": {
+   "answer": "There is no television at Little Holly Lodge. But there's still plenty to enjoy: books and games are on the shelf, so it's a lovely place to unplug, curl up with a good read, or have a games night with your group. If you have any other questions about your stay, just let me know!",
+   "quotes": [
+    "There is no television.",
+    "Books and games are on the shelf."
+   ],
+   "pieces": [
+    {
+     "page": "Little Holly Lodge, Pellmouth",
+     "file": "homes/0891-little-holly-lodge.md",
+     "owner": "Norcross and Sons",
+     "valid_from": "2026-07-30",
+     "text": "[Little Holly Lodge, Pellmouth, a home of Norcross and Sons, valid from 30 July 2026]\nTelevision\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Little Elder Lodge, Gullhaven",
+     "file": "homes/0421-little-elder-lodge.md",
+     "owner": "Westry Homes",
+     "valid_from": "2025-11-10",
+     "text": "[Little Elder Lodge, Gullhaven, a home of Westry Homes, valid from 10 November 2025]\nTelevision\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Little Moss Lodge, Pellmouth",
+     "file": "homes/0327-little-moss-lodge.md",
+     "owner": "Upham Retreats",
+     "valid_from": "2026-03-26",
+     "text": "[Little Moss Lodge, Pellmouth, a home of Upham Retreats, valid from 26 March 2026]\nTelevision\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Little Plover Lodge, Fernhollow",
+     "file": "homes/0579-little-plover-lodge.md",
+     "owner": "Marlow Properties",
+     "valid_from": "2026-01-05",
+     "text": "[Little Plover Lodge, Fernhollow, a home of Marlow Properties, valid from 5 January 2026]\nFilms and music\nThere is no television. Books and games are on the shelf."
+    },
+    {
+     "page": "Great Holly Cabin, Quarrydale",
+     "file": "homes/2015-great-holly-cabin.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-11-13",
+     "text": "[Great Holly Cabin, Quarrydale, a home of Longshore Homes, valid from 13 November 2025]\nFilms and music\nThere is no television. Books and games are on the shelf."
+    }
+   ]
+  },
+  "20": {
+   "answer": "At Upper Poppy Lodge, the yellow bin is for paper, and the black one is for everything else. Please close the lids well, as foxes come at night. Enjoy your stay!",
+   "quotes": [
+    "The yellow bin is for paper, the black one for everything else.",
+    "Close the lids well. Foxes come at night."
+   ],
+   "pieces": [
+    {
+     "page": "Upper Poppy Lodge, Saltwick Bay",
+     "file": "homes/0545-upper-poppy-lodge.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2025-12-27",
+     "text": "[Upper Poppy Lodge, Saltwick Bay, a home of Longshore Homes, valid from 27 December 2025]\nGarbage and recycling\nThe yellow bin is for paper, the black one for everything else. Close the lids well. Foxes come at night."
+    },
+    {
+     "page": "Upper Nettle Lodge, Larkmoor",
+     "file": "homes/1379-upper-nettle-lodge.md",
+     "owner": "Jarrow Family",
+     "valid_from": "2025-11-01",
+     "text": "[Upper Nettle Lodge, Larkmoor, a home of Jarrow Family, valid from 1 November 2025]\nGarbage and recycling\nThe yellow bin is for paper, the black one for everything else. Close the lids well. Foxes come at night."
+    },
+    {
+     "page": "Upper Meadow Lodge, Gullhaven",
+     "file": "homes/0378-upper-meadow-lodge.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2026-06-17",
+     "text": "[Upper Meadow Lodge, Gullhaven, a home of Longshore Homes, valid from 17 June 2026]\nGarbage and recycling\nThe gray bin is for paper, the black one for everything else. They are emptied on Wednesday morning. Put them on the road the evening before."
+    },
+    {
+     "page": "Old Poppy Loft, Gullhaven",
+     "file": "homes/1941-old-poppy-loft.md",
+     "owner": "Longshore Homes",
+     "valid_from": "2027-03-03",
+     "text": "[Old Poppy Loft, Gullhaven, a home of Longshore Homes, valid from 3 March 2027]\nThe bins\nThe red bin is for paper, the black one for everything else. Close the lids well. Foxes come at night."
+    },
+    {
+     "page": "Upper Rosemary Loft, Applegarth",
+     "file": "homes/1904-upper-rosemary-loft.md",
+     "owner": "Gale Stays",
+     "valid_from": "2026-02-13",
+     "text": "[Upper Rosemary Loft, Applegarth, a home of Gale Stays, valid from 13 February 2026]\nThe bins\nThe gray bin is for paper, the black one for everything else. They are emptied on Friday morning. Put them on the road the evening before."
+    }
+   ]
+  },
+  "8": {
+   "answer": "Yes, your sister is welcome to join you for dinner at Sandpiper Barn. Visitors are welcome until 22:00, so just plan for her to head home by then. One thing to keep in mind is that nobody sleeps here who was not booked. If she'd like to stay over after dinner, she would need to be included in your booking. The home sleeps 5, so check that there's room for her. Enjoy your dinner together!",
+   "quotes": [
+    "Visitors are welcome until 22:00.",
+    "Nobody sleeps here who was not booked.",
+    "Sleeps 5."
+   ],
+   "pieces": [
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nBeach\nThe stairs to the beach are steep and wet at high tide. The beach chairs in the shed are for guests."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nHR-4695 Visitors\nVisitors are welcome until 22:00. Nobody sleeps here who was not booked."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nWhat stays locked\nThe cellar is open, but the ceiling is low."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nKnown faults\nNone."
+    },
+    {
+     "page": "Sandpiper Barn, Marrow Point",
+     "file": "homes/1148-sandpiper-barn.md",
+     "owner": "Thorley Cottages",
+     "valid_from": "2026-05-17",
+     "text": "[Sandpiper Barn, Marrow Point, a home of Thorley Cottages, valid from 17 May 2026]\nRooms\nSleeps 5. One bathroom is on the ground floor. There is one double bed; the others are singles."
+    }
+   ]
+  },
+  "12": {
+   "answer": "No, under OR-4867 no deposit is taken. That rule belongs to the house rules of Yarrow and Sons, which apply to all of their homes, so you won't have a deposit to pay or wait to get back after your stay. If you have any other questions about your booking or the house rules, I'm happy to help!",
+   "quotes": [
+    "OR-4867 Deposit No deposit is taken."
+   ],
+   "pieces": [
+    {
+     "page": "House rules of Yarrow and Sons",
+     "file": "owners/194-yarrow-and-sons.md",
+     "owner": "Yarrow and Sons",
+     "valid_from": "2026-04-18",
+     "text": "[House rules of Yarrow and Sons, for all of their homes, valid from 18 April 2026]\nOR-4867 Deposit\nNo deposit is taken."
+    },
+    {
+     "page": "House rules of Corran Cottages",
+     "file": "owners/195-corran-cottages.md",
+     "owner": "Corran Cottages",
+     "valid_from": "2026-06-05",
+     "text": "[House rules of Corran Cottages, for all of their homes, valid from 5 June 2026]\nOR-4883 Deposit\nNo deposit is taken."
+    },
+    {
+     "page": "House rules of Upham Cottages",
+     "file": "owners/012-upham-cottages.md",
+     "owner": "Upham Cottages",
+     "valid_from": "2026-12-17",
+     "text": "[House rules of Upham Cottages, for all of their homes, valid from 17 December 2026]\nOR-1226 Deposit\nThe deposit is $250. It goes back to the card within four days after the stay."
+    },
+    {
+     "page": "House rules of Harwick and Daughters",
+     "file": "owners/223-harwick-and-daughters.md",
+     "owner": "Harwick and Daughters",
+     "valid_from": "2026-03-24",
+     "text": "[House rules of Harwick and Daughters, for all of their homes, valid from 24 March 2026]\nOR-5446 Deposit\nThe deposit is $300. It goes back to the card within two days after the stay. It isn't used for cleaning."
+    },
+    {
+     "page": "House rules of Norcross Lets",
+     "file": "owners/059-norcross-lets.md",
+     "owner": "Norcross Lets",
+     "valid_from": "2026-07-28",
+     "text": "[House rules of Norcross Lets, for all of their homes, valid from 28 July 2026]\nOR-2167 Deposit\nThe deposit is $300. It goes back to the card within four days after the stay."
+    }
+   ]
+  },
+  "13": {
+   "answer": "Thanks for getting in touch. I couldn't find a rule numbered HR-6499 in the house rules I have access to, so I can't tell you why it was named in our mail. The rules I can see use different reference numbers, and none of them match that one. A few things would help me track it down: - **Which home or owner is it?** House rules are set by each owner for all of their homes, so the reference number only makes sense alongside the right owner's rules. - **What did the mail say?** If you can tell me what the message was about (a charge, an item left behind, or something else), I can look at the matching rule. - **A copy of the mail**, or the exact wording around the reference, would be the quickest way to pin it down. If you'd rather not wait, the day desk can confirm which rule was meant and why it was mentioned. I'm happy to look into it further once I have a bit more detail.",
+   "quotes": [],
+   "pieces": [
+    {
+     "page": "House rules of Ruth Keller",
+     "file": "owners/002-ruth-keller.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-11-01",
+     "text": "[House rules of Ruth Keller, for all of their homes, valid from 1 November 2026]\nOR-1029 Things left behind\nWe keep things for four weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Harwick Cottages",
+     "file": "owners/170-harwick-cottages.md",
+     "owner": "Harwick Cottages",
+     "valid_from": "2026-07-03",
+     "text": "[House rules of Harwick Cottages, for all of their homes, valid from 3 July 2026]\nOR-4388 Broken things\nUp to $60 we don't ask. Above that, we send a bill with a picture."
+    },
+    {
+     "page": "House rules of Rushby and Sons",
+     "file": "owners/087-rushby-and-sons.md",
+     "owner": "Rushby and Sons",
+     "valid_from": "2026-10-31",
+     "text": "[House rules of Rushby and Sons, for all of their homes, valid from 31 October 2026]\nOR-2727 Things left behind\nWe keep things for three weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Westry and Sons",
+     "file": "owners/009-westry-and-sons.md",
+     "owner": "Westry and Sons",
+     "valid_from": "2026-12-06",
+     "text": "[House rules of Westry and Sons, for all of their homes, valid from 6 December 2026]\nOR-1166 Things left behind\nWe keep things for two weeks and send them for the price of the postage. Write to the day desk and say which room."
+    },
+    {
+     "page": "House rules of Harwick Lets",
+     "file": "owners/140-harwick-lets.md",
+     "owner": "Harwick Lets",
+     "valid_from": "2026-08-10",
+     "text": "[House rules of Harwick Lets, for all of their homes, valid from 10 August 2026]\nOR-3787 Broken things\nUp to $80 we don't ask. Above that, we send a bill with a picture."
+    }
+   ]
+  },
+  "2": {
+   "answer": "Happy to help you plan a lazy last morning! **Standard check-out:** In Ruth Keller's cottages (Kiln, Fern and Mill), you need to leave by 11:00 on the last day. The door code stops working at that hour. **Sleeping in:** Ruth's house rules for all her homes offer a late check-out. Guests can stay until 13:00 on the last day for $30, if nobody arrives that day. That gives you two extra hours. You need to ask the evening before. Since the late check-out depends on no one arriving that day, it's worth asking early in case we can check for you. Because the door code normally stops working at 11:00, it would also be sensible to confirm with us how you'll get in and out during those extra hours. **Leaving tips:** - At Fern and Mill Cottage, please close the windows and turn the heating down before you go. - At Kiln Cottage, bags can stay in the shed until the evening, which is handy if you want to explore a bit more after check-out. Let me know which cottage you're booked into and I can help further.",
+   "quotes": [
+    "Leave the home by 11:00 on the last day.",
+    "The code of the door stops working at that hour.",
+    "Guests can stay until 13:00 on the last day for $30, if nobody arrives that day.",
+    "Ask the evening before.",
+    "Please close the windows and turn the heaters down.",
+    "Please close the windows and turn the heating down.",
+    "Bags can stay in the shed until the evening."
+   ],
+   "pieces": [
+    {
+     "page": "Kiln Cottage, Kilnford",
+     "file": "homes/0030-kiln-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-06-01",
+     "text": "[Kiln Cottage, Kilnford, a home of Ruth Keller, valid from 1 June 2026]\nHR-221 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour. Bags can stay in the shed until the evening."
+    },
+    {
+     "page": "House rules of Ruth Keller",
+     "file": "owners/002-ruth-keller.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-11-01",
+     "text": "[House rules of Ruth Keller, for all of their homes, valid from 1 November 2026]\nOR-1022 Late check-out\nGuests can stay until 13:00 on the last day for $30, if nobody arrives that day. Ask the evening before."
+    },
+    {
+     "page": "Fern Cottage, Fernhollow",
+     "file": "homes/0028-fern-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2027-01-01",
+     "text": "[Fern Cottage, Fernhollow, a home of Ruth Keller, valid from 1 January 2027]\nHR-213 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour. Please close the windows and turn the heaters down."
+    },
+    {
+     "page": "Mill Cottage, Millwater",
+     "file": "homes/0029-mill-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-05-01",
+     "text": "[Mill Cottage, Millwater, a home of Ruth Keller, valid from 1 May 2026]\nHR-217 Leaving\nLeave the home by 11:00 on the last day. The code of the door stops working at that hour. Please close the windows and turn the heating down."
+    },
+    {
+     "page": "Mill Cottage, Millwater",
+     "file": "homes/0029-mill-cottage.md",
+     "owner": "Ruth Keller",
+     "valid_from": "2026-05-01",
+     "text": "[Mill Cottage, Millwater, a home of Ruth Keller, valid from 1 May 2026]\nRooms\nSleeps 3. One bathroom is on the ground floor. There is one double bed and one single. The floor in the hall is old and not level."
+    }
+   ]
+  }
+ }
+}

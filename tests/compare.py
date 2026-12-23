@@ -31,11 +31,13 @@ def show_rounds(before, after):
 def show_all(before, after):
     old, new = before["tries"], after["tries"]
     good = [sum(report.rounds(one)) for one in (before, after)]
-    print(f"all tries              {good[0]:>4} of {len(old)}  {good[1]:>4} of {len(new)}")
+    print(f"all tries              {good[0]:>4} of {len(old)}  "
+          f"{good[1]:>4} of {len(new)}")
     (low, high), (from_, to) = report.truth(before), report.truth(after)
     print(f"the truth, from to  {low:>5}-{high} %  {from_:>5}-{to} %")
     apart = from_ > high or to < low
-    print("the two ranges " + ("lie apart" if apart else "overlap: no difference to see"))
+    print("the two ranges "
+          + ("lie apart" if apart else "overlap: no difference to see"))
 
 
 def show_cases(before, after):

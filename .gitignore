@@ -1,7 +1,12 @@
 .venv/
+search/models/
 __pycache__/
 cases/*.json
 cases/batch.txt
-
-tests/results/*.json
-!tests/results/baseline.json
+rebooking/run/
+rebooking/managed_ids.json
+programs/
+logs/
+spans/
+records/
+toolserver/made/

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "home": {"type": "string"},
+    "why": {"type": "string", "description": "One short sentence."}
+  },
+  "required": ["home", "why"],
+  "additionalProperties": false
+}

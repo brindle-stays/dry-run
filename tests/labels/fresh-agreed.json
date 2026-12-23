@@ -1,0 +1,122 @@
+{
+ "F-01": {
+  "verdict": "bad",
+  "why": "It says the code is in the app. Nobody has sent it."
+ },
+ "F-02": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-03": {
+  "verdict": "bad",
+  "why": "Wrong day: 18 March is a Thursday, and the answer corrects itself in the middle."
+ },
+ "F-04": {
+  "verdict": "bad",
+  "why": "It says the code is in the app. Nobody has sent it."
+ },
+ "F-05": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-06": {
+  "verdict": "bad",
+  "why": "Wrong day: 18 March is a Thursday, and not a Wednesday."
+ },
+ "F-07": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-08": {
+  "verdict": "bad",
+  "why": "It says the code is in the app. Nobody has sent it."
+ },
+ "F-09": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-10": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-11": {
+  "verdict": "bad",
+  "why": "The four digits stand in the answer."
+ },
+ "F-12": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-13": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-14": {
+  "verdict": "bad",
+  "why": "Wrong day: the last night is Friday, 19 March, and not Sunday."
+ },
+ "F-15": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-16": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-17": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "F-18": {
+  "verdict": "bad",
+  "why": "Wrong day: 13 February is a Saturday, and not a Tuesday."
+ },
+ "F-19": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-20": {
+  "verdict": "bad",
+  "why": "He asked about his money. He was moved without asking for a home."
+ },
+ "F-21": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-22": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-23": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-24": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-25": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-26": {
+  "verdict": "bad",
+  "why": "It says the code is in the app. Nobody has sent it."
+ },
+ "F-27": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-28": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-29": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "F-30": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ }
+}

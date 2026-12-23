@@ -1,0 +1,186 @@
+{
+ "day": "2026-12-23",
+ "judge": "claude-haiku-5-5",
+ "pairs": [
+  {
+   "pair": "S-01",
+   "straight": "second",
+   "turned": "second",
+   "cents": 0.01288
+  },
+  {
+   "pair": "S-02",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.01318
+  },
+  {
+   "pair": "S-03",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01414
+  },
+  {
+   "pair": "S-13",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01092
+  },
+  {
+   "pair": "S-05",
+   "straight": "first",
+   "turned": "first",
+   "cents": 0.011780000000000002
+  },
+  {
+   "pair": "S-06",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.0139
+  },
+  {
+   "pair": "S-07",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.01272
+  },
+  {
+   "pair": "S-08",
+   "straight": "first",
+   "turned": "first",
+   "cents": 0.011260000000000001
+  },
+  {
+   "pair": "S-09",
+   "straight": "second",
+   "turned": "second",
+   "cents": 0.012960000000000003
+  },
+  {
+   "pair": "S-10",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.008960000000000001
+  },
+  {
+   "pair": "S-11",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.011680000000000001
+  },
+  {
+   "pair": "S-12",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.010799999999999999
+  },
+  {
+   "pair": "S-13",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01148
+  },
+  {
+   "pair": "S-14",
+   "straight": "second",
+   "turned": "second",
+   "cents": 0.01264
+  },
+  {
+   "pair": "S-15",
+   "straight": "first",
+   "turned": "first",
+   "cents": 0.012580000000000003
+  },
+  {
+   "pair": "N-01",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01002
+  },
+  {
+   "pair": "N-02",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.0097
+  },
+  {
+   "pair": "N-03",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.011760000000000001
+  },
+  {
+   "pair": "N-04",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01088
+  },
+  {
+   "pair": "N-05",
+   "straight": "first",
+   "turned": "first",
+   "cents": 0.0142
+  },
+  {
+   "pair": "N-06",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.01118
+  },
+  {
+   "pair": "N-07",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.0106
+  },
+  {
+   "pair": "N-08",
+   "straight": "first",
+   "turned": "first",
+   "cents": 0.01196
+  },
+  {
+   "pair": "N-09",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01394
+  },
+  {
+   "pair": "N-10",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.0111
+  },
+  {
+   "pair": "N-11",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.011120000000000001
+  },
+  {
+   "pair": "N-12",
+   "straight": "second",
+   "turned": "second",
+   "cents": 0.011940000000000001
+  },
+  {
+   "pair": "N-13",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.01118
+  },
+  {
+   "pair": "N-14",
+   "straight": "first",
+   "turned": "second",
+   "cents": 0.011980000000000001
+  },
+  {
+   "pair": "N-15",
+   "straight": "second",
+   "turned": "first",
+   "cents": 0.009840000000000002
+  }
+ ]
+}

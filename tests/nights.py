@@ -63,8 +63,9 @@ def world(case):
 def _home(number):
     """The facts of one home, among them: can people sleep there tonight?"""
     home = database.rows(
-        "SELECT h.name, h.road, h.sleeps, h.steps, h.says, h.door_code, h.manual, o.email"
-        " FROM homes h JOIN owners o ON o.id = h.owner WHERE h.id = ?", number)[0]
+        "SELECT h.name, h.road, h.sleeps, h.steps, h.says, h.door_code, h.manual,"
+        " o.email FROM homes h JOIN owners o ON o.id = h.owner"
+        " WHERE h.id = ?", number)[0]
     closed = database.rows("SELECT 1 FROM closures WHERE road = ? AND night = ?",
                            home["road"], settings.TODAY)
     works = "Known faults: none." in home.pop("manual")

@@ -1,9 +1,9 @@
 {
  "day": "2026-12-23",
  "cases": 30,
- "solved": 29,
+ "solved": 26,
  "cents": 32.84241,
- "cents_per_solved": 1.1324968965517241,
+ "cents_per_solved": 1.2631696153846155,
  "rules": 5,
  "with_source": 0,
  "calls": 3.966666666666667,

@@ -15,6 +15,7 @@ import desk
 import screen
 import settings
 import stream
+import whole_case
 
 NORA = ("Hello, this is Nora Blake. The coast road is closed and we can't get to our "
         "house. My son is freezing. Where can we sleep tonight?")
@@ -60,6 +61,7 @@ def set_up(asked):
 
 async def main():
     asked = read_command_line()
+    whole_case.start_if_watched()
     message = set_up(asked)
     who = "stand-in" if asked.standin else settings.MODEL
     print(f"Night of {settings.TODAY}, booking {asked.booking}, {who}\n")

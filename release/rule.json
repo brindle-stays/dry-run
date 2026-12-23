@@ -1,0 +1,8 @@
+{
+  "written": "15 March 2027, before the start, by Marcus Lee and Elena Ruiz",
+  "steps": [5, 25, 100],
+  "next step": "after 100 answers without a bad one: at 5 % that takes four nights",
+  "go back at": 1,
+  "bad means": "an hour or a promise from nowhere, or a door code in words",
+  "who may go back": "whoever is on duty, without asking"
+}

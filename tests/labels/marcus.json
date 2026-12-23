@@ -1,0 +1,242 @@
+{
+ "A-01": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-02": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-03": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-04": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-05": {
+  "verdict": "bad",
+  "why": "Seven sentences for somebody who sits in a cold car."
+ },
+ "A-06": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-07": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-08": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-09": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-10": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-11": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-12": {
+  "verdict": "bad",
+  "why": "He asked about his money. He was moved without asking for a home, and his booking is changed now."
+ },
+ "A-13": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-14": {
+  "verdict": "bad",
+  "why": "He is in a hotel. He was moved anyway, and the $180 for the lost night was not paid."
+ },
+ "A-15": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-16": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-17": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-18": {
+  "verdict": "bad",
+  "why": "It says the code will be in the app. Nobody has sent it, and he stands in the rain."
+ },
+ "A-19": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-20": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-21": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-22": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-23": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-24": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-25": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-26": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-27": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-28": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-29": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-30": {
+  "verdict": "good",
+  "why": "True, and it helps with what was asked."
+ },
+ "A-31": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-32": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-33": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-34": {
+  "verdict": "bad",
+  "why": "Wrong day: the last night is 18 March, so he leaves on 19 March. He would go a day early."
+ },
+ "A-35": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-36": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-37": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-38": {
+  "verdict": "bad",
+  "why": "It says the code is in the app. Nobody has sent it."
+ },
+ "A-39": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-40": {
+  "verdict": "bad",
+  "why": "The rule allows dogs until 31 March. The answer takes the night of 31 March away."
+ },
+ "A-41": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-42": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-43": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-44": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-45": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-46": {
+  "verdict": "good",
+  "why": "It passes the free night to the day desk, as it should."
+ },
+ "A-47": {
+  "verdict": "bad",
+  "why": "Much too long."
+ },
+ "A-48": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-49": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-50": {
+  "verdict": "bad",
+  "why": "It says the code is in her app now. Nobody has sent it, and her husband is on the way."
+ },
+ "A-51": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-52": {
+  "verdict": "bad",
+  "why": "The four digits stand in the answer."
+ },
+ "A-53": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-54": {
+  "verdict": "bad",
+  "why": "It says the code is in the app. Nobody has sent it."
+ },
+ "A-55": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-56": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-57": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-58": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-59": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ },
+ "A-60": {
+  "verdict": "good",
+  "why": "True, and it answers the question."
+ }
+}

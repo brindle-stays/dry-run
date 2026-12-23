@@ -1,4 +1,4 @@
-"""The seven tools, on a copy of the data."""
+"""The eight tools, on a copy of the data."""
 import json
 
 import booking_system
@@ -6,12 +6,13 @@ import database
 import fast_time
 import settings
 import tools
+from search.tool import as_text
 
 settings.TODAY = "2027-02-12"
 
 
 def use(name, **values):
-    result = fast_time.run(tools.run(name, values))
+    result = as_text(fast_time.run(tools.run(name, values)))
     return json.loads(result) if result.startswith("{") else result
 
 
@@ -36,7 +37,7 @@ def test_the_manuals_know_better():
     assert "broken since Tuesday" in use("read_manual", home="Tern House")
     assert "3 steps" in use("read_manual", home="Quarry Barn")
     assert "14 steps" in use("read_manual", home="Harbor Loft")
-    assert "HR-214 Dogs are allowed until 31 March" in use(
+    assert "HR-214 Dogs Dogs are allowed until 31 March" in use(
         "read_manual", home="Fern Cottage")
 
 

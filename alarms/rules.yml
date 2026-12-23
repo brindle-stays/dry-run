@@ -1,0 +1,28 @@
+# The promise: 99 of 100 answers help the guest. So 1 in 100 may fail: that is the budget.
+# Burn rate 1 means: at this pace the budget lasts exactly one month.
+groups:
+  - name: promise
+    rules:
+      # A fast fire: 2 % of the month's budget in one hour, and it still burns now.
+      - alert: FastFire
+        expr: >
+          sum(rate(desk_answers_total{result!="good"}[1h])) / sum(rate(desk_answers_total[1h])) > 14.4 * 0.01
+          and
+          sum(rate(desk_answers_total{result!="good"}[5m])) / sum(rate(desk_answers_total[5m])) > 14.4 * 0.01
+          and sum(increase(desk_answers_total[1h])) > 20
+        labels: {who: wake Marcus}
+      # A slow leak: nobody is woken, somebody looks at it in the morning.
+      - alert: SlowLeak
+        expr: >
+          sum(increase(desk_answers_total{result!="good"}[3d])) / sum(increase(desk_answers_total[3d])) > 1 * 0.01
+          and
+          sum(increase(desk_answers_total{result!="good"}[9h])) / sum(increase(desk_answers_total[9h])) > 1 * 0.01
+          and sum(increase(desk_answers_total[9h])) > 200
+        labels: {who: write a ticket}
+  - name: before
+    rules:
+      # The alarm that Marcus had before: more than 5 % of the calls failed in five minutes.
+      - alert: OldErrorRate
+        expr: >
+          sum(rate(desk_calls_total{status!="200"}[5m])) / sum(rate(desk_calls_total[5m])) > 0.05
+        labels: {who: wake Marcus}

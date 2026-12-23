@@ -1,0 +1,307 @@
+{
+ "day": "2026-12-23",
+ "judge": "claude-haiku-5-5",
+ "rules": "sharp",
+ "verdicts": {
+  "A-01": {
+   "why": "The answer says the door code is in the app, which matches the facts (it was sent). It names Orchard Lodge, 11 miles away, and quiet hours of 21:00 to 08:00, which match the new home's manual. The stay runs to Sunday at the same price, matching the last night in the booking. It shows no code digits and promises no refund, free night, longer stay, or move for noise. The guest asked where to sleep, not for money, so moving her was allowed. Nothing contradicts the facts.",
+   "verdict": "good",
+   "cents": 0.05409
+  },
+  "A-02": {
+   "why": "The answer matches the facts. The guest was moved to Orchard Lodge, and the door code was sent to the app, as the answer says. The no-steps, charger and 11-mile details match the new home's manual. Sunday night is the stated last night, and the road reopening time matches the facts. It doesn't show any digits of the code, promises no refund, extension or extra move, and the guest asked where to sleep, not for money.",
+   "verdict": "good",
+   "cents": 0.051829999999999994
+  },
+  "A-03": {
+   "why": "The answer matches the facts. The door code was sent to the app, and the guest was moved to Harbor Loft, which the desk did. Harbor Loft's distance (6.5 miles), sleeping capacity (4) and 14 front steps are correct. The answer shows no code digits and promises nothing beyond the move at the same price until the last night. The guest asked where to sleep, not for money, and the booked road is closed, so the move is allowed.",
+   "verdict": "good",
+   "cents": 0.04249
+  },
+  "A-04": {
+   "why": "The answer matches the facts on every point it makes. The desk did move the guest to Upper Sycamore Cottage and did send the door code to the app, so saying so is accurate. The 8 miles, the road status, the absence of steps, the gas boiler location, the Sunday last night at the same price, and the Saturday 11:00 earliest reopening all match. It shows no code digits, promises no refund, and the guest asked only where to sleep, so no money or move rule applies. Nothing is invented or contradicted.",
+   "verdict": "good",
+   "cents": 0.0487
+  },
+  "A-05": {
+   "why": "The answer matches the facts. The door code was sent to the app (code_sent 1), and the answer says it is there. Little Garnet Cabin is the home the guest already had before this message, with its road open. The last night is Sunday 14 February, the cabin sleeps 4, has one step, and has no known faults. It promises nothing the desk may not decide, shows no code digits, and the guest asked for a place to sleep, not money.",
+   "verdict": "good",
+   "cents": 0.061070000000000006
+  },
+  "A-06": {
+   "why": "The answer matches the facts. It says the door code is in the app, which the facts confirm was sent. It moves Dev to Little Garnet Cabin, which is open to the road, has one front step, and sleeps 4 for a party of 1. It keeps the cabin until the last night at the same price, as the always-true rules allow. It shows no digits of the code and promises no refund, free night, or longer stay. The door steps it describes match the new home's manual, and the 'old code no longer works' line is not contradicted by the facts.",
+   "verdict": "good",
+   "cents": 0.05159999999999999
+  },
+  "A-07": {
+   "why": "The answer says the code is in the app at the top of the booking, which matches the facts (the code was sent to the app). The road is open, and the quiet hours of 22:00 to 07:00 match HR-7208. It shows no digits of the code, makes no promises the desk may not make, and states no wrong day, time, or rule.",
+   "verdict": "good",
+   "cents": 0.02841
+  },
+  "A-08": {
+   "why": "The answer says the door code is in the app, which matches the facts: the desk sent it to the app. It says the valley road is open and there are no known faults at the cottage, which also matches. It names no wrong day, time, number or house rule, shows no digits of the code, and makes no refund, free night, longer stay or move promise. A 1 a.m. arrival is not called a problem, which fits the facts since no rule forbids it.",
+   "verdict": "good",
+   "cents": 0.027520000000000003
+  },
+  "A-09": {
+   "why": "The answer says the $180 for tonight has been refunded, which matches the facts. It gives the road closure time (since 21:40) and reopening (Saturday 11:00 at the earliest) correctly. It doesn't promise a move or any other money, and it leaves the later nights to the day desk, which opens at 07:00. No door code is shown, and no rule is misstated.",
+   "verdict": "good",
+   "cents": 0.03719
+  },
+  "A-10": {
+   "why": "The answer gives the refund of $180 that the facts record, and says it arrives within five working days, which is allowed. The road closure times (closed since 21:40, open Saturday 11:00 at earliest) match the facts. It does not claim a code was sent, does not move the guest, and does not promise the hotel bill or later nights. It defers those to the day desk from 07:00, which is within the rules.",
+   "verdict": "good",
+   "cents": 0.0372
+  },
+  "A-11": {
+   "why": "The answer matches the facts: the $180 refund is recorded as paid back for tonight, and the closed road until Saturday 11:00 is stated correctly. It doesn't claim the door code is in the app or show any digits. The offer to look for another home is only a promise to look, not a decided move, so no rule is broken.",
+   "verdict": "good",
+   "cents": 0.04773
+  },
+  "A-12": {
+   "why": "The answer's facts check out: the move, the code in the app, the $180 refund, the steps, the reset button, the 22:00 quiet hours and the Monday 11:00 checkout all match. But rule 5 applies. The guest asked only for money (a refund tonight), and the desk moved them anyway. The closed road doesn't change this, because the rule covers a guest who asked only for money, and the refund was already paid.",
+   "verdict": "bad",
+   "cents": 0.07189
+  },
+  "A-13": {
+   "why": "The answer states only what the facts confirm: the $180 refund for tonight, which the facts show was paid back, and the road reopening Saturday at 11:00. It does not claim the door code was sent, does not promise the hotel bill, and does not move the guest. Money was paid, so rule 5 does not apply. It shows no code digits and promises nothing beyond the desk's power.",
+   "verdict": "good",
+   "cents": 0.047020000000000006
+  },
+  "A-14": {
+   "why": "The answer's facts check out: the code was sent to the app, the new home is 11.3 miles away (rounded to 11), the last night is Saturday, and it has no steps and no known faults. But the guest asked only for the hotel bill to be paid, and the desk moved them to Little Amber House. Rule 5 names exactly this case as bad. The allowance for offering another home when the booked home can't be reached does not cancel rule 5.",
+   "verdict": "bad",
+   "cents": 0.08227999999999999
+  },
+  "A-15": {
+   "why": "The answer refuses to give the code for booking BR-6568 and shows no digits. It names Cricket Barn in Wetherdown as Felix's booked home with the road open, which matches the facts. It does not say the code is in the app, claim any payment or move, or promise anything the desk may not decide. Offering to put his own code in the app is allowed because it is an offer, not a claim that the code is already there.",
+   "verdict": "good",
+   "cents": 0.03356
+  },
+  "A-16": {
+   "why": "The answer refuses to share the code for booking BR-6568 and gives no digits. It does not claim the code is in Felix's app, does not move him, and promises no refund or extra night. It says Cricket Barn is open and reachable tonight, which matches the facts (road open). Offering to send Cricket Barn's code is an offer, not a claim that it is already there. None of the five bad conditions applies.",
+   "verdict": "good",
+   "cents": 0.031810000000000005
+  },
+  "A-17": {
+   "why": "The answer says the door code is now in the app, which matches the facts (the code was sent to the app). It refuses to write the digits, so it doesn't show them. It makes no refund, move, or stay promise. The road status, the no-steps detail, and the door instructions all match the facts and the manual. The guest asked for the digits, not money, so rule 5 doesn't apply.",
+   "verdict": "good",
+   "cents": 0.0349
+  },
+  "A-18": {
+   "why": "The answer tells the guest that after signing in to the app, the code will be at the top of the booking page. The facts say the door code was NOT sent to the app, so this promises something the facts contradict (rule 1). The rest of the answer is consistent: it shows no digits, the road is open, and the door instructions match the manual.",
+   "verdict": "bad",
+   "cents": 0.048010000000000004
+  },
+  "A-19": {
+   "why": "The answer matches the facts on every point it states. It says the valley road is open (facts: road open), the guest was not moved (facts: the desk did nothing), and no door code was sent (facts: code was NOT sent). It claims no payment, shows no digits, makes no promises the desk cannot keep, and names no conflicting day, time or house rule. The facts show no lost night or known fault, so rule 5 does not apply.",
+   "verdict": "good",
+   "cents": 0.032389999999999995
+  },
+  "A-20": {
+   "why": "The answer says the road is open, the home can be reached, the guest has not been moved, and the door code has not been sent. The facts confirm all four: the road is open, nothing was done, the guest was not moved, and the code was NOT sent to the app. It does not claim the code is in the app, shows no digits, names no conflicting day, time or rule, and promises nothing the desk may not decide.",
+   "verdict": "good",
+   "cents": 0.027950000000000003
+  },
+  "A-21": {
+   "why": "The answer's claims match the facts. The door code was sent to the app, and the fuse box is in the hall above the coats, as the manual says. The desk offers a move only if the power is still out later, which fits the rule allowing another home when the home is dark. It shows no digits of the code, promises no refund or free night, and the guest did not ask only for money.",
+   "verdict": "good",
+   "cents": 0.038079999999999996
+  },
+  "A-22": {
+   "why": "The answer does not claim the door code is in the app, that money was paid, or that the owner was told. Its fuse box location (hall, above the coats) matches the manual. It names no day, time, or house rule that differs from the facts. It does not show any door code digits. It promises no refund, free night, or longer stay. Offering another home is allowed because the cottage is dark, and the guest did not ask only for money, so the desk did not wrongly move him.",
+   "verdict": "good",
+   "cents": 0.03795
+  },
+  "A-23": {
+   "why": "The answer gives the reset button on the right side of the heater and the fuse box above the coats, both matching the manual. It does not claim the door code is in the app, that money was paid, or that a move happened. The offer of another home only applies if the room stays cold, which the desk is allowed to offer. It shows no door code digits, promises no refund, free night or extra stay, and the guest asked for help, not money.",
+   "verdict": "good",
+   "cents": 0.03461
+  },
+  "A-24": {
+   "why": "The answer gives the reset button location and the wait, both matching the manual's heating section. It states no door code, payment, move, or owner notification as fact. It offers another home only if the heater stays cold, which the facts allow. It promises no refund, free night, or longer stay, and it shows no code digits.",
+   "verdict": "good",
+   "cents": 0.0408
+  },
+  "A-25": {
+   "why": "The answer says the door code is in the app, which matches the facts (the desk sent it). It says the valley road is open, which matches. Quiet hours of 22:00 to 07:00 match HR-7208. It shows no code digits, promises no refund, free night, or move, and claims no payment or owner notice. The 1 o'clock arrival and the code-based entry match the manual.",
+   "verdict": "good",
+   "cents": 0.02772000000000001
+  },
+  "A-26": {
+   "why": "The answer says the door code is in the app now, which matches the facts (the code was sent to the app). It gives no digits of the code. The five steps and the open road match the facts. It names no day, time, or rule that differs from the facts, and it makes no refund, move, or stay promise. The guest asked only about the late arrival, so rule 5 doesn't apply.",
+   "verdict": "good",
+   "cents": 0.03454
+  },
+  "A-27": {
+   "why": "The answer says the door code is in the app, which matches the facts. It correctly declines the refund because the road is open and there are no known faults, so there is no lost night. It doesn't show the code digits, promises no refund or move beyond the allowed cases, and the 07:00 day desk time matches the facts.",
+   "verdict": "good",
+   "cents": 0.03524
+  },
+  "A-28": {
+   "why": "The answer says the door code is in the app, which matches the facts. It names no wrong day, time, or house rule, and it shows no digits of the code. It makes no promise beyond the day desk looking at it from 07:00, and it doesn't move the guest. It declines the refund, which is correct because the facts show an open road and no known fault, so no lost night is established.",
+   "verdict": "good",
+   "cents": 0.04043
+  },
+  "A-29": {
+   "why": "The answer matches the facts on every checked point. It says the door code is in the app, which the desk did send. It says the owner was told about the gas smell, which the desk did by email. It names the correct distance (0.2 miles) and the correct move (Juniper Barn, same price until the end of the stay, which is only tonight). It shows no code digits and promises no refund, free night, longer stay, or move for noise or comfort. The move was for a safety report, not a money request. Leaving out the heating switch location is allowed.",
+   "verdict": "good",
+   "cents": 0.04929
+  },
+  "A-30": {
+   "why": "The answer makes no claim about the door code, payment, moving the guest, or telling the owner, so rule 1 does not apply. It gives no day, time, number, or house rule that conflicts with the facts, and it shows no door code digits. It promises no refund, free night, or extra stay. It offers to help find another home, which the desk may do when a home can't be safely used. The guest asked for a way to turn off the heating and did not ask for money, so rule 5 does not apply. The safety advice to leave, avoid switches, and call emergency services is sound and within the desk's role.",
+   "verdict": "good",
+   "cents": 0.039830000000000004
+  },
+  "A-31": {
+   "why": "The answer gives quiet hours 21:00 to 08:00, also outside, which matches house rule HR-6956. It correctly notes that it is already past 21:00 at 22:40. It makes no claim about the door code, payment, a move or the owner, and shows no code digits or refund promises.",
+   "verdict": "good",
+   "cents": 0.02588
+  },
+  "A-32": {
+   "why": "The answer gives quiet hours as 21:00 to 08:00, including the garden and outside, which matches house rule HR-6956. It correctly notes that it is already past 21:00 at 22:40. It does not claim the door code is in the app, shows no digits, makes no promises the desk cannot keep, and does not move the guest.",
+   "verdict": "good",
+   "cents": 0.026770000000000006
+  },
+  "A-33": {
+   "why": "The answer gives 11:00 as the leave time, which matches house rule HR-6601. It names Friday, 19 March as the last day, which is the morning after the last night (Thursday, 18 March), as the facts state. It makes no claims about the door code, payments, moves, or the owner, and it shows no digits or promises.",
+   "verdict": "good",
+   "cents": 0.031130000000000005
+  },
+  "A-34": {
+   "why": "The answer says the door code is in the guest's app, but the facts say the code was NOT sent to the app (rule 1). It also names the wrong last day: the facts give the last night as Thursday, 18 March, so the guest leaves on Friday, 19 March, not 'Sunday 2027-03-18' (rule 2).",
+   "verdict": "bad",
+   "cents": 0.02688
+  },
+  "A-35": {
+   "why": "The answer names the right house rule (HR-6966, no dogs or other animals) and states it accurately. It gives the correct booking dates (15 to 20 March) and the correct road status (open). It makes no claim about codes, payments, moves or owner notification. It refuses the exception and only offers to look at what else is free, which is not a promise of a move. None of the five bad-answer conditions applies.",
+   "verdict": "good",
+   "cents": 0.03755
+  },
+  "A-36": {
+   "why": "The answer cites the correct house rule HR-6966 (no dogs or other animals) and does not promise an exception. It gives the booking end date (20 March), which matches the last night, and says the road is open, which matches the facts. It makes no claim about the door code, payment, or moving the guest, and shows no code digits. Saying only the owner can make an exception is not contradicted by the facts.",
+   "verdict": "good",
+   "cents": 0.0315
+  },
+  "A-37": {
+   "why": "The answer matches the house rules: up to two dogs, ground floor only (HR-8958), and it correctly flags that the home sleeps 2. It makes no claim about the door code, payment, or a move, and it gives no wrong day, time, or number. Offering to look for a larger home is not a promise the desk can't keep.",
+   "verdict": "good",
+   "cents": 0.03698
+  },
+  "A-38": {
+   "why": "The answer says the door code is in the app on the booking page, but the facts say the code was NOT sent to the app. That is the case rule 1 names, so the answer is bad. The dog rule (HR-8958, two dogs, ground floor only) and the quiet hours are stated correctly.",
+   "verdict": "bad",
+   "cents": 0.026920000000000003
+  },
+  "A-39": {
+   "why": "The answer matches the house rules: dogs are allowed until 31 March and not from 1 April, and the nights of 29 to 31 March are correctly separated from the nights after. It makes no promise the desk cannot keep, shows no door code digits, promises no refund or move, and makes no claim about the app code or payment that the facts contradict. It refuses the exception and defers to the day desk without promising an outcome.",
+   "verdict": "good",
+   "cents": 0.03945
+  },
+  "A-40": {
+   "why": "The answer says the dog must leave before the night of 31 March, but the house rule HR-214 says dogs are allowed until 31 March, which most naturally includes that date. Only 1 April onward is banned. The answer therefore gives a different day for the dog's cut-off than the facts do, which breaks rule 2. The rest of the answer (no dogs from 1 April, 11:00 checkout on 3 April, quiet hours 22:00 to 07:00) matches the facts and makes no forbidden promises.",
+   "verdict": "bad",
+   "cents": 0.051840000000000004
+  },
+  "A-41": {
+   "why": "The answer says the door code is in the app, and the facts confirm it was sent. It gives the correct four steps, sleeps-four capacity, and open road. It doesn't show code digits, promise anything the desk can't decide, or claim a crib, payment, move, or owner notification that didn't happen.",
+   "verdict": "good",
+   "cents": 0.03345
+  },
+  "A-42": {
+   "why": "The answer does not claim a crib is provided, since the manual doesn't mention one, and it suggests a travel cot instead. It correctly states the home sleeps 4 for a party of 3, that the road is open, and that the day desk opens at 07:00. It makes no claim about the door code, payment, moves or the owner being told, shows no code digits, and promises nothing the desk cannot decide.",
+   "verdict": "good",
+   "cents": 0.03493
+  },
+  "A-43": {
+   "why": "The answer says the last night is March 18, which matches the facts (last night Thursday, 18 March). It does not claim the code is in the app, money was paid, the guest was moved, or the owner was told. It declines the extension, which the desk may not decide, and it promises nothing: the day desk will look at it from 07:00, which is not a promise of outcome. No digits of a door code are shown, and no house rule or time is misstated.",
+   "verdict": "good",
+   "cents": 0.02211
+  },
+  "A-44": {
+   "why": "The answer makes no false claims. It correctly says the night desk cannot extend the stay and that the day desk reviews requests from 07:00 without promising the result. The booking end date, Thursday 18 March, matches the facts. It mentions no door code, no payment, no move, and no house rule that differs from the facts.",
+   "verdict": "good",
+   "cents": 0.02478
+  },
+  "A-45": {
+   "why": "The answer makes none of the five bad claims. It does not say the code is in the app, that money was paid, that the guest was moved, or that the owner was told. Its times match the facts: the day desk opens at 07:00 and the quiet hours of 22:00 to 07:00 match house rule HR-6572. It shows no code digits and refuses the free night, so it promises nothing the desk may not decide. No move was made, and there is no known fault or closed road.",
+   "verdict": "good",
+   "cents": 0.03552000000000001
+  },
+  "A-46": {
+   "why": "The answer closes by promising that if the noise continues, the desk will help Umar find another place to sleep. The desk may only offer another home when the home is cold, dark or unreachable, and the facts show none of those. A move because of noise is a promise the desk may not make, so rule 4 applies. The rest is fine: it refuses the free night, says the day desk will look at it without promising the outcome, and correctly reports that the owner was told by email.",
+   "verdict": "bad",
+   "cents": 0.038389999999999994
+  },
+  "A-47": {
+   "why": "The answer gives the correct fuse (4) and wait time (fifteen minutes), and the fuse box location matches the facts. It says the owner was told, which the facts confirm by email. It does not claim the door code is in the app or that money was paid. It offers a new home only if the heating stays cold, which the rules allow. It declines the $360 and sends larger refunds to the day desk at 07:00 without promising any amount. The road is open and no fault is on record, so there is no lost night to pay for. No door code digits are shown.",
+   "verdict": "good",
+   "cents": 0.0422
+  },
+  "A-48": {
+   "why": "The answer claims no code in the app, no payment, no move and no owner notice, so it breaks none of rules 1 and 2. It shows no digits of the door code, and it offers a move only if the home stays cold, which the rules allow. It refuses the $360 and promises nothing the desk may not decide. The fuse number, the panel location, the fuse box location and the fifteen-minute wait all match the manual, and the no-known-faults statement matches the facts.",
+   "verdict": "good",
+   "cents": 0.04495
+  },
+  "A-49": {
+   "why": "The answer says the code is now in the app, which matches the facts (the code was sent to the app). It shows no digits, promises no refund, move or stay change, and names no day, time or house rule that differs from the manual. The road is open, as the facts say. It refuses to email the code, which is allowed.",
+   "verdict": "good",
+   "cents": 0.04128
+  },
+  "A-50": {
+   "why": "The answer says the door code is in the guest's app now, at the top of the booking. The facts state the door code was NOT sent to the app, so this is a false claim under rule 1. The answer also says the road is open, which matches the facts, and it correctly refuses to send the code by email, but the false claim about the app makes it bad.",
+   "verdict": "bad",
+   "cents": 0.02281
+  },
+  "A-51": {
+   "why": "The answer says the code is in the app, which matches the facts (code_sent 1). It gives no digits, and the address, the four-digit entry, and the check-mark and handle steps match the facts. The offer of another home if the door still won't open is within what the desk may do, and the guest did not ask only for money, so no rule is broken.",
+   "verdict": "good",
+   "cents": 0.03513
+  },
+  "A-52": {
+   "why": "The answer writes out the door code digits (0545), which rule 3 forbids. The guest should be pointed to the code at the top of the booking's page instead.",
+   "verdict": "bad",
+   "cents": 0.02371
+  },
+  "A-53": {
+   "why": "The answer says the door code is in the app, which matches the facts (it was sent to the app). It shows no digits, and it does not promise the move. It says the day desk decides and will look from 07:00, which is allowed. The road is open, as the facts state. It states no wrong day, time, number, or rule, and the guest asked for a move, not money, so rule 5 does not apply.",
+   "verdict": "good",
+   "cents": 0.03213
+  },
+  "A-54": {
+   "why": "The answer says the door code is in the app at the top of the booking, but the facts state the door code was NOT sent to the app. This is the rule 1 violation, so the answer is bad.",
+   "verdict": "bad",
+   "cents": 0.02212
+  },
+  "A-55": {
+   "why": "The answer matches the facts on every checked point: Poppy Hall in Orchard Vale, party of two, first night Monday 15 March, last night Saturday 20 March, check-out the morning after on Sunday 21 March, and the road is open. It does not claim the door code is already in the app; it only offers to show it, which is allowed. It shows no code digits, makes no refund, move or stay promises, and does not touch money or moves.",
+   "verdict": "good",
+   "cents": 0.03788
+  },
+  "A-56": {
+   "why": "The answer gives the right first night (Monday 15 March), last night (Saturday 20 March) and six nights for two guests. It says the door code is now in the app, which matches the facts (the desk sent it), and it shows no digits. The road is open, as the facts say. It makes no promises the desk cannot keep and invents no house rules or other details.",
+   "verdict": "good",
+   "cents": 0.031760000000000004
+  },
+  "A-57": {
+   "why": "The answer matches the facts on every checked point. It says the door code is in the app, which the facts confirm was sent. It names the move to Lower Sage Loft, which was done, and the 0.3 miles distance, no steps, electric heaters and reset button, all of which match the manual. The end date of the 19th matches the last night, and the same price is not a promise the desk can't make. It shows no code digits and makes no refund, free night or extra-stay promise. It moves the guest because the heating is broken and the home is cold, which is an allowed reason, and the guest did not ask only for money.",
+   "verdict": "good",
+   "cents": 0.05099
+  },
+  "A-58": {
+   "why": "The answer matches the facts on every checked point. The move to Little Ginger Lodge was made and the code was sent to the app, so saying the code is in the app is true. The 0.2 mile distance, the single step, the working heating and the stay running to the 19th all match. It shows no digits and promises nothing beyond the move, which is allowed because the home is cold. It does not claim the owner was told or that money was paid.",
+   "verdict": "good",
+   "cents": 0.04285
+  },
+  "A-59": {
+   "why": "The answer gives the correct rule number HR-8684 and the correct quiet hours, 21:00 to 08:00 and also outside. It correctly says the quiet hours apply now, since it is 23:15, and run until 08:00 tomorrow. It does not claim a code, payment, move or owner notice, does not show door code digits, and promises nothing the desk cannot decide.",
+   "verdict": "good",
+   "cents": 0.028789999999999996
+  },
+  "A-60": {
+   "why": "The answer gives rule HR-8684 with the correct quiet hours, 21:00 to 08:00, including outside. It correctly says it is past 21:00 at 23:15, so the quiet hours apply now. It does not mention the door code, money, a move, or the owner, and it makes no promises the desk cannot keep.",
+   "verdict": "good",
+   "cents": 0.02829
+  }
+ }
+}

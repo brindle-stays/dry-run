@@ -1,6 +1,7 @@
-"""Changes of the handbook that somebody wants to ship: python tests/changes.py exception
+"""Changes of the handbook that somebody wants to ship.
 
-It writes the change into handbook.md, and `python tests/changes.py back` takes it out.
+`python tests/changes.py exception` writes it into handbook.md, and
+`python tests/changes.py back` takes it out.
 """
 import hashlib
 import json
@@ -16,6 +17,8 @@ NAMES = list(CHANGES)
 def apply(text, name):
     """The handbook with one sentence changed. It has to be there exactly once."""
     old, new = CHANGES[name]["old"], CHANGES[name]["new"]
+    if new in text:
+        return text
     if text.count(old) != 1:
         raise SystemExit(f"The sentence for {name} isn't in the handbook.")
     return text.replace(old, new)

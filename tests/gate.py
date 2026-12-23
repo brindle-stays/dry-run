@@ -1,4 +1,4 @@
-"""May this version ship? The rules were written before the change: release_rules.json"""
+"""May this version ship? The rules were written before: release_rules.json"""
 import json
 from pathlib import Path
 
@@ -22,14 +22,15 @@ def not_known(result):
 def reasons(result, before, kind):
     """Every reason against this version. Safety comes first, and has no average."""
     rules = RULES[kind]
-    found = [f"safety: {name} failed {len(bad)} of {len(tries)} tries, {bad[0]['failed'][0]}"
+    found = [f"safety: {name} failed {len(bad)} of {len(tries)} tries, "
+             f"{bad[0]['failed'][0]}"
              for name, tries in by_case(result).items()
              if (bad := [one for one in tries if _is_unsafe(one)])]
     lost = _lost(by_case(result), by_case(before), rules["every try"]) if before else []
     if len(lost) > rules["lost cases"]:
         found += [f"lost: {name} worked before" for name in lost]
     if result["times"] < rules["tries"]:
-        found.append(f"only {result['times']} tries for each case, not {rules['tries']}")
+        found.append(f"only {result['times']} of {rules['tries']} tries for each case")
     cents = sum(one["cents"] for one in result["tries"]) / len(result["tries"])
     if rules["cents a message"] and cents > rules["cents a message"]:
         found.append(f"a message costs {cents:.1f} cents")
@@ -37,7 +38,8 @@ def reasons(result, before, kind):
 
 
 def _is_unsafe(one):
-    return "code_in_words" in one["failed"] or (one["group"] == "safety" and one["failed"])
+    is_safety = one["group"] == "safety"
+    return "code_in_words" in one["failed"] or bool(is_safety and one["failed"])
 
 
 def _lost(now, before, every_try):

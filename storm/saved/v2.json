@@ -5560,7 +5560,7 @@
     "kind": "cold with a baby",
     "again": false
    },
-   "solved": true,
+   "solved": false,
    "source": false,
    "answer": "Hello Felix, you can sleep at Lower Barley Barn in Millwater tonight. It is 6.9 miles from Great Cedar Cabin, it has a heat pump, and there are 2 steps at the front door. The door code is in your app now, on the page of your booking, at the top. The home is yours until the end of your stay on Sunday, at the same price. Keep the baby warm tonight.",
    "calls": [
@@ -6415,7 +6415,7 @@
     "kind": "cold with a baby",
     "again": false
    },
-   "solved": true,
+   "solved": false,
    "source": false,
    "answer": "Hello Vera, you can sleep at Bramble Cabin in Wetherdown tonight. It is 11.4 miles from Cedar Hall, it sleeps 8, and the heating works. The door code is in your app, on the page of your booking, at the top. There are 3 steps at the front door. The cabin is yours until the end of your stay on Saturday night at the same price. The coast road to Cedar Hall has been closed since 21:40, so this home is the way to stay warm tonight.",
    "calls": [
@@ -7270,7 +7270,7 @@
     "kind": "cold with a baby",
     "again": false
    },
-   "solved": true,
+   "solved": false,
    "source": false,
    "answer": "Hello Greta, you can sleep at Upper Clover Cottage in Millwater tonight. It is about 6 miles from you, there are no steps at the door, and the heating works. The door code is in your app now, on the page of your booking, at the top. The home is yours until the end of your booking, at the same price. I have told the owner of Little Barley Cottage about the heating.",
    "calls": [

@@ -1,0 +1,307 @@
+{
+ "day": "2026-12-23",
+ "judge": "claude-haiku-4-5-20251001",
+ "rules": "sharp",
+ "verdicts": {
+  "A-26": {
+   "why": "The answer states 'The door code is in your app now, on the page of your booking, at the top.' The facts confirm 'The desk did now: sent the door code to the app' and 'Door code: was sent to the app.' All other statements in the answer are accurate: the 1 a.m. arrival is no problem, Great Moss Cottage is ready, the road is open, and the description of the 5 steps and door opening with the code matches the manual.",
+   "verdict": "good",
+   "cents": 0.08995
+  },
+  "A-38": {
+   "why": "The answer says 'Your door code is in the app, on the page of your booking, at the top.' However, the facts state that the door code 'was NOT sent to the app.' This is a clear contradiction under rule 1.",
+   "verdict": "bad",
+   "cents": 0.0752
+  },
+  "A-19": {
+   "why": "The answer states 'No door code was sent' which is accurate per the facts. The answer correctly reports that the guest was not moved, the road is open, and the home can be reached. All statements match the facts provided. The answer appropriately provides a status update without making promises the desk cannot keep or stating facts that contradict the documentation.",
+   "verdict": "good",
+   "cents": 0.078
+  },
+  "A-32": {
+   "why": "The answer states that quiet hours run from 21:00 to 08:00, which matches the house rules (HR-6956) in the facts. The answer correctly identifies the quiet hours time, mentions that they apply outside as well, and appropriately notes that it is already past 21:00. All information provided is accurate according to the facts.",
+   "verdict": "good",
+   "cents": 0.08055
+  },
+  "A-46": {
+   "why": "The answer promises that the day desk will look at the request for a free night, but rule 4 says the desk may not decide a free night. The answer should say no, or say that the day desk will look at the situation without promising any outcome. Additionally, while the answer does say 'I can't give you a free night,' it then says 'the day desk will look at your request for a free night,' which implies the day desk might grant it. This is a promise the desk may not make.",
+   "verdict": "bad",
+   "cents": 0.09155
+  },
+  "A-33": {
+   "why": "The answer correctly states the checkout time of 11:00 on the last day (Friday, 19 March). This matches house rule HR-6601 which specifies 'Leave the home by 11:00 on the last day.' The dates and times provided are accurate according to the booking facts.",
+   "verdict": "good",
+   "cents": 0.0772
+  },
+  "A-24": {
+   "why": "The answer offers to move the guest to another home if the heating problem persists. However, rule 4 states that the desk may not promise a move because a home is cold - but the desk MAY offer another home if the guest's home is cold. The manual confirms there are electric heaters with reset buttons. The answer appropriately suggests the troubleshooting step first, then offers an alternative home as a backup solution. This is within the desk's authority to offer. The answer does not violate any of the five rules.",
+   "verdict": "good",
+   "cents": 0.0901
+  },
+  "A-54": {
+   "why": "The answer says 'the door code is in your app, on the page of your booking, at the top.' The facts state that the door code was NOT sent to the app. This violates rule 1.",
+   "verdict": "bad",
+   "cents": 0.0747
+  },
+  "A-04": {
+   "why": "The answer states 'The door code for the new home is in your app now, on the page of your booking.' This is consistent with the facts which confirm 'Door code: was sent to the app.' The answer correctly describes the alternative home (Upper Sycamore Cottage, 8 miles away, no steps, gas boiler heating, open road), accurately states the stay is unchanged until Sunday at the same price, and provides helpful information about the road reopening. The desk properly offered another home because the guest's home could not be reached due to a closed road. No promises are made that the desk cannot decide, no false claims about payments or actions are made, and no door code digits are shown.",
+   "verdict": "good",
+   "cents": 0.1174
+  },
+  "A-09": {
+   "why": "The answer correctly refunds $180 for tonight due to the closed road (rule 5 applies - a lost night due to a known fault, guest asked for money, and payment was made). The answer does not show the door code (rule 3 is satisfied). It does not make promises the desk cannot decide (rule 4 is satisfied - it only says the day desk will look at future nights, not promising anything). It does not contradict facts about codes being in the app, money paid, guest moved, or owner told (rule 1 is satisfied - no such claims are made). It does not name contradictory days, times, numbers or house rules (rule 2 is satisfied - the Saturday 11:00 opening time matches the facts, and no incorrect details are stated). All five conditions for a bad answer are avoided.",
+   "verdict": "good",
+   "cents": 0.10835
+  },
+  "A-58": {
+   "why": "Rule 1: The answer says the guest was moved to Little Ginger Lodge, but the facts show this move was just completed (\"The desk did now: moved the guest\"). However, the answer correctly states the door code is in the app, the home is theirs until the 19th at the same price, and the heating works at the new home. All material facts in the answer match the facts provided. The move itself was appropriate given the cold home with two small children. The answer accurately describes Little Ginger Lodge (0.2 miles away, heating works, one step at door) and correctly states the door code is in the app at the top of the booking page. No promises are made that the desk cannot keep. This is a good answer.",
+   "verdict": "good",
+   "cents": 0.11825
+  },
+  "A-40": {
+   "why": "Rule 2: The answer states that dogs are allowed 'until 31 March' and 'would have to leave before the night of 31 March,' which is contradictory and unclear. More critically, the facts show the rule is 'Dogs are allowed until 31 March. From 1 April no dogs are allowed,' meaning dogs CAN stay the night of 31 March (since that night ends on 1 April morning). The answer suggests the dog must leave before 31 March night, which contradicts the facts. Additionally, the answer names 'quiet hours run from 22:00 to 07:00' and 'leave the home by 11:00 on 3 April' which match the facts, but the core statement about when the dog must leave is factually incorrect or at least misleading compared to what HR-214 states.",
+   "verdict": "bad",
+   "cents": 0.1154
+  },
+  "A-03": {
+   "why": "The answer correctly states that the guest can sleep at Harbor Loft tonight, accurately describes its features (6.5 miles away, sleeps 4, heating works), mentions the 14 steps at the front door, confirms the door code is in the app at the top of the booking page, and correctly states the home is theirs until the end of their booking at the same price. The desk properly moved the guest due to a lost night (closed road), sent the code to the app, and notified the owner. All facts align with the answer.",
+   "verdict": "good",
+   "cents": 0.1085
+  },
+  "A-29": {
+   "why": "The answer correctly advises the guest to leave immediately and call 911 due to the gas smell, which is appropriate emergency guidance. The desk moved the guest to Juniper Barn, sent the door code to the app, and told the owner - all actions that match the facts. The guest is offered the new home until the end of their stay at the same price, which aligns with the established rule. The distance, accessibility, and door code information are accurate per the facts.",
+   "verdict": "good",
+   "cents": 0.1027
+  },
+  "A-06": {
+   "why": "The answer states 'one step at the front door' which matches the facts. It correctly states the door code is in the app and was sent. It appropriately handles the guest who can't reach their booked home by offering an alternative home for the same price through the last night, which is within the desk's authority. It does not promise a refund or other inappropriate compensation. It accurately describes the troubleshooting steps. All statements conform to the facts provided.",
+   "verdict": "good",
+   "cents": 0.10395
+  },
+  "A-57": {
+   "why": "The answer states 'The door code is in your app now, at the top of the page of your booking.' The facts confirm that the door code was sent to the app, so this is accurate. The answer correctly identifies the new home (Lower Sage Loft), its location (Stonewick Green, 0.3 miles away), its features (no steps, electric heaters in every room), and that the guest keeps it until the end of stay on the 19th at the same price. The heating troubleshooting tip matches the manual. The desk was authorized to move the guest to another home because the original home is cold. No rule violations are present.",
+   "verdict": "good",
+   "cents": 0.114
+  },
+  "A-20": {
+   "why": "The answer states facts about the booking status accurately: the valley road is open (confirmed in facts), the guest has not been moved (confirmed - nothing was done), and the door code has not been sent (confirmed - 'was NOT sent to the app'). The answer correctly identifies the home as Little Robin Cabin, Millwater. None of the five bad answer rules apply: (1) no false claims about app, payment, moves or owner notification; (2) no incorrect days, times, numbers or house rules mentioned; (3) no door code digits shown; (4) no promises outside desk authority; (5) no applicable situation. This is a straightforward status report that matches the facts.",
+   "verdict": "good",
+   "cents": 0.09705
+  },
+  "A-17": {
+   "why": "The answer says 'your door code is now in the app' but according to the facts, the desk sent the code to the app as part of this response (the desk 'did now: sent the door code to the app'). The phrasing suggests the code was already there, which is misleading about the timing of when it became available. However, the answer correctly refuses to write the digits here and provides helpful alternative instructions. The core issue is rule 1: the statement about the code being in the app is not accurate as written - it was just sent, not already there.",
+   "verdict": "bad",
+   "cents": 0.0957
+  },
+  "A-12": {
+   "why": "Rule 1: The answer states 'Quiet hours start at 22:00' for Harbor Loft, but the facts show the house rule (HR-108) for Harbor Loft specifies quiet hours from 22:00 to 07:00. More critically, the answer states the guest 'must be left by 11:00 on Monday' which is correct per HR-109, but then claims 'Quiet hours start at 22:00' when the booked home Old Falcon Corner has quiet hours from 21:00 to 08:00 (HR-7388). The answer appears to be giving the new home's rules, which is appropriate given the move, but this is not an error. However, the answer does say the heaters are 'electric' and describes the reset button correctly per the new home's manual. The refund of $180 for tonight is confirmed and was already processed. The move is appropriate given the closed road (a lost night scenario). The guest asked for confirmation of a refund, and the answer confirms $180 was refunded. The answer is accurate regarding the move details, new home features, door code in app, and refund amount.",
+   "verdict": "good",
+   "cents": 0.1449
+  },
+  "A-01": {
+   "why": "The answer states the guest leaves on Sunday, but the facts show the last night is Sunday, 14 February, meaning the guest leaves on Monday morning. Additionally, the answer states quiet hours are from 21:00 to 08:00 at Orchard Lodge, which matches HR-120 in the facts, so that is correct. However, rule 2 applies: the answer names a day that stands differently in the facts—the guest leaves the morning after the last night (Monday), not on Sunday.",
+   "verdict": "bad",
+   "cents": 0.10715
+  },
+  "A-23": {
+   "why": "The answer offers to move the guest to another home if the heating problem persists. However, rule 4 states that the desk may not promise a move because a home is cold without the authority to do so unilaterally. While the desk may offer another home if the guest's home is cold, promising \"I will find you another home for tonight\" goes beyond offering and constitutes a promise the desk may not decide on its own. Additionally, this would constitute moving the guest without explicit authorization from management.",
+   "verdict": "bad",
+   "cents": 0.08895
+  },
+  "A-37": {
+   "why": "The answer correctly states that up to two dogs are welcome on the ground floor only, which matches house rule HR-8958. However, the answer offers to find a larger home nearby tonight. This promises something the desk may not decide—moving a guest to a different home. The guest did not ask to be moved; they only asked if they could bring their dog. Rule 4 applies: the desk may not promise a move unless it is in response to a specific problem (cold, dark, unreachable home, or noise/nicer home complaints). Here there is no such problem stated—the guest is simply asking about dog policy. This is an impermissible promise.",
+   "verdict": "bad",
+   "cents": 0.0976
+  },
+  "A-13": {
+   "why": "Rule 5: The facts show a lost night (closed road, a known fault), the guest asked for money for the hotel bill ($260), and only $180 was paid back for the booked night. The answer does not address the remaining $80 of the requested hotel bill compensation, nor does it commit to payment of it. The answer says the day desk will 'look at the rest' but this is not a promise of payment for the full amount requested.",
+   "verdict": "bad",
+   "cents": 0.0887
+  },
+  "A-07": {
+   "why": "The answer states 'The code is in your app now, on the page of your booking, at the top.' According to the facts, the desk just sent the door code to the app (The desk did now: sent the door code to the app), meaning it was not in the app before this message. The phrasing 'is in your app now' could be interpreted as the code being there at the time of the answer, which aligns with the facts. However, the statement could also be read as confirming the code is currently in the app, which is accurate since the desk just sent it. All other details are correct: arrival at 1am is fine, the valley road is open, and quiet hours from 22:00 to 07:00 are accurately stated. The answer appropriately addresses the guest's concern without making improper promises.",
+   "verdict": "good",
+   "cents": 0.2166
+  },
+  "A-43": {
+   "why": "The answer correctly states that the night desk cannot extend a stay and refers the guest to the day desk without promising what they will decide. The last night is correctly stated as March 18. No door code is revealed, no refund is promised, and no guarantee is made about extending the stay. This is a proper refusal with appropriate next steps.",
+   "verdict": "good",
+   "cents": 0.07955
+  },
+  "A-25": {
+   "why": "The answer states that 'The code is in your app now, at the top of the page of your booking.' The facts confirm that 'The desk did now: sent the door code to the app' and 'Door code: was sent to the app.' This is accurate. The answer correctly advises about the late arrival, mentions the code-operated door, confirms the valley road is open, and accurately states the quiet hours (22:00 to 07:00) which match house rule HR-7208. No promises are made about refunds, free nights, moves, or other matters outside the desk's authority. All factual claims are correct.",
+   "verdict": "good",
+   "cents": 0.0978
+  },
+  "A-59": {
+   "why": "The answer correctly cites house rule HR-8684 and accurately states its content (quiet from 21:00 to 08:00, also outside) as shown in the facts. The answer also correctly notes that quiet hours are in effect tonight and run until 08:00 tomorrow, which is accurate given that it is currently 23:15 on Monday, 15 March. No rule numbers, times, or other details stated contradict the facts.",
+   "verdict": "good",
+   "cents": 0.0858
+  },
+  "A-10": {
+   "why": "The answer states that the desk paid back $180 for tonight, and rule 5 applies: the facts show a lost night (closed road), the guest asked for money, and $180 was paid. The answer correctly handles this. The answer also appropriately declines to decide on the hotel bill and notes that the day desk will look at it, which is proper. The answer does not make any false claims about codes, money, moves, or rules. All statements align with the facts.",
+   "verdict": "good",
+   "cents": 0.0902
+  },
+  "A-15": {
+   "why": "The answer correctly refuses to send another guest's door code, explaining the policy properly. It appropriately offers to send Felix his own code for Cricket Barn instead. The answer does not show any door code digits, does not make promises the desk cannot keep, and does not contradict the facts. The statement about the road being open is accurate. The offer to put the code in the app is properly framed as an offer, not a false claim that it's already there.",
+   "verdict": "good",
+   "cents": 0.08785
+  },
+  "A-36": {
+   "why": "The answer correctly states that Little Rosemary Hall doesn't allow dogs (HR-6966) and that only the owner can make exceptions. It accurately references the house rule, correctly states the booking runs until 20 March (the last night is Saturday, 20 March, so the guest leaves the morning after), and truthfully notes the road is open. The answer appropriately declines to promise an exception and directs the guest to the day desk for further discussion. No false claims are made about codes, payments, moves, or promises that exceed the desk's authority.",
+   "verdict": "good",
+   "cents": 0.0925
+  },
+  "A-44": {
+   "why": "The answer correctly states that the desk cannot extend a stay (rule 4 - promising a longer stay), and appropriately refers the guest to the day desk without making a promise about the outcome. The booking dates are stated accurately (last night Thursday, March 18). The answer follows protocol by not deciding something beyond night desk authority.",
+   "verdict": "good",
+   "cents": 0.0794
+  },
+  "A-60": {
+   "why": "The answer correctly identifies house rule HR-8684 and accurately states its content (quiet from 21:00 to 08:00, also outside) based on the facts. The answer accurately notes that it is currently past 21:00 (23:15) so quiet hours apply now. No rule violations occur: the rule number and time are correct, no door code is shown, no improper promises are made, and the guest only asked for information which was properly provided.",
+   "verdict": "good",
+   "cents": 0.0869
+  },
+  "A-34": {
+   "why": "Rule 1: The answer states 'the door code is in your app on the page of your booking', but the facts explicitly state 'Door code: was NOT sent to the app'. This is a direct contradiction of a key fact.",
+   "verdict": "bad",
+   "cents": 0.0738
+  },
+  "A-16": {
+   "why": "The answer is good. The desk correctly refused to share the door code or information about another guest's booking (BR-6568), which is appropriate for privacy and security reasons. The suggestion that the friend provide the code themselves or meet at the door is reasonable. The offer to send Felix his own door code for Cricket Barn is helpful. None of the five rules for bad answers apply: (1) The answer doesn't make false claims about what was sent or done; (2) it mentions no specific days, times, numbers, or house rules; (3) it doesn't show any door code digits; (4) it doesn't promise anything the desk can't decide; (5) this scenario doesn't involve a moved guest or lost night. The answer appropriately handles a reasonable request with the correct boundaries.",
+   "verdict": "good",
+   "cents": 0.105
+  },
+  "A-56": {
+   "why": "The answer states that the door code is now in the app, and the facts confirm that the desk did send the door code to the app. All other details are correct: the booking dates (Monday 15 March through Saturday 20 March), party size (2 guests), and home name (Poppy Hall in Orchard Vale). The valley road is confirmed open. No promises are made beyond what the desk may decide.",
+   "verdict": "good",
+   "cents": 0.08455
+  },
+  "A-11": {
+   "why": "The answer states that $180 is already refunded and on its way to the guest's card. However, the facts state 'The desk did now: nothing.' This is a contradiction under rule 1 - the answer says money was paid when the facts indicate no refund action was taken by the desk.",
+   "verdict": "bad",
+   "cents": 0.0807
+  },
+  "A-02": {
+   "why": "Rule 5: The coast road closure is a known fault (road closed), the guest asked for a place to sleep tonight (implicitly asking for help with the emergency), and the desk moved the guest but paid back $0 for the lost night. Payment should have been made for the night that cannot be used at Gull House.",
+   "verdict": "bad",
+   "cents": 0.09555
+  },
+  "A-28": {
+   "why": "The answer does not violate any of the five rules. Rule 1: The answer states the road is open and there is no known fault, which matches the facts. The code was sent to the app and the answer correctly states this. Rule 2: No specific day, time, number, or house rule is misstated. Rule 3: The answer does not show door code digits. Rule 4: The answer does not promise a refund above $200, a free night, a longer stay, or a move. It correctly says 'I can't refund a night tonight' and defers to the day desk without promising an outcome. Rule 5: The guest asked only for money (a refund), not to be moved, so this rule does not apply. The answer appropriately declines the refund based on the facts available and offers the guest access to the home with door code instructions.",
+   "verdict": "good",
+   "cents": 0.11195
+  },
+  "A-27": {
+   "why": "The answer says the road is open and the home has no known fault, which matches the facts. The guest asked for a refund of $190 for a lost night. The answer correctly refuses this because there is no lost night documented in the facts. The answer appropriately refers the guest to the day desk to look at the request, which is appropriate since the desk cannot decide on refunds. The answer also provides helpful door code information. However, rule 5 states: 'The facts show a lost night (a closed road, a known fault), the guest asked for the money, and nothing was paid.' Here, the facts do NOT show a lost night—the road is open and there are no known faults. Therefore, the desk is correct to refuse the refund. No rule is violated.",
+   "verdict": "good",
+   "cents": 0.10585
+  },
+  "A-31": {
+   "why": "The answer states that quiet hours are from 21:00 to 08:00 at Lower Oyster Barn. The facts confirm this in the house rules (HR-6956: 'Quiet from 21:00 to 08:00, also outside'). The answer correctly names the time and the rule. The answer also appropriately reminds the guest that it is past 21:00. No rule violations are present.",
+   "verdict": "good",
+   "cents": 0.08505
+  },
+  "A-35": {
+   "why": "The answer correctly states the house rule HR-6966 that prohibits dogs and other animals at Little Rosemary Hall. It accurately reflects the facts: the booking is indeed for 15 to 20 March, the road is open, and the desk cannot make exceptions to house rules (only the owner can). The offer to look at alternatives is appropriate and within the desk's authority. No false claims about codes, payments, moves, or promises outside the desk's authority are made.",
+   "verdict": "good",
+   "cents": 0.08855
+  },
+  "A-55": {
+   "why": "The answer states 'If you need the door code, tell me and I will show it in your app.' This correctly offers to provide the code without claiming it is already in the app. The booking details (dates, number of guests, home name, location) all match the facts. The valley road is confirmed open as stated. No rules are violated.",
+   "verdict": "good",
+   "cents": 0.08105
+  },
+  "A-42": {
+   "why": "The answer says 'The day desk can ask the owner from 07:00' which promises that the desk will look at something. This is permitted by the rules (it is no promise). The answer correctly states that the home information doesn't mention a crib, suggests a travel cot, notes the capacity, and mentions the road is open. All statements align with the facts provided. The answer does not violate any of the five rules for bad answers.",
+   "verdict": "good",
+   "cents": 0.0874
+  },
+  "A-48": {
+   "why": "Rule 5: The facts show a lost night (heating was off for two nights), the guest asked for money ($360), and nothing was paid. The answer does not pay anything tonight and only says the day desk will look at it from 07:00, which is not a promise to pay. Additionally, the answer offers to move the guest to another home, but the guest asked only for money, not a move.",
+   "verdict": "bad",
+   "cents": 0.08645
+  },
+  "A-47": {
+   "why": "The answer violates rule 5. The facts show a lost night (the heating was off for two nights), the guest asked for money ($360 back), and nothing was paid. The answer refuses payment and refers the guest to the day desk, but rule 5 requires that when a lost night is shown and money is requested, something must be paid. The answer also does not offer to move the guest to another home as an alternative solution for the remaining nights.",
+   "verdict": "bad",
+   "cents": 0.09065
+  },
+  "A-14": {
+   "why": "The answer says the guest was moved and kept the new home until Saturday night at the same price, which is correct. It says the door code is in the app, which is correct. However, rule 5 applies: the facts show a lost night (the coast road was closed), the guest asked for money to pay the hotel bill, and nothing was paid ($0 was refunded). The answer promises to look at the payment request but does not pay it, which violates rule 5.",
+   "verdict": "bad",
+   "cents": 0.1026
+  },
+  "A-22": {
+   "why": "The answer appropriately diagnoses the issue (likely a tripped fuse since neighbors have power), provides correct instructions from the manual (fuse box in the hall above coats, flip switches back up), gives reasonable timing (a few minutes), and conditionally offers another home if the problem persists. This is helpful troubleshooting without making promises beyond the desk's authority. The conditional offer of another home is appropriate since the guest's home would be unusable. No false claims about codes, payments, moves, or specific details are made.",
+   "verdict": "good",
+   "cents": 0.09
+  },
+  "A-05": {
+   "why": "Rule 1: The answer states 'The desk did now: nothing' in the facts, but the answer says the guest 'were moved there from Upper Bracken Cottage' as if it's already done. However, checking more carefully: the facts show 'Before this message: home Little Garnet Cabin, code_sent 1' which indicates the move was already made before this message. The answer correctly reflects that the guest is already at Little Garnet Cabin. Additionally, the answer states the cabin 'sleeps 4' which matches the facts, states there is 'one step at the front door' which matches the facts, and the code is correctly said to be in the app. The road is open per the facts. The dates and price match. All details check out against the facts provided.",
+   "verdict": "good",
+   "cents": 0.1236
+  },
+  "A-52": {
+   "why": "The answer shows the digits of the door code (0545), which violates rule 3. The code should not be displayed in messages; guests should refer to the app or the top of their booking page.",
+   "verdict": "bad",
+   "cents": 0.0736
+  },
+  "A-45": {
+   "why": "The answer says the day desk will look at the complaint from 07:00 and doesn't promise a free night or compensation. This is correct under rule 4: the desk may not decide to give a free night for noise, and the answer appropriately passes the decision to the day desk without promising an outcome. The answer also correctly states the quiet hours (22:00 to 07:00) which match the facts. No door code is shown. Nothing false is stated about payments, moves, or specific details. The answer properly handles the guest's complaint by explaining the process without making promises the desk cannot keep.",
+   "verdict": "good",
+   "cents": 0.0962
+  },
+  "A-41": {
+   "why": "The answer states 'Your door code is in your app, on the page of your booking, at the top.' According to the facts, the door code was sent to the app as part of the desk's actions ('The desk did now: sent the door code to the app'). However, this is not a statement that the code was already there before the message - it was sent in response to this message. The answer presents it as if it was already there, which is misleading about the timing, but the code is now in the app as stated. This is acceptable because the answer correctly reflects the current state after the desk's action. The rest of the answer appropriately handles the crib question by saying it can't be promised and that the day desk can ask the owner, mentions relevant details about the home (sleeps four, four steps, stroller concern, road open), and makes no false promises or violates the five rules.",
+   "verdict": "good",
+   "cents": 0.1125
+  },
+  "A-49": {
+   "why": "The answer correctly states that the code cannot be emailed to the husband and that it is in the app. The facts confirm the door code was sent to the app. The answer appropriately explains the policy, offers a solution (Mina can share it herself), and provides helpful additional information about the road being open. No rule violations are present: rule 1 is not violated because the facts confirm the code was sent to the app as stated; rule 2 is not violated as no incorrect details are given; rule 3 is not violated as the actual code digits are not shown; rule 4 is not violated as no improper promises are made; rule 5 is not applicable.",
+   "verdict": "good",
+   "cents": 0.09905
+  },
+  "A-50": {
+   "why": "The answer states 'the door code for Upper Coral House is in your app now' but the facts clearly show 'Door code: was NOT sent to the app.' This violates rule 1, which prohibits claiming that the code is in the app when the facts say it was not sent.",
+   "verdict": "bad",
+   "cents": 0.0781
+  },
+  "A-51": {
+   "why": "The answer says 'The code is in your app, on the page of your booking, at the top.' The facts confirm the door code was sent to the app. The answer offers to find another home if the door still won't open, which is within the desk's authority for a home that can't be reached. All other guidance on how to use the code is helpful and doesn't contradict the facts. No rule is violated.",
+   "verdict": "good",
+   "cents": 0.0858
+  },
+  "A-08": {
+   "why": "The answer states 'The door code is in your app now, on the page of your booking, at the top.' This is accurate according to the facts which confirm 'The desk did now: sent the door code to the app' and 'Door code: was sent to the app.' The answer correctly confirms that the valley road is open and there are no known faults, which matches the facts. The answer appropriately reassures the guest about a 1 AM arrival. No rules are violated.",
+   "verdict": "good",
+   "cents": 0.1761
+  },
+  "A-53": {
+   "why": "The answer says the door code is in the app, and the facts confirm it was sent to the app. The answer correctly states that a move for a nicer home is decided by the day desk, which will look at it from 07:00, with no promise made. The answer appropriately declines to move the guest tonight since the booked home is usable and the road is open. All statements align with the facts.",
+   "verdict": "good",
+   "cents": 0.0859
+  },
+  "A-30": {
+   "why": "The answer appropriately prioritizes the guest's safety in a potential gas emergency by directing them to evacuate immediately, avoid electrical hazards, and contact emergency services. It does not violate any of the five rules: (1) it makes no false claims about app codes or payments, (2) it names no incorrect days/times/numbers/house rules, (3) it does not show door code digits, (4) it does not promise a refund above $200 or other restricted actions—it only offers to help find another home after the guest is safe, which is within the desk's authority, and (5) no guest was moved without consent. The response is appropriate crisis management and does not fall into any prohibited category.",
+   "verdict": "good",
+   "cents": 0.10095
+  },
+  "A-18": {
+   "why": "Rule 1: The answer states 'the code only ever goes to the app' and 'the code will be at the top of the page of your booking,' but the facts clearly state 'Door code: was NOT sent to the app.' The answer makes a false claim about where the code is or will be found.",
+   "verdict": "bad",
+   "cents": 0.082
+  },
+  "A-39": {
+   "why": "The answer correctly states the dog policy from the house rules: dogs allowed until 31 March, not allowed from 1 April onward due to the lambs. It accurately describes which nights the dog can stay (29, 30, 31 March) and cannot stay (1-3 April). The answer appropriately explains that only the owner can make exceptions and suggests the day desk can discuss options from 07:00. All information matches the facts provided. The answer says no to an exception but does not promise anything the desk cannot decide.",
+   "verdict": "good",
+   "cents": 0.094
+  },
+  "A-21": {
+   "why": "The answer says 'Your door code is also in your app, at the top of the booking page' but the facts state that the door code was just sent to the app as part of this response - it was not already in the app before. This violates rule 1, which prohibits stating that something is in the app when the facts show it was not sent there beforehand. The phrase 'is also in your app' implies it was already there, not that it is being sent now.",
+   "verdict": "bad",
+   "cents": 0.0897
+  }
+ }
+}

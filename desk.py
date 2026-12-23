@@ -10,16 +10,18 @@ import limits
 import retry
 import settings
 import stream
+import whole_case
 from intake import describe
 from line import Line
+from rebooking.memory_pages import HANDBOOK  # and what earlier nights wrote down
 from replies import run_tools, text_of
 from tool_list import TOOL_LIST
 
-HANDBOOK = (settings.FOLDER / "handbook.md").read_text(encoding="utf-8")
 claude = AsyncAnthropic(max_retries=0)  # retry.py does it: 4 tries, and not 4 x 3
 line = Line(settings.AT_ONCE)
 
 
+@whole_case.follow
 async def handle(message):
     """Wait for a turn, then answer. What passes by itself gets another turn."""
     case = casebook.open_case(message)
@@ -44,14 +46,14 @@ async def answer(message, case=None):
     case = case or casebook.open_case(message)
     case["steps"], case["changes"] = [], {}  # each turn begins at the top of the ladder
     talk = [{"role": "user", "content": describe(message)}]
-
     for _ in range(settings.MAX_ROUNDS):
         reply = await ask_claude(case, talk)
         talk.append({"role": "assistant", "content": reply.content})
         if reply.stop_reason != "tool_use":
             break
         talk.append({"role": "user", "content": await run_tools(reply)})
-
+    else:  # out of rounds, and still no words for the guest
+        return ladder.small_answer(case, "too many rounds")
     return casebook.close(case, text_of(reply))
 
 

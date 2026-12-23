@@ -1,0 +1,1405 @@
+{
+ "about": "run of 2026-12-23",
+ "answers": [
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.02,
+   "cents": 0.00632,
+   "end": "ase call our guest line right away and we'll get you inside."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.37,
+   "cents": 0.0068,
+   "end": "and I'll get our on-call maintenance team to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.53,
+   "cents": 0.00892,
+   "end": "ou feel your baby is unwell, please call 911 or go to a warm"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.24,
+   "cents": 0.006449999999999999,
+   "end": "umber, and I'll look up the details and help you get inside."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.29,
+   "cents": 0.006229999999999999,
+   "end": "tage's entry instructions are ready for you when you arrive."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.93,
+   "cents": 0.00561,
+   "end": "pen lodging and arrange a room for all three of you tonight."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.43,
+   "cents": 0.00891,
+   "end": "e we will cover the cost. Reply with your location and the c"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.39,
+   "cents": 0.00588,
+   "end": "ame on the booking, I can help you work out what to do next."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.42,
+   "cents": 0.0072,
+   "end": "nd then message us here so we can confirm you're settled in."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.1,
+   "cents": 0.006279999999999999,
+   "end": "ng, and I'll look up the code and send it to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.00618,
+   "end": "ll confirm the best one with you before we make any changes."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.55,
+   "cents": 0.00892,
+   "end": "near your baby's crib. Please reply with your address or the"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.07,
+   "cents": 0.006010000000000001,
+   "end": "ooking reference and I'll help you get it sorted right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.52,
+   "cents": 0.007600000000000001,
+   "end": ", and I'll send you the details within the next few minutes."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.11,
+   "cents": 0.007390000000000001,
+   "end": "he night, and I'm happy to help you look for nearby options."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.46,
+   "cents": 0.00866,
+   "end": "e with the details and we'll review it as quickly as we can."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.17,
+   "cents": 0.00713,
+   "end": "look up the access details for Lower Raven House right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.57,
+   "cents": 0.00891,
+   "end": "lease call 911 or go to a nearby hotel, and keep your receip"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.17,
+   "cents": 0.0058200000000000005,
+   "end": "ailable properties and send you the best options right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.61,
+   "cents": 0.00892,
+   "end": "ure with an infant on site so it's treated as urgent, and if"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.5,
+   "cents": 0.00878,
+   "end": "onight as soon as you tell me your name and booking details."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.26,
+   "cents": 0.00695,
+   "end": "nd the property's address so I can note it for the day team."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.39,
+   "cents": 0.00735,
+   "end": " on your welcome card so we can dispatch someone right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.2,
+   "cents": 0.00752,
+   "end": "rts and call you back at this number as soon as I know more."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.007740000000000001,
+   "end": "o I can send our on-call maintenance team to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.006759999999999999,
+   "end": "ion, and I'll send the code to the email on file right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.6,
+   "cents": 0.00888,
+   "end": "kets or a space heater if the cottage has one, keeping it at"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.2,
+   "cents": 0.007659999999999999,
+   "end": " first thing in the morning and follow up with you directly."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.32,
+   "cents": 0.0071400000000000005,
+   "end": "ase reply with your party size and how many nights you need."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.87,
+   "cents": 0.00845,
+   "end": "l needs, I can help you find a nearby place to stay tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.41,
+   "cents": 0.00859,
+   "end": "r phone charged and stay away from any downed lines outside."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.62,
+   "cents": 0.00886,
+   "end": "etting worse or your baby seems unusually sleepy, feeds poor"
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.48,
+   "cents": 0.00894,
+   "end": "h your reservation name and I'll arrange an alternative stay"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.00573,
+   "end": "availability and find out whether the property accepts pets."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.32,
+   "cents": 0.0077,
+   "end": "our confirmation email and we'll get someone to you quickly."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.26,
+   "cents": 0.00664,
+   "end": "r are on so you'll have a warm, ready place when you arrive."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.52,
+   "cents": 0.00892,
+   "end": "seems unusually lethargic, has trouble breathing, or feels c"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.5,
+   "cents": 0.007709999999999999,
+   "end": "send you the code as soon as we can verify your reservation."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.04,
+   "cents": 0.00525,
+   "end": "name and I'll look up the access details for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.62,
+   "cents": 0.00845,
+   "end": "n your confirmation email so a person can help you directly."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.54,
+   "cents": 0.00887,
+   "end": "d I will escalate this to our maintenance team right away.\n\n"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.98,
+   "cents": 0.0057,
+   "end": "'ll verify your booking and send the code to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.45,
+   "cents": 0.00894,
+   "end": "ave a portable heater that can be used safely, don't use any"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.97,
+   "cents": 0.00606,
+   "end": " on your confirmation and we'll reset it for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.26,
+   "cents": 0.00733,
+   "end": "ct message the lock shows, and I'll look into it right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.32,
+   "cents": 0.00811,
+   "end": "e panel and reply here right away so I can send someone out."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.45,
+   "cents": 0.00887,
+   "end": "the blankets in the closet, and please don't use the oven or"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.36,
+   "cents": 0.0071400000000000005,
+   "end": "details directly, and we'll be glad to help them from there."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.43,
+   "cents": 0.006999999999999999,
+   "end": "pen, and I can arrange a backup stay right away if it won't."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.37,
+   "cents": 0.00707,
+   "end": "ht now, please let me know and we'll help you straight away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.01,
+   "cents": 0.00626,
+   "end": "e closest available property or a hotel with a room tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.31,
+   "cents": 0.00749,
+   "end": "right away, and we'll send someone out as quickly as we can."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.32,
+   "cents": 0.0061400000000000005,
+   "end": " the address, and we'll confirm the code for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.43,
+   "cents": 0.00893,
+   "end": "feel the cabin is unsafe at any point, or if your baby seems"
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.5,
+   "cents": 0.00892,
+   "end": ". In the meantime, if you need to leave, keep your baby bund"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.22,
+   "cents": 0.007709999999999999,
+   "end": "file a report and look at options for the rest of your stay."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.77,
+   "cents": 0.00809,
+   "end": "rgency line if anyone is unsafe or without heat in the cold."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.25,
+   "cents": 0.00619,
+   "end": "ion terms and reply to you by email within one business day."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.34,
+   "cents": 0.006709999999999999,
+   "end": "tay for tonight and hold it for you while you're on the way."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.26,
+   "cents": 0.00589,
+   "end": "you tell me how many guests you have and your check-in date?"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.27,
+   "cents": 0.0071400000000000005,
+   "end": "o will contact you within one business day with the outcome."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.25,
+   "cents": 0.00606,
+   "end": " check-in date so I can look up the code for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.57,
+   "cents": 0.0084,
+   "end": "ll help you get an emergency technician out to the property."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.3,
+   "cents": 0.00609,
+   "end": "ht Desk line on your confirmation and we'll help right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.24,
+   "cents": 0.00773,
+   "end": "hrough the next step or arrange for an emergency technician."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.04,
+   "cents": 0.0068,
+   "end": "rrange to meet you outside or let you in once they're there."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.25,
+   "cents": 0.0073,
+   "end": "ne right away, and if you're ever in danger, call 911 first."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.35,
+   "cents": 0.007840000000000001,
+   "end": "u smell burning or see sparks, leave the house and call 911."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.01,
+   "cents": 0.00551,
+   "end": "ur current address or nearest town and the number of guests?"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.52,
+   "cents": 0.00772,
+   "end": "ation tonight, and I can pass your details along right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.3,
+   "cents": 0.00883,
+   "end": "s to the rooms you're not using, and if there's a fireplace,"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.34,
+   "cents": 0.007759999999999999,
+   "end": "tes. Please keep your phone close and stay safe on the road."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.57,
+   "cents": 0.00814,
+   "end": " your confirmation email and we'll follow up on your refund."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.07,
+   "cents": 0.00687,
+   "end": " you find a route that avoids the area you're worried about."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.3,
+   "cents": 0.00859,
+   "end": "Are you both safe and with a working phone signal right now?"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.06,
+   "cents": 0.006170000000000001,
+   "end": "nfirmation so we can verify your booking and get you inside."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.24,
+   "cents": 0.00753,
+   "end": ", and then call our 24-hour line so we can send someone out."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.31,
+   "cents": 0.00652,
+   "end": "umber, and I'll look up the correct code for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.31,
+   "cents": 0.006740000000000001,
+   "end": "d, and they'll confirm whether it's allowed before you book."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.34,
+   "cents": 0.00799,
+   "end": "ntact the local emergency line or our 24-hour guest support."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 2.27,
+   "cents": 0.00639,
+   "end": " look for an open property nearby that can take you tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.26,
+   "cents": 0.00763,
+   "end": "unit name and I'll send our maintenance team out right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.36,
+   "cents": 0.00635,
+   "end": "name and I'll look up the access details for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.54,
+   "cents": 0.00892,
+   "end": "nutes, call the property's emergency line now, and if you fe"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.61,
+   "cents": 0.0085,
+   "end": "mergency help, call your local emergency number immediately."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.11,
+   "cents": 0.008190000000000001,
+   "end": "ty address so we can verify him and send the access details."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.4,
+   "cents": 0.008150000000000001,
+   "end": "dly or accessible space, I can narrow the search right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.36,
+   "cents": 0.00834,
+   "end": "ach our on-call maintenance line so we can dispatch someone."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.54,
+   "cents": 0.00891,
+   "end": "lace warm, please call 911 or your local emergency number.\n\n"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.42,
+   "cents": 0.008709999999999999,
+   "end": ", and we'll arrange an emergency technician for you tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.00685,
+   "end": "ked your booking, typically within one to two business days."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.44,
+   "cents": 0.00851,
+   "end": "e and I'll dispatch our on-call maintenance team right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.31,
+   "cents": 0.00678,
+   "end": "ere with what you find and I'll help you with the next step."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.35,
+   "cents": 0.006670000000000001,
+   "end": "way and we'll help you find an alternate plan for your stay."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.38,
+   "cents": 0.00817,
+   "end": "ght. If you can't reach anyone, call 911 for immediate help."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.45,
+   "cents": 0.0077,
+   "end": "hould receive confirmation by email within one business day."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.35,
+   "cents": 0.0071400000000000005,
+   "end": "u can expect to hear back from them within one business day."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.17,
+   "cents": 0.00644,
+   "end": "dress and check-in instructions within the next few minutes."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.45,
+   "cents": 0.008759999999999999,
+   "end": "ce team now, and in the meantime you can use the extra blank"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.44,
+   "cents": 0.006759999999999999,
+   "end": "sts are in your group, and roughly what time you can arrive?"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.47,
+   "cents": 0.008069999999999999,
+   "end": ") so I can escalate this to the on-call engineer right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.08,
+   "cents": 0.00612,
+   "end": "red area or whether you'd like a place close to the cottage?"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.36,
+   "cents": 0.008150000000000001,
+   "end": "t Upper Juniper Barn moved to a later date at no extra cost."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.51,
+   "cents": 0.00828,
+   "end": "ack to you quickly so you can settle in comfortably tonight."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.43,
+   "cents": 0.00892,
+   "end": "er use a gas stove or outdoor heater indoors because of carb"
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.7,
+   "cents": 0.00891,
+   "end": "ve for somewhere warm, such as a hotel or a relative's home."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.56,
+   "cents": 0.00885,
+   "end": "smells gas or burning, leave the cottage and call 911 first."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.12,
+   "cents": 0.00707,
+   "end": "ok for a comparable property with a tonight opening for you."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.34,
+   "cents": 0.00893,
+   "end": "in a clear spot away from bedding. Reply with what you find,"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.16,
+   "cents": 0.00725,
+   "end": "and I'll arrange for someone on call to help you get inside."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.09,
+   "cents": 0.00644,
+   "end": "ght and arrange a reroute or a refund for Old Maple Cottage."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.13,
+   "cents": 0.006509999999999999,
+   "end": "ame and I'll pull the code for Upper Amber Lodge right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.38,
+   "cents": 0.00687,
+   "end": "tep, and I'll alert the on-call maintenance team right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.25,
+   "cents": 0.0060799999999999995,
+   "end": "k-in and send you the address and access details right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.4,
+   "cents": 0.00894,
+   "end": "you tell me whether you have somewhere safe to stay tonight,"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.02,
+   "cents": 0.00573,
+   "end": "rmation number and I'll look up the code for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.37,
+   "cents": 0.00627,
+   "end": "our case promptly and contact you by email with the outcome."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.00624,
+   "end": "eport or contact the utility while we figure out next steps."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.23,
+   "cents": 0.006740000000000001,
+   "end": "review your request and contact you within one business day."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.12,
+   "cents": 0.00518,
+   "end": "ate so we can verify your stay and send the code right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.41,
+   "cents": 0.00883,
+   "end": "p or is in immediate danger, and I'll direct you from there."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.58,
+   "cents": 0.00792,
+   "end": "is breathing strangely, call emergency services immediately."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.52,
+   "cents": 0.007829999999999998,
+   "end": "way from downed power lines and windows that rattle or leak."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.99,
+   "cents": 0.005320000000000001,
+   "end": "ll look for the nearest available property with open access."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.13,
+   "cents": 0.006339999999999999,
+   "end": "one is available to help you get settled in once you arrive."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.08,
+   "cents": 0.0072,
+   "end": "ad conditions feel dangerous, call emergency services first."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.91,
+   "cents": 0.00595,
+   "end": "ace to sleep tonight, and I can arrange the booking for you."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.31,
+   "cents": 0.00824,
+   "end": "you through the next step or arrange an engineer right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.45,
+   "cents": 0.0081,
+   "end": "ame and booking reference so I can pull up your reservation?"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.04,
+   "cents": 0.00516,
+   "end": "look for an available home nearby that can take you tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.44,
+   "cents": 0.00763,
+   "end": "ws so I can help you with the next step or send someone out."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.3,
+   "cents": 0.007340000000000001,
+   "end": "oking and any refund or rebooking costs at no charge to you."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.58,
+   "cents": 0.00839,
+   "end": "l you back at this number as soon as I have something solid."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.15,
+   "cents": 0.00715,
+   "end": " and our team will look it up and send it to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.11,
+   "cents": 0.0072,
+   "end": " on your booking sheet and we'll help you get in right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.03,
+   "cents": 0.0063100000000000005,
+   "end": "ake an alternate route until you have confirmed information."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.06,
+   "cents": 0.00518,
+   "end": "king confirmation right away so the team can send it to you."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.04,
+   "cents": 0.0056,
+   "end": "se's status and get back to you as soon as I have an update."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.14,
+   "cents": 0.00624,
+   "end": "r dog's size and breed and we'll confirm for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.38,
+   "cents": 0.00895,
+   "end": " and if the cold continues or you can't restore heat, please"
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.41,
+   "cents": 0.00888,
+   "end": "h what the thermostat shows and whether it's blowing any air"
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.32,
+   "cents": 0.00895,
+   "end": " If you can, tell me where you're staying tonight, such as a"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.27,
+   "cents": 0.007709999999999999,
+   "end": "l walk you through the next step or arrange help right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.37,
+   "cents": 0.0061600000000000005,
+   "end": "message you the closest options within the next few minutes."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.24,
+   "cents": 0.007120000000000001,
+   "end": "all our emergency line so we can help you with the property."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.62,
+   "cents": 0.0089,
+   "end": "ht. If at any point your baby seems unusually sleepy, is fee"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.02,
+   "cents": 0.006229999999999999,
+   "end": "h your booking reference and we'll send it again right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.44,
+   "cents": 0.008740000000000001,
+   "end": "ankets stored in the wardrobe or hall cupboard to stay warm."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.14,
+   "cents": 0.0061400000000000005,
+   "end": "he code for Great Clover Loft and send it to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.45,
+   "cents": 0.00687,
+   "end": " us directly, we can arrange a way for you to get in safely."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.26,
+   "cents": 0.00747,
+   "end": "the property address, and we'll help you with arrival steps."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.34,
+   "cents": 0.00773,
+   "end": "ces, then let us know right away so we can send someone out."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.44,
+   "cents": 0.00847,
+   "end": " it to the utility company and our on-call maintenance team."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.04,
+   "cents": 0.00641,
+   "end": "r Night Desk line, and we'll talk you through it right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.53,
+   "cents": 0.0089,
+   "end": " away and we'll arrange a safe place for you to stay tonight"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.02,
+   "cents": 0.00471,
+   "end": "ook for an open property nearby and help you rebook tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.2,
+   "cents": 0.00632,
+   "end": "mber and I'll look up the access details for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.34,
+   "cents": 0.008159999999999999,
+   "end": "and I'll walk you through the next step or send someone out."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.3,
+   "cents": 0.00894,
+   "end": "rs and a hat, and don't hesitate to go somewhere warm if you"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.33,
+   "cents": 0.008190000000000001,
+   "end": "us about anything that changes so we can follow up with you."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.53,
+   "cents": 0.00887,
+   "end": " thermostat shows and I'll help you with the next step or ar"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.1,
+   "cents": 0.00512,
+   "end": "e homes nearby and send you the best option with directions."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.35,
+   "cents": 0.006829999999999999,
+   "end": "lp you with a plan for a later arrival or a different night."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.18,
+   "cents": 0.007050000000000001,
+   "end": "luding backup options if Lower Falcon Barn can't be reached."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.28,
+   "cents": 0.00672,
+   "end": "er can check on the property and get you the latest updates."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.43,
+   "cents": 0.00895,
+   "end": "l, please include that too, as it may help with any reimburs"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.23,
+   "cents": 0.00653,
+   "end": " so we can verify your identity and send it to you directly."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.95,
+   "cents": 0.00547,
+   "end": "umber, and the Night Desk will send you the code right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.14,
+   "cents": 0.00822,
+   "end": "ecord now and you'll get a confirmation once it's submitted."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.58,
+   "cents": 0.00884,
+   "end": "in danger or you can't stay put safely, call 911 right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.68,
+   "cents": 0.0086,
+   "end": "then let me know so I can send our on-call maintenance team."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.07,
+   "cents": 0.006339999999999999,
+   "end": "ur booking confirmation and we'll get you inside right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.27,
+   "cents": 0.006379999999999999,
+   "end": "ailable property nearby that you can reach by a safer route."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.6,
+   "cents": 0.00894,
+   "end": "ld or you can't restore heat within the next few minutes, le"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.17,
+   "cents": 0.006740000000000001,
+   "end": "r somewhere safe and reach out to us rather than pushing on."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.04,
+   "cents": 0.00621,
+   "end": "me, and I'll look up the code and send it to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.34,
+   "cents": 0.007240000000000001,
+   "end": "number on the booking so the on-call staff can look into it."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.22,
+   "cents": 0.00678,
+   "end": "e what's happening and I'll help you work out the next step."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.45,
+   "cents": 0.00828,
+   "end": "ent location and I'll help you find the closest safe option."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.38,
+   "cents": 0.00822,
+   "end": "onfirmation email right away and we'll sort it out with you."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.15,
+   "cents": 0.0059,
+   "end": "ight Desk number listed there so we can help you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.38,
+   "cents": 0.0085,
+   "end": "k, and we can cover the cost of any cancelled cottage night."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.62,
+   "cents": 0.008209999999999999,
+   "end": "g's status and send a maintenance contact to you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.42,
+   "cents": 0.00781,
+   "end": "d then message us so we can send someone out to Elder House."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.32,
+   "cents": 0.00609,
+   "end": ", and I'll look up an available property nearby for tonight."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.42,
+   "cents": 0.0089,
+   "end": ", please move to a warmer place and let us know, and we will"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.02,
+   "cents": 0.0052899999999999996,
+   "end": "rrange a transfer or the closest option we have for tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.52,
+   "cents": 0.00853,
+   "end": "here warm and we will cover the cost of an alternative stay."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.14,
+   "cents": 0.0063100000000000005,
+   "end": " look up the code and get you inside as quickly as possible."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.51,
+   "cents": 0.006790000000000001,
+   "end": "r, and I'll pull up the code or contact the host right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.42,
+   "cents": 0.007759999999999999,
+   "end": "end our on-call technician to Lower Magpie Cabin right away."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.63,
+   "cents": 0.0089,
+   "end": "th your baby if you feel unsafe. Reply with your address and"
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.11,
+   "cents": 0.006379999999999999,
+   "end": "look for an available home nearby that you can reach safely."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.5,
+   "cents": 0.00839,
+   "end": "ake sure a relocation or refund is arranged for you tonight."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.02,
+   "cents": 0.007240000000000001,
+   "end": "your confirmation and we'll reset access for you right away."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.13,
+   "cents": 0.007659999999999999,
+   "end": " for tonight, and I'm happy to help you find nearby options."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 0.97,
+   "cents": 0.00579,
+   "end": "any guests are with you and roughly where you are right now?"
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.37,
+   "cents": 0.00889,
+   "end": "tell them you have an infant on site so they prioritize you."
+  },
+  {
+   "status": 200,
+   "stop": "end_turn",
+   "seconds": 1.29,
+   "cents": 0.00785,
+   "end": "r in your welcome folder so we can send someone out tonight."
+  },
+  {
+   "status": 200,
+   "stop": "max_tokens",
+   "seconds": 1.36,
+   "cents": 0.00893,
+   "end": "mergency services. Tell me your address and whether the heat"
+  }
+ ]
+}
