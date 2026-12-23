@@ -19,7 +19,12 @@ def get_booking(booking):
 
 
 def list_free_nights(home, month):
-    return new.get(f"/homes/{CODES[home]}/free", month=month)["nights"]
+    nights, page = [], 1
+    while page:
+        found = new.get(f"/homes/{CODES[home]}/free", month=month, page=page)
+        nights += found["nights"]
+        page = found["next_page"]
+    return nights
 
 
 def hold_home(home, night):
